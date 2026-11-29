@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:58:18.856Z",
+  "lastUpdated": "2026-11-29T14:57:59.734Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2038,
+  "totalEntries": 2042,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -393,9 +393,23 @@
     "9f384220be3f90b1",
     "24c88ef0af859930",
     "057218a411b61e79",
-    "e472931b7fcf02ba"
+    "e472931b7fcf02ba",
+    "63d94773f841931d",
+    "2d6269556d8e0925",
+    "1ebcfab586f0e633",
+    "468d0a14e1582979"
   ],
   "entries": [
+    {
+      "id": "11becea044b0c824",
+      "title": "Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges",
+      "source": "TMCnet",
+      "date": "2026-11-28T21:44:48.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bEtwSGxYVUZqZkJEXzljYkxRS1VHdGtrU0xsYi0zM19NaHI5Y25QNmwwMUlHOVl4M1BQX3ctUTJMRmdCYzVwQmxpNTIxdU1fWENScFBZdjVXYjBhYWNENXRBZVc?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-11-29T14:57:54.475Z"
+    },
     {
       "id": "e19562a34e1b1bb7",
       "title": "Wipro, Culina & Rockwell: Top 5 Supply Chain Stories",
@@ -605,6 +619,16 @@
       "category": "Amadeus",
       "query": "Amadeus travel technology AI",
       "firstSeen": "2026-11-26T16:17:34.788Z"
+    },
+    {
+      "id": "320d17286e8beede",
+      "title": "AVEVA, PETROJET deepen digital push in engineering projects",
+      "source": "The Sun Nigeria",
+      "date": "2026-11-25T00:20:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGhWYlBXdWVxMjV3eVhiX0Nub0VRTUZVMmZXaTZBZDZieTZwdWlva3A0S2pXcWZXTlFWUFJuRjFuc3JnSnJBQkxldUJGZU4ySDJUUEZmX2pNMGJVVXlXQWpqNGlPTDd2b2stZ1NGMWJXRll4SnBYM2dNUUkxa05CM3lhdw?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-11-29T14:57:33.094Z"
     },
     {
       "id": "cf4644fb38984b82",
@@ -845,6 +869,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-11-23T17:14:19.739Z"
+    },
+    {
+      "id": "5becc8fd5b534d4b",
+      "title": "How will AI change the travel and tourism industry?",
+      "source": "Euronews.com",
+      "date": "2026-11-23T07:45:38.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZEpLX3V1MkZHT1hleW4zNmtRV0t4Z2FmNnZ3MmxDZE9UNF90NlZWWTAtbEZVTkU3cjBMa3hILXBSRGotZFMtWVVhQkJER0E1MHNjalFMV3VSamJRSlRCYVVYUURBRXYxdk95bnBiMkl0ZVFxWWtvcEV3Ykw3SmZ4MWYtMEdfR0FqN0V1QkJHdVVwZFdrb1dvRGJlWEJ4RUNwT3BYcFVFSzB0REgxbWNFdE1TUnFRX3NEbS0tbGozYmtvZkI2?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus travel technology AI",
+      "firstSeen": "2026-11-29T14:57:46.273Z"
     },
     {
       "id": "525ec562f76decdf",
@@ -6825,6 +6859,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-11-28T14:58:12.406Z"
+    },
+    {
+      "id": "fac1bef4e049ff03",
+      "title": "The agentic shift: Unlocking strategic value in manufacturing service operations",
+      "source": "Roland Berger",
+      "date": "2026-10-07T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdEVxenBBbHpLQ2s4bWl3MzFGYmNMMURfcW1QMHktSG54a0NzanU3N2VlTVdvTHdvMkxMTlBQNlJFMUZabml2U1hlQ3p0UnFjdE1maWtkTERlZkxpbDI5WC16Z3I1RV9BM21fTXJMR21qaGRIWEc0Wmt3aG5ZTkJPd09OMDhBeUpRT2p6bjhTeXZ1VEJ3NERCR0I4S1dabzZoQ0dEY0FqakltYnlLa3RxQ0tVRGwxWmdSV29qUFNnSURjQWdZbW5zWGN0ZThBWmVGd3RTWC0yc1g?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-11-29T14:57:53.450Z"
     },
     {
       "id": "b0059afae35e80b3",
