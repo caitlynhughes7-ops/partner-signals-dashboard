@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T18:13:35.711Z",
+  "lastUpdated": "2026-12-02T01:03:17.677Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2055,
+  "totalEntries": 2080,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -399,9 +399,213 @@
     "1ebcfab586f0e633",
     "468d0a14e1582979",
     "29479e1c740dfbf2",
-    "8805b204051cf272"
+    "8805b204051cf272",
+    "b52f8c063df9c82c",
+    "7a7eab3e4baf39f2",
+    "9872221419ca37c8",
+    "87d0f611dd6729f1"
   ],
   "entries": [
+    {
+      "id": "18d21c9438e03e0e",
+      "title": "WMT: Agentic commerce and faster fulfillment anchor a simpler, higher-return omnichannel model",
+      "source": "TradingView",
+      "date": "2026-12-01T19:10:10.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmZwMkVPbUU4U3RUUVh6R19jQUszZHFDRGtheVZ6cEFUZ0dzR3dUQ3IzeWRFdDA0NDRUdWxoR3BZZGZoV1pYZ1NidGs2QWJVX0hDeUktS1JPNHh6YnlQSmhVU1R5U3J5c3U0ejhEeExkcGQ5eS1xZF9zZ2k2ZUdhSEJoSGQ2V3c0OTFyV3FRYl9RM0MzOUZDNk5NU2NVQUtLRWZxLVJPVGxZU2xWRDd4NGY2eDktaFdNLS1yREtzZEJvZXR2TEpkUlFaTTlYUW5rRU9rVFBfaHl2YjhEYVBfYVlyQWloeXluaDk0QUQ2SU5ZMmtfRzVhVGpoWmRuTXR3NXNRS2p5SHE2UkU?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "06dc824457c0f51d",
+      "title": "Annex Consulting Announces New Go-to-Market Initiatives, Global Client Successes, and Continued Blue Yonder Investment",
+      "source": "Bergen Record",
+      "date": "2026-12-01T18:25:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcnAtRHNzaTBTWmdQS29lRzVRNEo3YnZyVVktRE1wRV9lZDEtTVkwVU0xc3BKWDFhMGUyYy1kQnZVaGphSzZrREd3bGRUUE5NRklmeTVVaFlXOUx1QS1BSlA2MGdzaFUyLU4zVUo0cVlPWXFWR250WEFza2pGTk94d1JtSzgwZEJ0aUMyM0ZyWnJwTk5xUl9uam1jUGxMYXo3SWZTOHpBOWdBcFhWTGpQWnVFdHNiQWQ5MUVaVTRoWTBKeHBOanV2VW9uMndzOVlaQWtIaWlrbW9jX3B4SkhsdlhTYXBCUjYxTjY4N1dOZUo2U1RRZHptZWIzSHg3aGdWekE?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-02T01:02:59.694Z"
+    },
+    {
+      "id": "e6b513be55b1cae7",
+      "title": "SocialHub.AI Describes Harness, Bringing Enterprise Governance to Agentic Commerce",
+      "source": "Democrat and Chronicle",
+      "date": "2026-12-01T18:01:29.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTEd5NzBCejhuQzFST0RsLU5rNmUwQmNLNWdKTEVsMlB1REJCRl9SNnpzWVZ1T05ISVE3amc1ZzF0TVFLdzdPV0FfRGRPREJqY3AzRXVDaXY4YnRjUmNXOTh3d0Q1VG5FUDVkalJyMVZoRVJodGZ2TGwySWIxcFM5YUduTGhnWndyT3JMNVNfWUhfeloyTzkyMUd3QVRTWE55R250czdNblZEeUQ1Ymo4QTc3alJSVWJ6REdNQUQ0THo0cmhrdjhvdGxHNXVlcjNLR1hqLWFWUjEwbVFtSDc4?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "ee8b24f4131ac9ff",
+      "title": "Digital technologies support Africa's aging offshore assets and FPSO developments",
+      "source": "Offshore Magazine",
+      "date": "2026-12-01T17:47:17.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPU2Zua3M2QktxcmpSZkE2Q0QtZ3U5SXdNTldwRmg0WHBaOFdXbW5XOWI4WXVPRHFOWkpMRFU1MWhwYjdMQWZ5bWRnYVNPM0dXTldtNWZmNktkclhsTFFkVk9VN0RMYmxLXzhBaHBSOTR6MzVTcVFUbzlOT3ZYWlJRRlNnOEJsX0wxeUsyeDRoZ3NTV3ZUdkxvVzdQMGVBYlByLVhaMWpzNTAtTExFU3FGSUVwMVJhaU84VzRlRjJoWGoyWkJyaHlPWmxmdVlOX3hzRnVodkVlUEkxcVpkYXZ5Zkt2b3pnNFFMdzNMdQ?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-02T01:02:50.527Z"
+    },
+    {
+      "id": "d50ad841b78fa744",
+      "title": "Exclusive: AWS CEO Matt Garman reveals the next cloud platform shift: AI agents become the new customers",
+      "source": "SiliconANGLE",
+      "date": "2026-12-01T16:22:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSnVsU3NEYzVZWC0zWkhteGVZTWhiVmJuN2tZVXIzbDJVOW5TWU1JbUhiRkY1LUhIb2I5MzRxd1QwUl9tWGVTQnZhbkZERlpiYUM2V3hxUmNuSzU1eUp5cGYtTmxyRW5ERUtVSzZEY2xLWk9fd1pDMERkRTdzcThFVDR1UllKcWFPcWZkdWRsd3BNYkNPeXloU0dUYVgtdDlsNFg2S0RLZlNvRjNCQnFrc0c4V21rMDBGbk11ZjhsdFRvdTdEeWJmQlhRcWU4MmFaSmZIX0x3?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "b16362ae08bffe58",
+      "title": "Is Context the Weakest Link in Your AI Data Chain?",
+      "source": "Advanced Manufacturing",
+      "date": "2026-12-01T15:25:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYS01M2hPV1JzSWdiX053XzNWUlg0TzZLTWdNSHZYZG9GbkNDaWVocXVsaW5DQXhIRmZIdGZOODdXSl9ObkhtRkQwdkR0UURqLVNnQk9wNFE3V1E1eWNkYmxteWJDMDlOemxDOUkzTU51S25zWVJOMExNd3VsRGpFYkFPajZCcVpHUHJhLXNLbHA1am50ZXd6M1FBaUJ5ZERhYzR0ZV9wLS0xMkxwLUJZRmlqNmhnOXZQOWd4cGlFRVlMc2RoTHQtR1h4LVI0R3V0cXpuU3BYR25FVWx0Z2lteER5RkRwRW16Q3RCZUY5ZmNNS19PenZuSkxzeXVhNGc?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-02T01:03:10.996Z"
+    },
+    {
+      "id": "be175e669d3673cb",
+      "title": "Everyone wants a piece of agentic shopping",
+      "source": "KPVI",
+      "date": "2026-12-01T15:00:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM19wdUZ4X1lmVnAxdVBzYW03Y0hzMXlTMDZ2T0hpZVdTRTF4R29FT011LXAwMGhsY3lIRUJFREg2MUpuQl9KUlI5VTBaY28zOVFBM3d0SlZLZUozQzR6SXlQVjVucVpQdFdMcHNMaFkxWV9KV01VRGkxUUlDUW0wN3ZHWEpTQUdzX1dHM3c3S2pBTk9hX3ZpNEZwamFTVExKcFpERFFoWnUta1Z1d1RRRlRhbGVoWHIxYk8wWThzTEY?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "50ed895a624354d5",
+      "title": "Agentic Commerce Advances, but Shoppers Want Control",
+      "source": "E-Commerce Times",
+      "date": "2026-12-01T14:01:13.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHlWbXQ0d3E4Y1p0RDV5TVJsdG9ORURmZU5YX3ZSZHJjcU9kZHdSMXlKdW9FYUNUYzk4eWxQNXZVZGktZ0RDaWhkOHBvWlNGcmxmMVkyMGplTXFVYUE2bzVLRklNUmcyWlNqMWljS0wtS2FCYUxBYnBfc1JGNk5nNTY5NW8tbEoyVWxuQ3FUUFJBd2oyS3NWYXNzZzJoMnFSdUE?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "a1d44a5497aeed57",
+      "title": "Visium raises $9 million to scale agentic AI across life sciences and specialty chemicals",
+      "source": "Startupticker.ch",
+      "date": "2026-12-01T13:45:36.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkY0TnlSOGxrS1R4U3R3UGo2Rm9pYUtTaHNjXzdZQnpMbF9LendCblZiN2RMcWxuTmlOSlVNOVRCTkZhUXZZZmFDbVVRbVNKbm1QSXRLNTlsajRpNTNMV3I2aVRrT2ZIQkEwbURlQXhsSW45TWNtS2YtQl9rRjRnNlhkZlIzZWstcmxfaWI4U01HU3NYbnU0YkVQbWhWNHJ6T0dWUXo5OXBDaE53RzhkZDNJNnpLZnU2UGRjSy10OEptVUU?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-02T01:03:10.997Z"
+    },
+    {
+      "id": "87c735f465181442",
+      "title": "Cloudera launches ‘Maui’ to bring AI agents directly to enterprise data",
+      "source": "ET Enterprise AI",
+      "date": "2026-12-01T11:33:29.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQXAtODJYbENXRXF2eHJTa215c2o0b1lTcm1ZYVJnQ2o1dFduRE9uVE05c0JhUnhMLW1VMGdPTVFEYmVCM1QxSVNqb19DcWF5OENvckpseTVPRkpsN3F1LUh6YVlLRDRsb1ZyVW9DRUF4dWNBQWxTaTdOejdPWFQ3S3FLOGcxeTJaRzNYMlRUWVRoOWZjVVZ3QUUyb0h6UEY4MUdVM3hLOGpPM3F3QjZULXQwVU91cHVHcFYxNkx0S0twMXRKcWg4d0VDb3IxdUpROE51d2htQ0NfZDTSAeABQVVfeXFMUG1hMXBueXRTazVpcE1Ldm5zMlpEc0Z3dmw5bDRHREh6X3NRUUNndjZ1S2EzalRUYmdlTHhaZE5qVUN4bERjTVg1TFBiY1U0TGJiam1GQU9QOXZocVEzRmVtdGV6THJORW5rWVVZNnF3anJCbVktQXlKNGVSZy14VlhISERETDRTRU5fVWRWbGNPUVR6bXZQRzgzWTZKREJOLXdXOEJ4SnJNYVVFWkdsZTZHWDE3MFFHVHFjSlA2b1lxNEE5MGpkeVk3RFoteWJLV1hFam1nS0hUMV8zbEN3cnA?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "6f67ba625f5783b1",
+      "title": "Siemens Advances Physical AI Trials For Supply Chain Flow",
+      "source": "Supply Chain Digital",
+      "date": "2026-12-01T11:30:22.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVZEamZKN21lSGh4Nk5tR1E1MjhNNkNRTlFXUmVoTGZJZ0NSajBfM3ppNmpxcm5MLUdDdndyQU56VUxJUVB2Ym9uX0RqN25MekpVcWE2b1JOcVo2Z25KSVJQbExWYVRyMy1qMDd4QjVEVlR6akNabDVzVjhNVHVYNk13RHNZa2p5Y2NKZXdJZDRLelhVMlVEZEYwUUQ1T1ZwLXNyRDYwVGNMd0dKRFRab3BNeXB3UUU?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-02T01:03:14.307Z"
+    },
+    {
+      "id": "5d0bec934bb7b40c",
+      "title": "How Amazon, Kohl’s, and Walmart approach agentic commerce",
+      "source": "Marketing Tech News",
+      "date": "2026-12-01T10:06:41.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEhjSTA1ZXZiVldRc3dSSjZrQmh4TXIwUXZ0a25LSnVVUURiZkN6M01oQlZhWW54bTB6ZW5Nb3dPTzFLRk5SR2Y5NWtoRnFLeHhLRU1PY25ocGtZME53ejhhQlhydmxpZVQtYjJKUnZvRnlrYnlXM0tlQldoQmNxbndOMA?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "341897798707470f",
+      "title": "HPE Advances Agentic AI with NVIDIA to Give Enterprises Control Over AI Agents, Data, and Token Costs",
+      "source": "FinancialContent",
+      "date": "2026-12-01T10:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUUZRU3RyZnlkRzRtVHhUcktnakdUTjR4MGdOMGFHeUk4RDM1dXJiNFQzZVVvZEZCWDR1dXF4SDJjeHJOS2VET0wtZjYwNWdBYk9iQWZCOEhwT1J4d2RYUWZWaGRpYnpRTHdGdlVJVEJmVWh1cU0zMU1YLXhKeHlvSjJkZUVFY2hxM3lrX2xucW85R0FyMVpORmdwMEdZRThtNXdSM0hXYmpqTU00dXBIVmM1NXpzM3JDVlhBLWpJOVdwSGJGT3h1a3pqbmNocThrdW5seDA0d3ZyRWVWU0d5VG85d2stS2tyaUZhMmFBeXdlLVkteHR1T18xbnR2UQ?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "b67fc708febc49ae",
+      "title": "Cloudera launches Maui to bring AI agents to enterprise data",
+      "source": "varindia",
+      "date": "2026-12-01T09:16:50.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzB1aUdXTTkyVVNlZl9lejBmeC10alYxSE92cHVjTHZXQTJxbXFaZnVCcm1Vd21vSF9qMklmb3hmeWRpQU0teHRuY3ZTQjFGSFZGT1VSRkRNeFZsUXNhT0ZtU0hSeG03b01HNjd5T0s4M3dtMzlfbG4yRzlaVGk0c1h3LWNqTUxJbEhDNXY4dk1wUGRk?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "0c4e91bd2431ac75",
+      "title": "Kantar Media Compass Q3 2026 puts microdrama in focus",
+      "source": "MediaBrief",
+      "date": "2026-12-01T09:07:35.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaXE3THJhTjlFNzRoXzJrUlhuckhRZ2FHTTZlMXNhOXBPTE5iX3hzblZ6ZTQxVXBXXzRxalhYQllobG8yR0VJQXdfREdIWWJiX3FUaXlzYVhraGYzTE82YWg4WnhiQ0thcWNmcjRDdEE5RzBHakJDT0N3R2VBNmhTbnlYTQ?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-02T01:03:15.480Z"
+    },
+    {
+      "id": "cf4d2d1b8845b6f6",
+      "title": "FinancialContent - Visium, Bootstrapped for Eight Years, Now at a $20 Million Run Rate, Raises $9 Million to Scale Agentic AI Across Life Sciences and Specialty Chemicals",
+      "source": "FinancialContent",
+      "date": "2026-12-01T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOOGtVWWlqcTRJel9OWHhuMm5VYjFrSVM5NzluZGdObWZMY3hYakNGajNzMWZSa0h5MHBocWkxM2ZtNzl3RDAwSVc5d1dsRlNvZldWZ1pTZWktaWxCMlpqbVROaVBRbW9fUl9mY1RKZFNhcXpLZURPQlVHcjVmTUhBSlpGd3hDeVFYNHk3RzRNTlc2SDd2bG5DZ01RbkVPWGlvb0dvdTFYZ2hqZ3hUamh0bWxyYlFjelJsYXFMVnh4ODdzeV85MXNFSjRiLVJWaVY5UnN2Y0NTb0lCdW5nNjk1YUdONTM4UHU0Ml9SaF9odWl0aF9uQW5jTllOZmlRRjVQRnFtR1h0WXdWNDFmbjNaRG1MaVJLcUtxY1c5Qng3cnQ2V2ZrajdMelV2Mzl5N20zRU5iMFpnSHNzaEIt?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-02T01:03:10.997Z"
+    },
+    {
+      "id": "63966ec251e8cdb3",
+      "title": "Auburn, South Korean researchers advance AI-powered manufacturing systems",
+      "source": "Auburn University",
+      "date": "2026-11-30T22:55:31.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaW9EVzN4VFAzX2FwX2c2Vy1aVDJmQi1WTmN5dGtYOXBjOTJybms2YUdBWVBXLWltNGpDOEZIYW12QnBVcEVsVjFHcl9yNDJiQzVJdHVqUTRfbkxzS2pXdU0wLTJkeE5kZjBVMVVjeTlheEtSRXgzZy1HRGtUZWQ3aTM2bUY3dDlxdWdPQ25WcXpXVjljOVlKckM2TjVmdlNSZVhLTDM1MkYyS1Zo?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-02T01:03:17.675Z"
+    },
+    {
+      "id": "406c33dcfe720a09",
+      "title": "Agentic Commerce — Why Online Retailers Must Now Optimize for AI",
+      "source": "The Korea Daily",
+      "date": "2026-11-30T22:40:50.000Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TdWVrRTFwRkdoZHczQk9UZ3daSlBPay1DQTY2b0Y1WklOTkZfemFsNFZROG9CcVh2QWhLc2hoQjJ3Tktaa21XYXhhWUp3dDhqMndmVl9UaVpsVzBUb25kbFNJSDhXQzdqUC1USjlKNA?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
+    {
+      "id": "c01eb745ae9cb644",
+      "title": "Cloudera Introduces Maui, Bringing Agentic AI to Enterprise Data Wherever It Runs",
+      "source": "HPCwire",
+      "date": "2026-11-30T22:28:50.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGNYZGRsZW0xVWFwMm5ZaWNQYWdIa0QxV1NBVWVHd2t5dzdNMnF5Vk1LM2F0LWFicWF0TzRDam1LWTUyd0pXMkRqc2VCREE2SVpLaGRIT0FUTnphUFZMU2t0VkdYa1BMZG9MYXZBclJmUnY4MUVPcnNSSmc1RkFVZVZENHg3d0o5U2NwcFlfa2pmVUZETG1NOUlXMGtUVmcwcnhiTUJLVEtzbEYwTEZWaEhvNWFiZDByVFB5cU8xb2hSWHlRS0VTNlV3?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "69db6b157e985e13",
+      "title": "The Supply Side: Retailers work to set rules, ease of use for agentic commerce",
+      "source": "Talk Business & Politics",
+      "date": "2026-11-30T21:46:28.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnhlRDR6aHNEb0trODZ3bHd1M1QtcmlRX1lKOTJjcXhDUDM0SEFiYk9Ebm1LM1dsVmNGMlgxb3dlNnRxSWFyamJBcEtxUWdYc0pfdzJFU1NJUS1TWnU4UmFpUU5XbXVQbWFTbW5lMk94WG5tS3RHbXB1MGZwNC1XZXZoQ3hUV0s5QnhYbHJwcmVBTWhZdnRxdTBIdk1tMnBwRnhUdTdteVlRY3FISkxr?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-02T01:03:12.250Z"
+    },
     {
       "id": "10680abbc57e76d8",
       "title": "5 executives on the benefits — and risks — of personal AI agents to their customers",
@@ -841,6 +1045,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-11-24T16:54:17.805Z"
+    },
+    {
+      "id": "8097f58ba450eff0",
+      "title": "Moody's Launches Zero-Copy Data Sharing",
+      "source": "Wisevoter",
+      "date": "2026-11-24T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1hCOTNneHptdTNrV1pfV2Jnak40aDlGazNhSWVJMDFKODVVLTZIVnEyY3hNTGNlR1ZqYlczWVlZU2lUbDlEbzk2Q1B1RTJaV3pfN1J3VlBKandzcEd6d1lRd3djcnJuYzQ0anBmLWFUc2I2aS1UVkJuQlJqTTM5NHRfTVE?oc=5",
+      "category": "NielsenIQ",
+      "query": "NielsenIQ Snowflake",
+      "firstSeen": "2026-12-02T01:03:07.989Z"
     },
     {
       "id": "43dc10c24f1ffa3b",
@@ -4673,6 +4887,16 @@
       "firstSeen": "2026-10-22T11:03:59.746Z"
     },
     {
+      "id": "2c7914e34e042cd2",
+      "title": "Can DigitalOcean Holdings (DOCN) Stay Cheap As AI Hopes Build?",
+      "source": "Yahoo Finance",
+      "date": "2026-10-22T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPblljcVdWRmphYW9aa0pqaDhDa1JHVEYwUUk4UV9ja1lpZFJfd0hvSDNibmFDZ1o2eUVUVzE5VXpKbjRyYjVONXJxSWpiZEVIVWdHekJXZHhtZVpYei1CMkZZeG8wbUhoSjhUakN1amNFaFdzWjBTMEJmM0pRQnRsX2VudjkzaWFnTGtBbHhkLWd0V28xX2s3SExIQjlKMzByUy02LQ?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-02T01:03:05.932Z"
+    },
+    {
       "id": "9ae8136a2fec4281",
       "title": "AI-Powered Digital Twins Transform Semiconductor Manufacturing",
       "source": "TimesTech",
@@ -5081,6 +5305,16 @@
       "category": "AI trends",
       "query": "AI supply chain automation",
       "firstSeen": "2026-11-01T12:35:58.328Z"
+    },
+    {
+      "id": "a5136b482469e116",
+      "title": "Amadeus partners with Nvidia to explore the future of flight search",
+      "source": "Travolution",
+      "date": "2026-10-21T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUt4bVFlVDQ2QWg2amlOZGwxbnNaZEZ3NVFoTVlLY1ItWTEzTk5OQUo1M2s5T1ZYeGp0Z3hfU1VrWTZCX1lOZ2ZKc29HQnlQV0ZIdVpNc29qeTQzeFdpYVBnc1lZTEhqYzZaeVltTEZXeFNzT1dIeExOQTkwWVdVazNVMXR3OUo1SDd4dlNWV2VOMk4wV0owd2Z3SnU5dlFQTjlucw?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus IT Group partnership",
+      "firstSeen": "2026-12-02T01:03:02.630Z"
     },
     {
       "id": "5e276087e05e27cc",
@@ -6041,6 +6275,16 @@
       "category": "Bright Data",
       "query": "Bright Data partnership",
       "firstSeen": "2026-10-28T12:01:35.429Z"
+    },
+    {
+      "id": "4dc443066da87dbb",
+      "title": "Linux Foundation Launches BUILD Foundation for Large-Scale, Multi-Language Build and Test Systems",
+      "source": "HPCwire",
+      "date": "2026-10-14T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHlJU0RPd0JNOEZmWUQwaXY3Wm82UXZqd2lYSmxSZ2lHdEQ4SUVzVkFPTXFBOUNjN3ViblZ3NDZpMGhVbVYySlJKUVRSQmtJUDVsbjhJRzRHMHdsT0JqSEdfWDRsZHQ1azdRU0lrc1NXeXdxSzNGU0dvS3UwUWJkWVNoVnlQbS1lejF6aTlrT0tBYV91RFk2aTl6ZzlNRjdYSDNzQmN3QmhmbV94a1ZYdGJfeXQ1UUpPRlNZbENEX29CUE90cTZJOWVVUzZ6NHBGR1J1dlRrcW1aUE5XNmdTcVJPX3gyZkxG?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data Snowflake",
+      "firstSeen": "2026-12-02T01:03:04.735Z"
     },
     {
       "id": "60ad6e59c85507d7",
@@ -7391,6 +7635,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-11-02T14:38:52.657Z"
+    },
+    {
+      "id": "816abdd797a5445a",
+      "title": "Teradyne invests in Bright Machines to advance AI infrastructure manufacturing",
+      "source": "Robotics & Automation News",
+      "date": "2026-10-05T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVTM2RkltNHZiYlRidTVZVWlwM3BTYVI1N1M1cnljcGhhMzdOVmU5ZE5UMDBVUUVnRWRJX0FrN1BtbW96OW5pVkZjMGdCbkdWUThFbGVDaS1XWHhxaHpaVDFYY3BMdFAxbGh6Yk1yV2xFZzdSbnJMUkVONTJZdjRZa2NFUHd1NVpKU21ZNWJTdExScS1FOEM3RjBYa2hHNGZmQjFKLTF0MHpGUnd4aGZNTmFicjZWbndVUG5MdjYtRjZ0aEFXUW9WNGlXYnhmVXRj?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-02T01:03:05.932Z"
     },
     {
       "id": "096d7d96e86908b9",
@@ -17983,6 +18237,16 @@
       "firstSeen": "2026-10-11T12:00:48.867Z"
     },
     {
+      "id": "36b4e7579dad1533",
+      "title": "Blue Yonder Unveils NVIDIA-Powered Platform to Build Specialized Supply Chain AI agents",
+      "source": "Construction Business News Middle East",
+      "date": "2026-05-19T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGh5OV9VSDR4WGlPRjhaV0ROeXpwaDlMczhHaTlQRUJxeWkxeVNkWS1vQmNVcTBvN1FhVFpPUkZlelN0T0xLVWhPVHE4aTJRMlFOTE9jZFJGTV9sT3ZleWotV0lJeDBVc0lDZktZMXVheEt4ckpINldlVEktTDl0NEo5YzZqMGNmZHI3dTdyN3l5STFPOTl2SUF6VWxGa1U1dVV5bS1ST1VVSFpIeHZ2MzJvYl9DalpQLXdxY2RvM09MSzg?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-02T01:03:00.690Z"
+    },
+    {
       "id": "3f8971a6a1979fcb",
       "title": "ICON 2026 - Blue Yonder partners with NVIDIA for its model factory, as it targets owned - not rented - intelligence",
       "source": "Diginomica",
@@ -20941,16 +21205,6 @@
       "category": "AVEVA",
       "query": "AVEVA partnership",
       "firstSeen": "2026-08-24T08:26:14.343Z"
-    },
-    {
-      "id": "b52f8c063df9c82c",
-      "title": "Announcing the 2025 Geo and Global AWS Partners of the Year",
-      "source": "Amazon Web Services (AWS)",
-      "date": "2025-12-01T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHJxZkJjQWJPMjJJREk4R2xrU0lCcEU3OV9GcVlnWlFYWUlUZzZZNS1ZRk11WGltcVh2Q1NQaUVVZ1h3TC1DSVdocU1zQWxaVlF5QVNyazlwZkxKRG9fREJnck5JYXNVMGlLWkc1Y2w1cjNnbzdnX0FsUU9XRVZucHN0b19Yb3N2RDBaVjZUNGJ0RWc0UWllcA?oc=5",
-      "category": "Bright Data",
-      "query": "Bright Data Snowflake",
-      "firstSeen": "2026-10-21T11:04:16.572Z"
     }
   ]
 }
