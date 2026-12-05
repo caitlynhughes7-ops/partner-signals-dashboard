@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:15:40.745Z",
+  "lastUpdated": "2026-12-05T15:08:05.634Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2123,
+  "totalEntries": 2131,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -410,9 +410,50 @@
     "3d2fd58d7a46c3df",
     "a3a59239566cdfef",
     "35fc8ec264c005ed",
-    "3c295d88fb02279f"
+    "3c295d88fb02279f",
+    "a8e75049a5c97ac9"
   ],
   "entries": [
+    {
+      "id": "1d9320de30b2ccaf",
+      "title": "Google launches Agentic Data Cloud for AI workflows",
+      "source": "TechGig",
+      "date": "2026-12-05T03:46:50.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXZGSnA3eWdBbmd5aWlkY3loaU9RTW9sejFSN0hkSUg4QUtwMDBJc2ZkT0xySGE2RHo4ZHZIVEFtYmZLSUxMWkIwZEdsbUQySXVZS2R3eHVlSVhubTJqc3ZLRHVwUG1jOER6c2Vkbnp2bWJ3bDRFRWNuNjNlV19SRjRoVVQxUkV6eDRnYmZzSlNoQlhhTVk2UzJhY1N5WGN3emVzdTBaYjLSAZgBQVVfeXFMTmhSM0Z0dHh4YU1GY0VQOHNWRE10bktjSUlnSWxxc1BFcE85SC1GTUh2TFNHY3RPWHVpR3ZITXlqWUpNM0tyby1ZZFlMQ1dBeG00THFSSHNXWG5NVjVkRnEtLUFrVzZ0UzBkdzB3V3JCTS1tSjJVUHlKSFM2WTNsbWNydWVoWHZNWjY1YUdRYW5HaTZ2RVEzUDc?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-05T15:08:04.392Z"
+    },
+    {
+      "id": "ba2bc09988f341b3",
+      "title": "A 13-Year Evolution: From The OT Stack To The Interoperable Industrial Technology Stack",
+      "source": "Automation World",
+      "date": "2026-12-05T02:51:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNHlqdUpZZTVheGRQOHdCMGs0bVk2QTNVOUMzRVRxRC1YYjJKaEJhWnNjUldtLUI2Ti1oVDEyZ2dRNXFLelZQVjZLNGxMc0Q0SFlOMDNWclNaSHc3V3BCdlNibkN3Mk1NYmRmeWFEQVZnbXc0YzZEWG5zNlhMdXIyWWZlQzNNRlV6NGFjRUtXLVIwRHVhZ2NySjZpc3ZsVGdRUFIyV3RXYlMyUjZEalBMS1RqcVBoOXktMm9oRG4yemRTRGFBT3REdjNPS1NjWEdiS0R4M0xtYlZVMm9kYmc?oc=5",
+      "category": "AI trends",
+      "query": "industrial AI IT OT convergence",
+      "firstSeen": "2026-12-05T15:08:00.786Z"
+    },
+    {
+      "id": "e55a9efcba546816",
+      "title": "Farms, factories, firms gain traction on AI agent adoption",
+      "source": "China Daily",
+      "date": "2026-12-05T01:10:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmZXTUlNQWVDajAxVm5HcTA2RGR2VXRsLVRaOTlmaVZRd1I1cXlMZE93ZGoyZkhGT00tMmdKY0VsWjNETF9CLUlZZlVScENYVWxkcnIwenRBb0RJS3FrdHVWNWY3WDMtWjdOWWlSSGtnTXItRTFITDN3MTEwLTROb2psLXB2TjA2WF9NRkdYZEwwaGpVRFVTSA?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-05T15:07:58.411Z"
+    },
+    {
+      "id": "d80ab8f13e582dac",
+      "title": "Rockwell Automation and NVIDIA Demonstrate Offline Agentic AI for Industrial Automation",
+      "source": "ARC Advisory",
+      "date": "2026-12-04T12:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa05pSm4tdVdEUmRDc09yZzlZZ1FPY2xZanJFRE1jQU9sOHNENDVyQUZpTmlJZEZEakJ0SGt5M2VxcUN3dFhJWlpyaVViZUVTc3FtVHVKOU9SRFI1eWZ6Qlpqa3Y2TTVTVG1ZbjJ6cTJyTlVZbUdxRlRXay1wM2dQbkstMlJ3RzVidHhYY1EzYndzM000V3VVYUcyLXQ5Wmg5Q3h6Rk9NV3dqSjQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-05T15:07:58.411Z"
+    },
     {
       "id": "c8036479da8ee484",
       "title": "How Agentic Productivity Gains Change the Factory Upgrade-or-Relocate Decision",
@@ -474,6 +515,16 @@
       "firstSeen": "2026-12-04T14:15:33.397Z"
     },
     {
+      "id": "f4d4e6e8f12b979d",
+      "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+      "source": "TradingView",
+      "date": "2026-12-03T19:49:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQczBqNHlaeTA4Qk5kWDc2Wnkzb3NnWl9rSHdfWnhhTjNETldNWGstNWRVMkZ6Y09ObnE5eWdLbl9oMlBGMVpYWFlOdDlOeDNuU1JxYWE0MjFxb2dSaS1CYWFJSENvakxTR29saWt3REpfWkZHY1pxeWJEc2I0SXhtSWptTzMtWUNobFFmRGphc3ZqajR4RkZCYUY5QkxCMzJWcUM1VndwdlJRWmQzQkFTc3BkTjgzWXp2RlpoSFhKM1dMT0dVV0JGYUprMFliWThRbmlaTDJUdlpmMTEwOTBTOTJ6TGFxb2ppcHlyM0xlQmFTLTNmdmc?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-05T15:07:58.411Z"
+    },
+    {
       "id": "268fa0bb87ee1b7e",
       "title": "Headless, Open, and Secure: Meet The New Workday Data Cloud",
       "source": "Workday Blog",
@@ -502,6 +553,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-04T14:15:34.617Z"
+    },
+    {
+      "id": "57a847e6280e45d7",
+      "title": "Lutz Beck: Transforming Enterprise Culture with Agentic AI",
+      "source": "AI Magazine",
+      "date": "2026-12-03T13:32:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3drOXV2YXliUVZqWlRyN0U1Y1N6TkduSWMtSlpWQ0VCSV9vYWtyVjdINWFzSmtuT2xRTWxfMHUtMkxxODNBY2V5UWRKeVZnRC1NUVhoTXlleFhnWWFxaFlRWjJvUmdCaW1UYW9femJoaE5EQ29UVktlSXk3WExUczIwQW9PNEotQkREUnJn?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-05T15:07:58.411Z"
     },
     {
       "id": "0cdc2acab8a359b7",
@@ -622,6 +683,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-03T06:07:45.579Z"
+    },
+    {
+      "id": "1b2d9d88c8528703",
+      "title": "Agentic AI in retail: How retailers can find opportunity in uncertainty",
+      "source": "Capgemini",
+      "date": "2026-12-02T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGlSM3dnUUZ4WUNFTUZkTjJmNE9oTDRZT3F5cnZlVkJaUF9CSGtaVG9qM2phRTU5VzM1SlVRcVZlSlE1cFZyaUp6MWlyX19KMktfN3UxUHZpM1VLRFRoNWx1aF9jenp1NWZtdXVhcWpfQUtFWG05TmkxQWlOTkZZLWp4MzBYTkhSakFFS3I5Wm1YQUhLMlRobFZ4TXdEelUzMHI2VmlrRDg2QU5TamE0YzE0cjFFQW1hLXlORlJLcjl5MEZO?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-05T15:07:59.617Z"
     },
     {
       "id": "6b49b91914f4e117",
@@ -2232,6 +2303,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-04T14:15:39.681Z"
+    },
+    {
+      "id": "59024078cd976bdc",
+      "title": "Azure Cobalt 200 VMs now generally available",
+      "source": "ET Datacenters",
+      "date": "2026-11-18T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlZkbl85d1djX0ZDcEh5RUJTRHIzVzNlcFRobUhNTnhmaW90SFFrNGFoYkItVm5TZGFTNXBFTF9DRV9UWTFraXF4cG1UX3BnYVRtUTFmT0lTQ08xUG1lRTJFeUlyVDBoOTRvSmk0MXktWXk5bTh0NjhOM0d0WmJPVXlUQnlRclpreHJoRVhJMUNIaGd2X2ZEcnVnWm9WcUcweDRNSDF0cXBFeFB2a0dJNVdxZlkxWFF0dDBJMEJkRkxJM0JOUFhOa0pzMHRDcnfSAdQBQVVfeXFMTmlKZnRDR3h6YkJDZkpnV3dmSGFjWjBEVGFSWU5UU0t6WGpWWk1PZmFWelV0TlpWTVJaSm5DemZoV0hGeTJaeTVCZDI3em9UNk1Vck5UOVVxblZ3bTFKY2ZuMnhsaUFySXpIQnMzVDgxX0hwSklBNVVERDBkMEtBQjFyZjVOUFpXTUt3VF9uUmpNUDFQNzBxTFNKS3lxUVZNUFBsdGZfM1NNdndzX1VQODQ5VUtnS2tiWXRINjl2X19OQllwWUVtZmEteU9DdHNrYmZBX2k?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus Snowflake",
+      "firstSeen": "2026-12-05T15:07:48.664Z"
     },
     {
       "id": "7e1f56b53796176c",
