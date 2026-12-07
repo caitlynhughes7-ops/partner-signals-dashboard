@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:08:35.781Z",
+  "lastUpdated": "2026-12-07T18:19:28.308Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2140,
+  "totalEntries": 2152,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -412,9 +412,91 @@
     "35fc8ec264c005ed",
     "3c295d88fb02279f",
     "a8e75049a5c97ac9",
-    "aeb5e41282a0c6f9"
+    "aeb5e41282a0c6f9",
+    "2eededf45841e2be",
+    "c086f95e73cfb33d"
   ],
   "entries": [
+    {
+      "id": "9fc9b4ede8251728",
+      "title": "In-Store Media’s 2027 Breakout Depends on Making the Store Buyable",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-07T17:03:47.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNzNvOHBZNVZNaVBPSjViSkFick02LXNvN2FCQTJ5NTJrSFlVanBNQzR2RUVMSnNua3NhcGcwMlUxZklVUlNIM1dlNEJjUmhBZUJkckdnSEwwS2FoazJYUjRKb3RKRi1WV05mVWpRYXVCeXluNkFJMHZmbWxoNTl6Sk9xTFNDZDlUV3hoSkNyZ2o5UTZBNzRDbFFfTl81MUhsOGRHNWFNX0ltLUlBY1lKM3FtdmZNS01I?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-07T18:19:25.969Z"
+    },
+    {
+      "id": "3d25658e16a19018",
+      "title": "Cyber Week Was A Wake-Up Call For Agentic Commerce",
+      "source": "WWD",
+      "date": "2026-12-07T15:37:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlh5VzRKT3AwZUlSY2E5T2dJdE9tQllLT1VQXy16RHZYM3dSTENCR05aMEdsUnRQQkNyVTg3QjNzLVJWV1JtMHpTX3JSNndpdUI2b3pFX3BWSkJCeU5IVGplM1JDTXE3dXZYQVRzMHhkMEZHcFBqTlA2NTlnWG9aaExRODI5U2NES0pFdzhUX1NDWDRqX3h4bVVDeUt3VF84MFFCbkZ2U3A?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-07T18:19:22.348Z"
+    },
+    {
+      "id": "c9e2fbeb1bf4b294",
+      "title": "How retailers can prepare now for an agentic future",
+      "source": "EY",
+      "date": "2026-12-07T15:12:09.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnpvSC0zQXotNkN1UTRKdGFJdjV1UjZ2VzdZeElDTmU5R0V4bnUyLUpSUU1oSEZEelotNGtmLW5BY3ZUNmZTQURWTGxTaVc2ZDJEMFU4LTVWQWplSlExU3VQQVJCTXhSQlczaElUTVk1OXpPdnJWVG0wLW5pcnZzWGZaU2pnUDlrdDVPNUphN1RjT3FveEdrVTZVb1NPdjFLUGpiZElNWmg?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-07T18:19:22.348Z"
+    },
+    {
+      "id": "c5c8d50f3ed4573c",
+      "title": "Agentic commerce is here, but are payments ready for AI to take the reins?",
+      "source": "IT Brief UK",
+      "date": "2026-12-07T08:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWo0cGVlWUpfa19pMzJkbGtRTDlLSlBBVkFxanNmSHRkNlh2SGRjbndBV0tSVDdRbUJETTBiV3BuZEFoTXlRam41WHg0LWNUVDhmd1VMTEJKVFFOaXdzWGZzUmZ1djBLSUNVM290R0daYXRRN0xRczlscHM5TTN3WDZEOFNMN2JaTG5mdkgxSTZzWDdpdDkwTkI2TWgyd0RyU1E?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-07T18:19:22.348Z"
+    },
+    {
+      "id": "989ec77498dc8194",
+      "title": "Contentsquare Partners with Dust to Power AI Agents with Customer Experience Data",
+      "source": "CMS Critic",
+      "date": "2026-12-07T05:03:03.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHpLMXkwVzNTYWU2ZWlJNXd6bzZ5TWdfNWtoYjM3X2p3cmJMalZoUVR6aDJ0OXNJeklaR093akhoWFZMRnRfVlN5N1lUZUZzc0o0MVI4a1RzeEVLNzVjYl9QbXl4QXBGRXZ4bkg3Q2VjTVhjc3hfMjZkUTJVeF9OV3dYelJSaVVMU2pFcjlEblMwVEFhU2JqZmpFcjd6TlROd21LcXJCWmY5alNWYUIyVmpSQm1CNi1qcXMzbmJidw?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-07T18:19:01.705Z"
+    },
+    {
+      "id": "b50a5b61059115cd",
+      "title": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
+      "source": "digitimes",
+      "date": "2026-12-07T04:39:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXFERkFiXzFtRFNyUGFtODE2dmp3R2RoQTg4aU5FQjQtbjEyVWNtNTBnRzdhLVAtc0hSLUMwODBJWm1TZ0VHMUJFcHE2cnQ0aTR0RHMwMGRIVlF2c2lIYjdra05GbmZ1aGlYNHhObHcxOGZKanVaUFJEYzJOQk5odWtyckV5WDBZM2I3UnVCSnhOU0VTOWp5TzRmUlR4Zw?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA industrial software",
+      "firstSeen": "2026-12-07T18:18:59.712Z"
+    },
+    {
+      "id": "5fecdad24290e84b",
+      "title": "Contentsquare & Klaviyo Partner to Turn Behavioral Data Into Instant Marketing Actions",
+      "source": "CMS Critic",
+      "date": "2026-12-07T03:11:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzdDWEpKVlRKU0VIdXV5Yi1td3BzdkhacXpyMW84TUk1LTNGRXF6ZC0zYzltMzJWaVdqV053M2ZuOWFzcVZkWllYQjlnYzg4b2RYTDhpM2o5UGFtNWpndl9JOHVmb2U5U245ajRsTW1KbGpVcGFaQmhzNEp3a0hRdENvb2FVQWVscGEySXg3SDZ3cWJ6SVp4WFRJQlFsQy1Vd3N5dzZUUHIyTlVzOC1nX0RRRUt4eVpqaWo3QmVMUXlKdWM?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-07T18:19:01.705Z"
+    },
+    {
+      "id": "0009f2acfbda8e98",
+      "title": "Workday Data Cloud Provides The Data, Context, and Governance Needed for Enterprise AI",
+      "source": "Workday Blog",
+      "date": "2026-12-06T22:11:17.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQjQ1VTFjU3JNV3NpWU9qUlZTS1JMU3VZa3lPbVlMX1lRUTNNcVVoTWpGb0x0TVYwSWNUSXBfeXdUMUNuaUtRVDdrSEFHVXVCUXN5N3RfX01IMkRNNEszYUJpTk1PZEU0OFF6enhTX3NMazNS?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-07T18:19:27.125Z"
+    },
     {
       "id": "1d9320de30b2ccaf",
       "title": "Google launches Agentic Data Cloud for AI workflows",
@@ -466,6 +548,16 @@
       "firstSeen": "2026-12-05T15:07:58.411Z"
     },
     {
+      "id": "09501a36774936cb",
+      "title": "Opinion: Beyond the Golden Quarter – Building a More Resilient Retail Supply Chain",
+      "source": "EME Outlook Magazine",
+      "date": "2026-12-04T11:36:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYl9ZVnI3OHNGNWxtTUsxMGFMQXRtU2p6YlFmbExYZU1YXzJqS21COWxVRHBhNzNGNUczRjNleHhSeklYNVZaSDNuZVNCaTVhWVMwYUd6ZzRrMWh6emdtU0RJSXNSQ2t6RVBLaTlET0Q4b2dGYlFVM2V5dzc2YXEyMEVnS0FSLWVfZXllVC1FQTVUSmdXbUFsRUp4dldoUlFQZWxLX1o3Vk9MTWp2SlR1QU9GSHBxVFBYNXpXdnFTQW51clFDdXc?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-07T18:19:09.924Z"
+    },
+    {
       "id": "68dcafbf659a1ea5",
       "title": "OSIsoft - Industrial Data Historian Software",
       "source": "yespress.io",
@@ -474,6 +566,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-12-06T15:08:07.504Z"
+    },
+    {
+      "id": "ffc99e48fd39dd56",
+      "title": "Snowflake at AWS re:Invent| Nov. 30 - Dec. 4, 2026",
+      "source": "Snowflake",
+      "date": "2026-12-04T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaeEwtNS1uT25jcVdZR3RtcXJrVnRodk05eEFnWTNZUWI2Vmc2c3dueF9JZUYzenZrcG1NalRCeDJRYUkyeVVDdURIOVVSUG9jRUlhcA?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-07T18:19:27.125Z"
     },
     {
       "id": "c8036479da8ee484",
@@ -566,6 +668,16 @@
       "firstSeen": "2026-12-04T14:15:39.681Z"
     },
     {
+      "id": "8d8273258f761df5",
+      "title": "Blue Yonder Appoints Salil Joshi to Interim CEO Role",
+      "source": "theaisoftwarereport.com",
+      "date": "2026-12-03T17:51:16.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0VBdWI5aXQzVTdmcmpEbnN5LVZCandpMU5Ra0dqVmprRmVfdXhrNmRIR0NfWDdCakRRN21ULVVENjlRaF9BQU5nMFBHZXpBTU13cndCQ2hNSjBYYllobVhDZmZxZndJQkNpelNfQXM3M3Z3NV8wVGp2c3k2cDRLdzJJVHN0SnFhRkJQZkl3?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-07T18:19:09.924Z"
+    },
+    {
       "id": "18bd6a1ab5ed87f2",
       "title": "Doc2DT: AI that turns robot drawings into digital twins",
       "source": "Tech Xplore",
@@ -634,6 +746,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-06T15:08:35.779Z"
+    },
+    {
+      "id": "8745f1bcfb56e58d",
+      "title": "An AI-driven digital twin framework for adaptive and inclusive building evacuation planning for persons with disabilities",
+      "source": "Frontiers",
+      "date": "2026-12-03T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkVnQ3X1AwckVDNG5YMWtyUVAzdzFwNFZOcGdfX0xaWnV0amhZWE9XbDE0ZUs0WERfMHp4N01PWU9PM3FRX01WNjVMSEVEWUtNV2xwVUV3?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-07T18:19:28.305Z"
     },
     {
       "id": "d917489c60eb04e2",
@@ -734,6 +856,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-03T06:07:45.579Z"
+    },
+    {
+      "id": "cee7dd25a43718d8",
+      "title": "PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services",
+      "source": "Industrial Cyber",
+      "date": "2026-12-02T10:13:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-07T18:19:21.162Z"
     },
     {
       "id": "1b2d9d88c8528703",
@@ -21804,16 +21936,6 @@
       "category": "Contentsquare",
       "query": "Contentsquare partnership",
       "firstSeen": "2026-08-02T19:16:56.796Z"
-    },
-    {
-      "id": "2eededf45841e2be",
-      "title": "The Best Web Scraping APIs for AI Models in 2026",
-      "source": "KDnuggets",
-      "date": "2025-12-07T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWFZoaS0ybmQtZUtUMnFkLUJXanVFQ3NDYTYweDVRdDh2TGRyTlZ0aGJLR0ZQcWhQaGZwbmF3Q3c1bkRWcFQ1ZkZfT0dEdGhWb3QxYVpRZHZqc083eWtrZEV1N192ZnhnTU51NGhvZWNUNnZuM2ZzMWRyQXNaRDgxME9YckQtMzBWNWluOHJOMWpNUEtRUWNCNg?oc=5",
-      "category": "Bright Data",
-      "query": "Bright Data web data AI",
-      "firstSeen": "2026-08-02T19:17:10.166Z"
     }
   ]
 }
