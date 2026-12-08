@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T18:19:28.308Z",
+  "lastUpdated": "2026-12-08T17:35:41.575Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2152,
+  "totalEntries": 2170,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -414,9 +414,133 @@
     "a8e75049a5c97ac9",
     "aeb5e41282a0c6f9",
     "2eededf45841e2be",
-    "c086f95e73cfb33d"
+    "c086f95e73cfb33d",
+    "303c882073fcd66f",
+    "dd1c51950a5b293c",
+    "0ad7781b7373814a",
+    "b7e2a7265cb02f09"
   ],
   "entries": [
+    {
+      "id": "a75c084a4f26d1bc",
+      "title": "Best Buy in data partnership with NielsenIQ",
+      "source": "Chain Store Age",
+      "date": "2026-12-08T17:12:35.000Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WWVCdjJCTG83cG1vektZdWwyQUNKWTI4S3dPc01FZ2l5MDlJeG5xMG1uRkpZT3BHdWxtZk9yMVBrbDFfb3l3Nlp2LVVrNmxTODVrclJsenJsXzhub01yT2szVEI5bTY0eGtIRmhR?oc=5",
+      "category": "NielsenIQ",
+      "query": "NielsenIQ partnership",
+      "firstSeen": "2026-12-08T17:35:31.899Z"
+    },
+    {
+      "id": "e1cb796c80d05977",
+      "title": "ACTAVA Launches Agent Cloud to Accelerate Enterprise AI Deployment",
+      "source": "Milwaukee Journal Sentinel",
+      "date": "2026-12-08T16:47:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1d0dVlTMXBEZDBaaHg5SlJKTUJnLUN3WTliUkhFVjk0SmRnRHhnRG1QeERwN21XdW1LenJ0ZmZHQzZpejFKX1FxVU5Jc2VoMFg1Y3owOEllaUkyYVhzYXNNTzBHa24tMkFVOVhrWEw4M2VkTmxxUGRtS1RIMWZYTlV0RXhBTDNmQi1lYl9hV3VZanZvMGFOZFFGaWVYOXBQTlo5OEhNVkViZ213clh6VC1uQlV2NGg0RjFr?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "caa94b680ffbbe9f",
+      "title": "How to trust AI agent payments",
+      "source": "Payments Dive",
+      "date": "2026-12-08T16:18:29.000Z",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NV3dFbkY5bzN5VUlOR1pUZzRxNy1EeFBCWXJhdDBuQVhYdTFBdVQ2UFdYQnZpdWJWNDRDaUo4enRQUnhZc0F6anBlMmhXUGlVMFlsRk9rLWJTbnRTaGNpanJhY0lQRW45dUh3S0wzUVhMWl9scmVMYTRxZWo?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-08T17:35:35.401Z"
+    },
+    {
+      "id": "6a594ad09ee8ae40",
+      "title": "Automation and artificial intelligence in manufacturing",
+      "source": "Oman Observer",
+      "date": "2026-12-08T15:20:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUNyVFRwRWd2NVVaZ2dDaWkxTlhQQXRIbHh0dWY1X2N4YWhxdGJwRkVSV3lFTXFnZXNGM3puUU5ReWgyRnBsYWtlZjhvbzJqSnVGbUVSZklESVlaVXhLazBzZ3YtWmw3amczbVZzN19oY0JNZjZSTjVjN29NT1dEM3g4OHVEbG5oc29hb21LVTJCUEMybm0xcFBGUWNBZlhwbjR1ai1ZQ1N3NEXSAVpBVV95cUxQYTYxMXdNSkNKb185UWUzYktxSkpPWHBJY3JoVFYyUERIV3ZuVFpuVVAzZ2RhVkJycV9fUTZsc0dlU3NjMl9rTUowNkwxNl9CTGlXWlZLMXJHOWc?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-08T17:35:37.803Z"
+    },
+    {
+      "id": "9ea766d7b224217e",
+      "title": "AS Watson accelerates AI-powered supply chain transformation across 55+ distribution centres globally",
+      "source": "Eco-Business",
+      "date": "2026-12-08T14:31:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFpWdl9pMkdJektzUHpUZFdUZG55TjlWTU9KaEp3TjdvTVY5aU9zZzBCWkJKNzFxMVR6QkVwZ28tVWVMek9XWTNudGYydGx3ekRocWVkTzhDOWxONEc2TXZJRlBpc3RMMTl5VDhUd1p2TUh0QzJCLTc5X1NMQjNrM1VDUDYzdjZqTV9VRFpSTkhBeDk0RVZBellfZWhXWUVHbjNXRW5jNkdLaDZYbjBMMG54bmdvbEFhUEZkZ2g2OXl4eTdCYm9tQlp3TWNxMS1CSkprXzhySkFVTFJOY0E?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-08T17:35:37.803Z"
+    },
+    {
+      "id": "121f08b7e9928f25",
+      "title": "ReFiBuy Media Network Launches With MCP Connector and Retailgentic EU Expansion",
+      "source": "www.newswire.com",
+      "date": "2026-12-08T13:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPampzM2NWRFp5cVNROFVSQnhNU005Qm9PT1N3bDlXNjBhcVRIdVVLeEQtdmRGZWZJSjNRYUd2Y1pMZEpoUC10SU5NdV85QzlKeC1zVzhqWWRZX1Uxd0xBRVhoNHpIdFNqRkFValZkNTlDamF5WTFPTTBRVjE4c0JnVWJ5NURsRU1ENGdoS3FmSEZFVWlyVmJxdFVOUEJJTDlxa3RLRENsZmZTR3JycHBoLTlVVUJTZzJMOEZLWVQ4RFJtTlgtS0otbGJVeVdyZURvaTZySW1oTWhvNUZ2ZHNTT1o3WHo?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-08T17:35:39.089Z"
+    },
+    {
+      "id": "f674a8e835b9ef81",
+      "title": "Salesforce vs. SAP: Who’s The Big Dog in Enterprise Apps/Agents/Data?",
+      "source": "Cloud Wars",
+      "date": "2026-12-08T12:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2JiZVJkRmx0YVlJdF9WeVVzV19JX0tqSkdQWU5DR3dxNVc2Rm1fTElmaTIycTYzbW5hSVhvbVFydmpMMVZ0MVpwX0dPSDVSUFN0MHQzMTlsOGk3WGdPbm4xY0dncFB0M01BY2cwWS0wTFZ1b1VyT0lnMzBrVWtOSW1FcW0xcjBiN1dPZEJKWTdCeTdFdUw5N2dYUGVGbzVYRnFSRzYzOEJYQQ?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "637d1989436b551a",
+      "title": "KaarTech and Lyzr partner to put governed AI agents to work inside the enterprise core",
+      "source": "BeBeez International",
+      "date": "2026-12-08T12:11:04.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzIzTWVOOWF3OWJneWdkdVF5LVNaOE96anRBZlBQcDFFZmc5ODRIMzF5X2Vhck5MdUJvc0N0OWtOR1VIYjVzalZneTFIMHBNR1BQMGVIQjlGejVnb0FGTWxaSEg2eUlPcXhzUmo5SUhndVBwam9oWWdlWVBuUkxZX1ZnMXp4MUFGelJQaXVnb0J6ZEVBaENfTU9BeVczaE5KUnpxcFlkcGhVOGdsb3NhbUtjTngtX0k?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "ecbab10f251522fa",
+      "title": "Agentic AI to transform pharma manufacturing, quality, clinical trials and R&D",
+      "source": "www.lupin.com",
+      "date": "2026-12-08T09:03:59.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc1hib3E0SUF0REI0MkhpMzVSRzRMWF9zNVNKRS1XOGdYR1BDc3pNclZhVUtGLXN1UWtUOVExaWUtRUEwU2haODVJZWliLXVSdVEwSDlIQVdFY2VwRmpmdlJPWFhOSGVYU1FUNjNkZ1J4bFFMODdUM1dqR0k1NVFYeE9TQUFYYTFSMXpmSFAtMDRaSmowZFVpazdxWDN2aXRPbEpvb3c3UG9LOGVmUWpqMGRZaEhwMExUWHZYWEhB?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-08T17:35:34.186Z"
+    },
+    {
+      "id": "565994fd61c3fd55",
+      "title": "Walmart Sees Higher Conversion Rates From AI Shoppers and an Opening to Gain Share",
+      "source": "PYMNTS.com",
+      "date": "2026-12-08T09:02:15.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONURlSGtZLTJiN0tzSFFFWGpheW54cFJockJtZUQzdzdBT01qcHZUYXk4aUhLUFFZQ0M0SkJsTk51RFAxQ25UWVV2WnNxMTh3ZF9tNUFvOVRsaklOQkU4RHQwTXduVnJKWlRxbFZ2dUpSYjh2YXczQWJYUHBxNTNPazR4N19IMFFmZTJ0Y3hFQlBVUS14Z0dXYXFFRGxjNDA0LUVtREw0eVBDUVktTDN3S0Q3djl3M3RhMENYZmo3NnU?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-08T17:35:35.401Z"
+    },
+    {
+      "id": "b01c7f7f7f4561f9",
+      "title": "Salesforce Tableau Next: How AI Agents Change Analytics",
+      "source": "Technology Magazine",
+      "date": "2026-12-07T18:32:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRnh4bFQ0ajdhVnYtZkJBUXRzaXJ6VUtEeHMtNjVFQ1NzNWpnTmtKbktQS3p0c1I2T3BvdGtiTEduQ2ZmUGRZZ19rUUZNay0weXhHLUNsbWU0eFFQZEdCUEtpeWkwakxBYmdDSk9uRFhFYWw4bnE1LWZ4ak14Q2dGM1paRjQ3Qkc2NFd5VWJZVTJXSlpTQlE3ZnNsUW5LSjA?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "c56ccd3045c8d55a",
+      "title": "Making AI More Human: Unifying Data, Empowering People, and Accelerating AI with AVEVA and Microsoft - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-07T18:07:39.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHJfdDFDRUJ2eEcteE8yeUtabDB1MmVMVVRFeUhfaUdzcDd5b2xLSnVwc2xyYmQ5MWdCeE1nSzB6cVplVm9MN1hEU2FlTngxN1JCSEVwcHFuVjJVTVZPd1pScTAydlVkTlRHei0xOGw5Zl9Ha3ltY3lMOWY3S0EyQ1ZqeWVoSUd5eXJ0OGFBRktvd3RDMnF6TzZR?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-08T17:35:11.694Z"
+    },
     {
       "id": "9fc9b4ede8251728",
       "title": "In-Store Media’s 2027 Breakout Depends on Making the Store Buyable",
@@ -458,6 +582,16 @@
       "firstSeen": "2026-12-07T18:19:22.348Z"
     },
     {
+      "id": "b5931de35ef41ad3",
+      "title": "India's Ad Market Heads Towards Rs 2 Trillion As Social Media, Retail Media And AI Reshape Advertising",
+      "source": "Open Magazine",
+      "date": "2026-12-07T06:10:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQXZwbTRVdF9pMEZScjhQTWdkMGQzdy1KaGhnQ2locFBEOUUxUlN2UlAwTE1XV1F1LUZZNzNiMjJYVHFDTUxxRExjUmcxTWpwakh3NTlmNmlUdTFaLTBMUzdYNHpqLXhOMXVEUnRiS3pjSWNMQlRZUHZneE41d2JVa0JQUHZFZGpNTUNraTNZbURTRGdJMTFXZGpoVzltWi1qbjh3VC1UZlNGcF9jOVRtS1BoUzg1ejdJMEtSY21ZRFhWQ0tOcENoZmM4NmJuTzNZNTdpQjUySDhZamNoclltNnFTc2ZrXzBFUTNsV0c3TUxkNUFlX2c?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-08T17:35:39.089Z"
+    },
+    {
       "id": "989ec77498dc8194",
       "title": "Contentsquare Partners with Dust to Power AI Agents with Customer Experience Data",
       "source": "CMS Critic",
@@ -486,6 +620,26 @@
       "category": "Contentsquare",
       "query": "Contentsquare partnership",
       "firstSeen": "2026-12-07T18:19:01.705Z"
+    },
+    {
+      "id": "7d9730d4bba79151",
+      "title": "Contentsquare Snowflake Partnership | AI-Powered CX Data",
+      "source": "CMS Critic",
+      "date": "2026-12-07T02:48:28.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnU1TEFTMEZkX0o4bWV0SHlBT044NVN6NUJoRzQzXzA3M2FQUG1iNmR3dEtIMFg5cEtqbnZzQTh5allOSExtOUJMSE9oZXI0QWdZMzA2YWNMODJ4RlhoQk9MMmtoaGxybVZQSW9ISThydjRTTkh4TjVfdEI4czRXU1pvTTEtX0RoWEZVY3VoY3JEWlZjRnZ4aFRpSQ?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare Snowflake",
+      "firstSeen": "2026-12-08T17:35:13.878Z"
+    },
+    {
+      "id": "9ec6cba7b97183c8",
+      "title": "Contentsquare Brings Customer Experience Intelligence to Microsoft 365 Copilot",
+      "source": "CMS Critic",
+      "date": "2026-12-07T02:48:20.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEtHV1ljR3JENXdmTU8xQzJBYjNKa1AxMTRvSmdZa3gtazhxZW4wMmdoaFlvRmFHR21jcEVPcXNQQzFlU3BrdlFvd0IwR1djSHE2c1dIeWQycXdaRHdxbm52M3dmZU4wRGFHc25HVnV3YUhya1Z0Q0VVNTBoXzhORmVLSGVRX0JlZGM2amdSTUNMcktmZm5JVTAzUV9JMFhDRm5Ub1dYUHZPVktTMVRGbEhZREJDbmJzamd3?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-08T17:35:14.975Z"
     },
     {
       "id": "0009f2acfbda8e98",
@@ -756,6 +910,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-07T18:19:28.305Z"
+    },
+    {
+      "id": "10c2ff9c7ed45a2f",
+      "title": "NIQ and Similarweb Launch Agentic Commerce Measurement",
+      "source": "NIQ",
+      "date": "2026-12-03T06:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW5mTVdZYlFfaDdOY1BQYVJqOV9mOWdKLXZzTGNNVTNPbW9pMHpybWdCQmRTVnBpTmF1emN3eEMxaGNvNi1tcXd5UlFKbExONU1qWTlOLTRBV2JmNWtfdU9rVHpac1RoOXpKZC1wVkhlQ1J3ZXI5N3MwVjIyS0VGSjVvQzhOQWI5WWszZzdEYi1abFhjY3k0OWZDYlctSGJWU3c4c2l3TFY?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-08T17:35:35.401Z"
     },
     {
       "id": "d917489c60eb04e2",
@@ -1258,6 +1422,16 @@
       "firstSeen": "2026-12-03T06:07:28.424Z"
     },
     {
+      "id": "c86c02f68b07a7fd",
+      "title": "What Is Bounce Rate? How To Reduce It (2026)",
+      "source": "Shopify",
+      "date": "2026-11-30T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDc3JWVmZpdnZwZG1qWWRHNmtzVUtUYk9vM1dVOUlFU3d5enNWSnNiQ011YkoyMnZ3QXNTaWNQTzlFdXQxeGhESXFzWWNsYUFHcjY5YTRR?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-08T17:35:16.069Z"
+    },
+    {
       "id": "ba1a9896791746ef",
       "title": "Blue Yonder Launches AI-Native Order Management to Help Retailers and Distributors Protect Sales and Lower Fulfillment Costs",
       "source": "iTWire",
@@ -1586,6 +1760,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-11-26T16:17:41.860Z"
+    },
+    {
+      "id": "692114eea15cd531",
+      "title": "Projecting constraints in multi-tier supply chain networks: Where the method stops",
+      "source": "Supply Chain Management Review",
+      "date": "2026-11-24T15:44:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZE1jVmF3NnMxQ244MGFhOHg0aHpIRmlucmFCTkVWVmMwYlpzM3NJcGtIdTBEWm45eHNxeGZQXzFYdjZWV0lva1JYd0RNcWthUjRUTjRVOHRjdGRQUWQwM0UtUlJzQ0VUNDRYTkg1eXNyN1RNbUpJV2pET0F1d0Z2dkF0MjM3a2RnSXc?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-08T17:35:37.803Z"
     },
     {
       "id": "cd176e10bf2e3fd0",
@@ -7236,6 +7420,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-10-18T10:17:47.498Z"
+    },
+    {
+      "id": "487dfa021eb3188c",
+      "title": "Jonathan Cherki - Founder & CEO, Contentsquare",
+      "source": "yespress.io",
+      "date": "2026-10-13T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HX2d4dDZNaGNSQ3pHNWJRdDFQbTRvTlJldGRWd195MnAyXzBwNllnems4ZFFUcWpVSDByb25xdE9GOUtGa0JkM2VzNA?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-08T17:35:16.069Z"
     },
     {
       "id": "56d85901bf950016",
@@ -21926,16 +22120,6 @@
       "category": "Contentsquare",
       "query": "Contentsquare partnership",
       "firstSeen": "2026-09-15T10:57:28.508Z"
-    },
-    {
-      "id": "303c882073fcd66f",
-      "title": "Survey: Consumers lean on AI for product research, online shopping help",
-      "source": "Chain Store Age",
-      "date": "2025-12-08T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDBJUGZ2ZmNqZnZwcHVyQUx1ZXpVeFpSRUhuOGQ1Q2FLS0xZVzZCMHRqZ2NfZndRUndCaEQwYmtIWXBPYjNEQ2hBeHlFcGUxc3NDbTRTaEZGQUo0bzdGb1FGVWxiSXpxdEtGQ043X0lMeTZZQzlWTV9aZlBleWF2WS1kLUxxUFVGekRaUVAzbU0yQQ?oc=5",
-      "category": "Contentsquare",
-      "query": "Contentsquare partnership",
-      "firstSeen": "2026-08-02T19:16:56.796Z"
     }
   ]
 }
