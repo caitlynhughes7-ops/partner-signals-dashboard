@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:35:41.575Z",
+  "lastUpdated": "2026-12-09T19:53:57.930Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2170,
+  "totalEntries": 2188,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -418,9 +418,174 @@
     "303c882073fcd66f",
     "dd1c51950a5b293c",
     "0ad7781b7373814a",
-    "b7e2a7265cb02f09"
+    "b7e2a7265cb02f09",
+    "a2c8084e4b22fc98",
+    "9133df8a8a541912",
+    "e37be2cea1d38fa6",
+    "3b060ee39479963c",
+    "6a723c614f987f7c"
   ],
   "entries": [
+    {
+      "id": "0d1645b541fa9055",
+      "title": "ASE Implements SAS Viya to Build an Agentic AI Intelligent Operations Hub",
+      "source": "GlobeNewswire",
+      "date": "2026-12-09T15:43:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmxpeUR0cFlXQi1vTFhyYkludHh3WmNsWDllcUpJVjVmN3lFN0dfZmVWTmtscHRkTmZiZ2hfMzBYcHhyLWNMNkZpWW1IQUJTblBQMmtFOU5yMWFESUstMHZ3elhoNVdjQVZKZFZIcEgtMURwUGd2RkJhNlV4cTJFNEtQWVJHaFAxdXBzMEtXV3NtQkU3RjNfUUhod3pBWUczUHZNclRjcHZpaGpfMUJObnNpdUV0aVVGUjJrdGtyT05weDRnd0hwa29UcV9oUG1sbUxRTGFfbVBlNklMV1E?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-09T19:53:50.889Z"
+    },
+    {
+      "id": "d0eeadc786180478",
+      "title": "New Agentic Commerce Commons to Establish Open Standards for Agent-Based Shopping",
+      "source": "Rutland Herald",
+      "date": "2026-12-09T14:03:48.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYkx5VWY1MkpPaXItelZNaEVwQTdxNmdZbXd4bzRiRzBQZ2FNSjNKVTA1NTBzd1NIN0pYLXNQR1ZiMUNKTER6NERJZlk2N3AxZXZ3N0szaXBad1ItclNscTFEMmNrTktlcUNFV1Y5NUgtak5xNEhnZjQtcUtkdjFWU0ctV3BaaFRYZmhTcEFSbnNwZXl1MHgwZy1XZnhqaGNJTldXV1licGhJZ3VTWG12bXdPbDY4NU9BUVZsanE0akxhSF81Vl8tQjRaYnpZdklNa3BuY1N5Y1ZvQjlQa24wV1RyNDdFcnBCT1hCZW5pVWZ5V2h5ckU1NngxWGx6R1FadGc5SVJ3?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "5b38ee06f2abd2f6",
+      "title": "Tech Mahindra signs deal with HPE to deploy agentic AI in manufacturing and telecom",
+      "source": "scanx.trade",
+      "date": "2026-12-09T12:51:44.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXJ6UW15aG85TVFBYzdKeHRrZDdlanBRREtUNHVQODVXMUNjVHJ0cTJKWlR1by1SZ1BybThLMGFBaUhxRVd3LXp2R2VzUkxySjY0Zk1MbVduZVRqSnF3M1ZNVHFRbUNFdXRJWU5hWVMxUHJRX0VnbnpjRkpNYWluaEpXdnN4OFE0OHZXdmFwOEpOcW9UbWZ4TzFuU0M1QkF2WTJuZUR6MWplcFU2UGlQNkdDdU5nbUJlX2tpNjVUdzE5d1k?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-09T19:53:50.889Z"
+    },
+    {
+      "id": "877f8c90749c5586",
+      "title": "There's a hot new job title in marketing",
+      "source": "Business Insider",
+      "date": "2026-12-09T12:30:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVVhOa3F2dW9qYnV2dXNYTW1XRGYxRmMybFVWWTBfd2ZGSGx5UG5oSEpkRkdRa1lDU09lZU9NQWFBbTdNejMtV3BZamRZaV9Id09YTzE4cnliLUdEMHF1RnkwTzhwRzdHcENCU1dSM2dVMFVncmZFdmRqQlF0VXJEZmFJUFZQRWt2SGJ2aFFyQzc2d2hVVXpz?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "0b018fdf6e0b69a2",
+      "title": "Rapidus Bets on Autonomous Manufacturing to Crack the Foundry Race",
+      "source": "The Futurum Group",
+      "date": "2026-12-09T12:15:15.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZEFfbDNrT1RPdjQ1Qk1Bcnl5S3RzS2RfNllWTWZBclFDb0ptek8zSnJsVk9qVTUtZXJXTDNFcnplRDUzNG05NkFTZmpCSldlWm1lay1JZFBGR2laVWlyVVc1S2FkV1dmeFZkRm1pbi1fVlM4LUt6SEVqRjU3VF94a1R4dnR1V0xoa3ZvV3JzWmdPcFkwdmg3cW9UR3RqMFBVb1dn?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-09T19:53:57.926Z"
+    },
+    {
+      "id": "a8b2714c4e766d07",
+      "title": "Tech Mahindra and HPE Plan Industry-Specific Agentic AI Systems",
+      "source": "Unite.AI",
+      "date": "2026-12-09T11:48:02.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLUF3SXZ2d1lrU0YyQ0pKSkE1REVVUTdLNzVZb3FSWlNnb2hja2I1OHd4TDIxQW1FVzgxUmpWSDBCMklpQUdwYjJsblI1VEJOYWEtblFjcDJ3T0laOEZkUEpTd0ZxMDhCNDlnSmltNGg2SDlqQm5mRlNxc2Z4Yk5DUVhWYU12ZlI2ZkdQSEln?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-09T19:53:50.889Z"
+    },
+    {
+      "id": "8d15609fd85f006f",
+      "title": "UAE Business: AVEVA to build a connected digital foundation for South32 Hermosa",
+      "source": "Gulf Daily News (Bahrain)",
+      "date": "2026-12-09T11:40:45.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOak9vRzdmWEZUUWRfS0Y0czhPMlJXeGFWMVlhZm0wTmN3MElJTFlvTDM2cHpRZTB6LTBpd05QYVdHd3QxU0p3WmZ6REd1ZHNXSk4tR0lUMi1icW0zT3FaeGRPMGNTTXBhR2JyWFViVFBFNzk4NUR5cFRRbUVMa2ROMmFwajR5WndxYkhyczJDWi1uc2ZQeW5raE9tdDl5OUNzVC11YzM3ZGZfQWs?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA industrial software",
+      "firstSeen": "2026-12-09T19:53:30.604Z"
+    },
+    {
+      "id": "0896a5801dbceb75",
+      "title": "Tech Mahindra (TECHM) Partners With HPE on Industry-Specific Agentic AI",
+      "source": "TradingView",
+      "date": "2026-12-09T11:24:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbzRfb3lrS096TGZMZGtyU1NHUENuWW9fRjlzb2o4US1pcEpUT25EVEg4TFNoYXdYNnRjbE95VVpTc1RkQ1RwOEQ3WGxSYXhlUkhWWFRyLTRuMWpkZS1UUnV6ZVVVMUtHOWpmUEtpOUs4b0pFaTZZQVpXZjRNaFNXUlRBaHFPNlBSbGMzcy01cUh5V21iUktMYlJBSFJKTHo3RFZIRWhJaTN3bkF3b2FBY05wSWxQWW1rc1NvVGh4dXZzR2J0enkyamFQcw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-09T19:53:50.889Z"
+    },
+    {
+      "id": "7e5842168eb32ed6",
+      "title": "ACI Worldwide Launches ACI Agentic Commerce to Help Merchants Capture the AI Shopping Opportunity",
+      "source": "Business Wire",
+      "date": "2026-12-09T11:07:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGZKeHdoUFMtU3licmhFbHlZelUwNFN0dXZ3dGFtem45QlRteFJTVERjTHBPSVk1RFViYkd5QTJMRXRtLXE1NG1RU3VpSDdSa21EZ000WEFQczc3VWtpYndhdXUxdkZ0cXoyMnlpcF8yaHYwMHpaR3JBV0tBMVFObzgxRTVFNVJSQ05ReS1PckZJTkhxU0xpVEh5X0F1LW1qWkVRV1AxcHFaYzF3OTYwUWZfM2czemFBYV8xMHhIRTlPcGtnaXAzdUlfUlR0ejNfMUdxY1JJVG9IOFJrSGZuY1NEV3o0UEg0OWc?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "dd13903a88de4bda",
+      "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
+      "source": "PYMNTS.com",
+      "date": "2026-12-09T09:02:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEZFOVpmY01HbHZqUmhubTZObzdYVUZvbFF3Nl9VZnZ4ekpmSG8zTGhhV040ZWxVcXNQU05XRDEyaWZvcGhIQXU3dFVkc2NKRE5nbHhVcVl0b0tkQTVUdHMyRV91Y2RLaWhHbHFIejNZQl9MUlR2R0g2SWJmclVXMmRBZGJuTnZ4cmZGSnh4Nm11Q0pYVW9pY0l0WDZIR1d2TVJMYWVGai13WmpMb0JqazdOU2Zud1NmdGxtMDFXaGg1Zi11MWtxbUhlZk1PS1pLRHc?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "3a045eee45b53074",
+      "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
+      "source": "The Globe and Mail",
+      "date": "2026-12-09T06:05:17.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeXFQb0tabGp2c2lRcDdjY1ZuVzdwS0JmOU5BQ0Fma2k1Yk42eUpCRnZ6NjQtV3RFY0xNemVEU1Q4S2FXR2dMSnlsUUduZHVWTnAxeEM3LWJ2V0MzVS1icmJxb2Q1bDFxaW5nZ1h2a01WRm0yM1dWSVlPN3RzclJFLUtEQmNKMmVoU0lDZ0dMdzZyWXR0blU1c2JOd2JlUmtqMm53Wlk2THZPLWtweWZvZ3BGZG1oWEZMMFBsVlBSS1JHLWUxTUVmZTN4b0NTeGpGMjBZTXh0NENvalBmd01n?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "01f9379454678a6d",
+      "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
+      "source": "AdExchanger",
+      "date": "2026-12-09T05:35:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU012b3ZoaG9ObjcwaEVHREFpZWxSemVVUlk0QUJBUlZ5Nnc0UHViNjlJUHBYaUhQQjh2RVM5WGE5UTY3TkFYUmQ0czNoTjUyY2ozeUd4TlpvdkM5VjdfTi1VMFZualZ3Q3lBZlZfSWo1Z3V4bzB0NWEwZnI5b0JsMy1CSkR4bmxzQ2JTY1h3SkVyZ0tiZ3RYY2VEVFhNNmJLUlVtTlJDWERZYWRabW1YeDl4bDlSZ19LRWJQSVlucHFnTm5yRnlfZmlaWQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "9edaefcaabb0c26b",
+      "title": "Rapidus Unveils Digital Twin Integration PlatformNew Rapidus DREAM platform will integrate simulation, digital twins and AI to drive autonomous operation of advanced semiconductor manufacturing - Information",
+      "source": "Rapidus株式会社",
+      "date": "2026-12-09T05:28:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTm9wbjk5azQwR0xzWl9ER1JveUFRakJnbnNsRnl3U0h1d2hjLWRUVWs2N3NEVzBaM3dzUC1meGhpTWFES1NSazctWUZ2cVRFTnFIazVGOGFLRlc4cHd1dkRxdncyRjRBOW1vR1A0QQ?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-09T19:53:57.926Z"
+    },
+    {
+      "id": "48527d3e06e30be2",
+      "title": "Rapidus DREAM: What the Nvidia AI Fab Twin Does and Lacks",
+      "source": "explainx.ai",
+      "date": "2026-12-09T00:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWhqbmpmdGQ5SEdiOTJiYXVKVnkyUjFYblV3cjFaWGM5NGx5c0g2U2pBckpkaVVORF9EOTRPTEpIeVdYbEE2SGYySHlGQ25LcldtcGM2eDZ3QjZkam8xTEdYYlJSVVJjanhfaXlIYW1aVTlWVmhpUVJ2eGY0eU02MjBOWDE2cW1YOTdPNnFEQkxkdF9lUm1Sckw1TThEV1BS?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-09T19:53:57.926Z"
+    },
+    {
+      "id": "d0561071d2a60dbb",
+      "title": "How retailers can prepare now for an agentic future",
+      "source": "EY",
+      "date": "2026-12-08T23:31:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQk94UFdrdEd4ZnFBWGlIYXU5a1E1Qmllb2xkcDYxZV96UXhxWU9lXzVNcmZuUzFtWlA2bnVwbjdQUkdXR3NoRDhYRl80MWc3MXRILXI5ZWdneGFHMTROMkZMVF9xeW9OZ3FMQmlUNW5FYmlwX29rdkdrRVo3TmJsR1RxU2RPSEp6QkgxR0dWZ2trbEF5UEk2dTV2TnJoVnV0dWxQRWV0Rlg?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "fab220e5f766e58b",
+      "title": "Search Is Footing Retail Media's Bill in 2027",
+      "source": "ADWEEK",
+      "date": "2026-12-08T18:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUNYOFJNNDJPWmwwZXVXNTVHNWkyZjcxeHRNbVh3VHRTMkRWWFZtNEgza2pmeW9ma2pHWEN0S3pKckFwdGdpYjlFMlhFOUUxb2dPR1F5LW1xUHMzc1ZqS2tkcEJVMHRtQlFFUTNkWWZaZVQ4YlZIMUs1Q1QyV3gycTI0Yw?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-09T19:53:55.604Z"
+    },
     {
       "id": "a75c084a4f26d1bc",
       "title": "Best Buy in data partnership with NielsenIQ",
@@ -440,6 +605,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "85e75356bbf0a9dd",
+      "title": "How grocers can capitalize on retail media’s next wave",
+      "source": "Canadian Grocer",
+      "date": "2026-12-08T16:39:16.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbG13YUp5dUZlNEx1UVNaRWI3TlFSd3FSdEFKdlNPYnZWSXVfN2UxS2ItTjRVM1RDQ053VUpFS3FjOXlPT2NabXgzelI5dXZDSWdoVnJNYkphdDk1S1VTN2JUZVI2clRpbHczVVNEaTRQZ1NkbHpVNVM2M1h6cnQtSmdVUQ?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-09T19:53:55.604Z"
     },
     {
       "id": "caa94b680ffbbe9f",
@@ -500,6 +675,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "58613439e7261b39",
+      "title": "New collaboration to accelerate innovation in AI, digital twins and global supply chains",
+      "source": "The University of Manchester",
+      "date": "2026-12-08T12:06:06.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGJJdzJFeFZKbXVlMHZkYW1UTlN2bHdQajg5VVhTa2ZBeDlyd09mTWF4NHljMkFsZEE0UTJIcTJ1ckFCMmRRZ1dqcExHTlVtc1RzR0FEa1VKc1B4cWFjbmJUZi1waVhlaU01d3gwV0VVdkhnMGV4YnZEOVA2bFB5UUJxaE5lUjcwV1pnSU90WjJ4RHdDSFBkRm91UnlvWjNmOVBzeURjMFRGdnpsUmJNNWkzV1lxZU1TZnkyRHlDU01PYUZvSkZj?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-09T19:53:57.926Z"
     },
     {
       "id": "ecbab10f251522fa",
@@ -610,6 +795,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-12-07T18:18:59.712Z"
+    },
+    {
+      "id": "6c376414caeeea38",
+      "title": "Contentsquare Unveils New Experience Platform for AI Era",
+      "source": "CMS Critic",
+      "date": "2026-12-07T03:59:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcVlPdV9QbzVHT3JfMEFWbGFkRmY0OTV2UGgtUGJfN2JtcGEtTUpGcHZyYWpDc2FLR0RfZE5haGZVVVA0UW5VY3lFd2JPdTFsb2tFZVFaUXhjZGZOYXF0SnUtZDlxVGpfQUREWE1uNDR4MGR3WDEtN3hFSGlXTmdmVlU1OXkzU3BRQWJycmlGaWlOSUxYcG1Hcm1QWURFUQ?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-09T19:53:33.649Z"
     },
     {
       "id": "5fecdad24290e84b",
@@ -1160,6 +1355,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-02T01:03:16.498Z"
+    },
+    {
+      "id": "1e9f693f5624d3af",
+      "title": "AMADEUS Douro Itinerary to Debut on Portugal’s Douro in 2028",
+      "source": "AirGuide Business",
+      "date": "2026-12-01T15:38:03.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVWSkNNVk1RbjU0aFpYNHdQcGdoYmdjQWNpQl9WZl9rZWpFUkhiMExmNG4weUpKNmx0MjNHNFhabXhRaU1ta1JrMkFGa0dOMVNTOHNqdW1QbGVwTmI3YVJKWHo5Z1FpZG9LSGE4YUJyc1JjQVVvd0xTa2hnX0xsNFBqVDNodk5wTWc?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus travel technology AI",
+      "firstSeen": "2026-12-09T19:53:43.237Z"
     },
     {
       "id": "b16362ae08bffe58",
@@ -2380,6 +2585,16 @@
       "category": "Bright Data",
       "query": "Bright Data web data AI",
       "firstSeen": "2026-12-06T15:08:24.104Z"
+    },
+    {
+      "id": "e7f60e91c3a488c1",
+      "title": "BYPG Forms Strategic Partnership with GCM Grosvenor to Scale High-Power Manufacturing Real Estate Strategy",
+      "source": "Yahoo Finance",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3I2QnNZZUlKeUdXYUotZDZZTFNSaGp3MXRhdzZJbXdSY3pDZVpnVEFzZlVzMWNBbnBsbEJEM20wdFNEMHZGamhYeW50QXBDaVU5amktRnJyV1M1RlZMU1RLTkk3cXQzTkczUXBjOGlybzVfMEh5Rm9SZkNqMHo5WG5XX1dJY2ZMXzRWYW51S29VejJyOUdCT20zVWZiM2s?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-09T19:53:38.922Z"
     },
     {
       "id": "d76bf89e2120e8bd",
@@ -19892,6 +20107,16 @@
       "firstSeen": "2026-10-10T11:49:35.258Z"
     },
     {
+      "id": "10717be76ede5452",
+      "title": "What do shoppers want from retail media experiences?",
+      "source": "Drug Store News",
+      "date": "2026-04-24T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwWjU3LWhhZGlXdWZWZ3phQ0hTN2pXYVVvS2NmT0kxTjNvNjllVmg0YmVkVDNOc0pmNGdZNnk0QUQtUFVPcFFmeGVfREgtQWdLOFloYU5hdjNNS2R6SFlWRGZZeHdHTXZJdnhMYlF6NFJ2VEo2dHBXM2ZycDY?oc=5",
+      "category": "dunnhumby",
+      "query": "dunnhumby retail media",
+      "firstSeen": "2026-12-09T19:53:36.781Z"
+    },
+    {
       "id": "5d6525168ef3d405",
       "title": "NIQ Launches Commerce Lab to Build the Data and Measurement Layer for AI-Driven Commerce",
       "source": "NIQ",
@@ -22080,46 +22305,6 @@
       "category": "dunnhumby",
       "query": "dunnhumby retail media",
       "firstSeen": "2026-09-04T10:28:30.791Z"
-    },
-    {
-      "id": "a2c8084e4b22fc98",
-      "title": "Maximize your impact: Eight key CONNECT updates from 2025",
-      "source": "AVEVA",
-      "date": "2025-12-09T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVF9OY2hzdmw3Skg0ajBCcE1QTDdKcFE4S1VkbmlZN0VBVTg0c1Vya25PTFdRYWdpSGF2YnhBMWI1V2poaUQzcUo4LWVXVEFwNU91MFdqYzBHLS01SHNaaDRRd2c2WGVQV2stdnFPZEtxVnUwcWYxcG1ZbjdfM3NWYlE0cFZMc2dmaElSZ2dUaDVrU2w5YjJoSlJ4VG11bGtheUE?oc=5",
-      "category": "AVEVA",
-      "query": "AVEVA Snowflake",
-      "firstSeen": "2026-08-02T19:16:52.728Z"
-    },
-    {
-      "id": "9133df8a8a541912",
-      "title": "EURONICS and NIQ Forge Strategic Collaboration to Elevate Retail Pricing Intelligence",
-      "source": "NIQ",
-      "date": "2025-12-09T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFlYWTBWQ2RvLWY3dlRualBVd0ZsU3o0Vk15ZktDeDRVTjFIcjZvWG5CdXF3emREWVpqUnBOX2NhcXJ3Tk90SlEzR1dQYi10ZjdCM19PWFJVYlR3NE1mSVQzcHVkUFlLang2YXFJN3pqajIwc2M3b3R1WFdEQmZYV2ViekZiSlVkWEpTYlFTSUdTLXBGaU5lQjI3Ny1Telc4endfLW0zRjhSRmc4bGF3aXA2cDNsYVBqdU4yMGUxeWNibFVUNy1USmF3QTVwcjBt?oc=5",
-      "category": "NielsenIQ",
-      "query": "NielsenIQ partnership",
-      "firstSeen": "2026-08-16T07:44:47.628Z"
-    },
-    {
-      "id": "e37be2cea1d38fa6",
-      "title": "Digital twin driven smart factories: real time physics based co-simulation using edge a.i. and federated learning",
-      "source": "Nature",
-      "date": "2025-12-09T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSWWUxNFVBdlE0VEVGNlJtU2RFa1hna3NvV2dscU5ZaVZhX3VyQXRVWDBzcVZkNlVXNmRZY3VpVE5kejVnTWhIS1gwWnpIQVgwbzdHRGd5RFVFRXdNNHhZ?oc=5",
-      "category": "AI trends",
-      "query": "digital twin manufacturing AI",
-      "firstSeen": "2026-08-29T06:05:18.975Z"
-    },
-    {
-      "id": "3b060ee39479963c",
-      "title": "Retailers band together to maintain customer relationships as third-party AI grows",
-      "source": "Customer Experience Dive",
-      "date": "2025-12-09T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDV4c29yYVg3dnpLSVZQNlJDQ21HMDlfQXBRcFRiN0FiUmcyUWxWNU1oV3QtaE95RVBMNGZqT3dvZmhOYklvNVdXRW5WYUgwSV9udHgyVjNFSVpVSUVrVFljcFpuV0pmaldubDA2ekdqeENlOHJoemd6WmFfZ01lZHhJMHJzRzh4d2FGbnlQb0VScFE0ajROUWZiZUVYVVFnbUVvakc2U2t6dlZld3FjcFplOEJ3R1ltbVJNekxBb1BOSS1PaUE?oc=5",
-      "category": "Contentsquare",
-      "query": "Contentsquare partnership",
-      "firstSeen": "2026-09-15T10:57:28.508Z"
     }
   ]
 }
