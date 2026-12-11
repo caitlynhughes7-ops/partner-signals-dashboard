@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T21:54:46.866Z",
+  "lastUpdated": "2026-12-11T22:47:50.710Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2209,
+  "totalEntries": 2222,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -428,6 +428,96 @@
   ],
   "entries": [
     {
+      "id": "94ce8321f7b981a5",
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-11T20:16:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TSmRJRFp1Z1dKNVRURmZhaEszMW9XWW9fb1Y3aTVPT3c5WjZvUjlxOWxPdVBlZmgzRDdrX0lvRFFkQWozaGdYM2FYMEg3V0VJLW13N2lETDI3Rnd4ampXc1c1WmwtOFhkNWd1RF9yWnhGWFQ0NVFmWQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-11T22:47:43.727Z"
+    },
+    {
+      "id": "5552e7b95169c663",
+      "title": "What Does It Take to Scale AI in Travel?",
+      "source": "Hotel News Resource",
+      "date": "2026-12-11T16:15:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sWXJ5eGNvUlI2eFVJSVJ5Q1luak1kOFJsT1czR2VpaW5Ib2M2cExRemNqV2hOdE4tWGpmelBlQmFxSTYzV25WOW9WOUp2S29GOS1ObE1ndGF0Y1JWX3d1cGh3?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus travel technology AI",
+      "firstSeen": "2026-12-11T22:47:36.233Z"
+    },
+    {
+      "id": "578487c978e85562",
+      "title": "Visionify Brings Agentic AI to the Manufacturing Floor With Computer Vision",
+      "source": "Detroit Free Press",
+      "date": "2026-12-11T14:28:39.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmJhLXNCTmVTUDA3TTU4RU04S0RFR0lHRkZoeGltdkFzR04tQVJzQW5uTWk2VnRETlNOczRtMXV6ZWhLZmxjMmlRc0prODNfTFFPX3YzRlZqWHotR1A5YTA0d2dOckZ4UXlxRVdJSGRRMFJybzluT2ZhbzVXREV6S21aVGZaM2QwaE94T2ZqNnVsV3FHZ3Z1UTFweF9EeHAxTEVERVlLVDF2bTRXemVWdXVLV0ViMnF3S05aN2FZUjZsdEk?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-11T22:47:43.727Z"
+    },
+    {
+      "id": "e4b3bcd40beec339",
+      "title": "Perfect Corp. Releases 2026 Holiday Shopping Trend Report in Collaboration with NielsenIQ and Sorcea Labs, Revealing Nearly 70% of Consumers Expect to Start Gift Discovery with AI",
+      "source": "Business Wire",
+      "date": "2026-12-11T13:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcG00QTdLam9HYjFFcXh2NUVZLVg4cEROdk03RzF3cnBhMWVZVkpja2Y0R2taNlQxRlhyVzhlZEJ3TEZBd3FyTFVTWjRFZU40YjdkVWJmM1VteUdUUlRFYktXLUxXYkNQbWpHNERTODNZdTB1SXlscVVSRjM4VGRQU0o3ZHYyNk5mT3l3RkxJeEVGSjJnV0M5UHdzMFRKOGQ3WWU0N093bzBHMWhVZUNDVVlXWUNGdE14aFFtcEd1UWc1aS1XNEZhblJqOTBzOGJnN01ZY040RnRDZGcxaWxxZlNPNGFBakZkcmhjcDdFdUMxWXJBdl9lNmxlSTFQZThZbS05UVIzdm1aa2J6RWVRaTJoYlR6RC1TR2FfTFZjNkZ0ZnpHNms3clJPZGFnbTZ0aTl0ZDhOM0xsOGlKM04xa3k3OFAtRHBqYXVtb2RZUkRIZ3dQ?oc=5",
+      "category": "NielsenIQ",
+      "query": "NielsenIQ consumer intelligence AI",
+      "firstSeen": "2026-12-11T22:47:42.565Z"
+    },
+    {
+      "id": "1654c5836dc04b68",
+      "title": "Amex: Why Trust Will Make or Break Agentic Commerce",
+      "source": "CX Today",
+      "date": "2026-12-11T12:01:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YaDF3QXZFc3lvMmh1blo0anVBNlY3eE9WWjA3YlJpcXloNVRZMExQaW9SUFRCVjFVUzVlR0hfZTY1MDBVaFgyd1ZaN3pxY2tucFY3RGdCQVJRNk5RTExwbUFoUWpjZEdzRzM2b2N4djljUk05WFltZURB?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-11T22:47:44.881Z"
+    },
+    {
+      "id": "fabfae0c9522e799",
+      "title": "Top AI-Powered Supply Chain Visibility Software Vendors in 2027: Projects, Customers and Performance Benchmarks",
+      "source": "InfotechLead",
+      "date": "2026-12-11T11:53:21.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDRGaXl0U3c4TTBhMEtBMTU1ejJQemxySmxnTENnektKWUlOYXFfLWlQM1QtOEpLYnk0MHJQRkRyVjFNUHQzNnhwX2JPOURMNWFWV1BhQnNnZkZVTmR6M19UdHhFb3FnX01VY1lPTGRfTUxkTEVyWjBYdkVJM0RYMXgzUzRybW9oYi1fZ3FfUWVWc1pvRERSR0xfdnduMHJNTDNsWWNBMVAybVN5OHExMUtza2k3V25nanBuWURZRDd1N0lMMWU5YUliSUpVUVVxeU1HczRpVThKMG5zR2VrcFJWNFbSAewBQVVfeXFMT1RQTHFOR1VrVXJkaWwyUlBsY01LWGFOcEVhcmpRaHdmWWlFVW5MTmh6QTFCcS1kZXRnaFZIVE5sQVV6QmJoT0JtdDV2ZnQ1VXZPQzVxTEFWbWdiVzZlWkVFRFJFaGNwSHZQb2NsQnNLQnJ3ZWNYR2tZMzdSaGRjc2hjR2MxaVpZdk1Qc2VWWTM1cV9vbFBJd3pIZlFkd1hvZXYtTkZJbDlSMHBZaEFqajZrUTRIRmFKUUh5SkdiVjBzMG5oZjlCcm9uQ1RWa2hVbkRDcGpxNWRPTFU4SEtURUJJRVI3QXB2cXVLa0Y?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-11T22:47:33.026Z"
+    },
+    {
+      "id": "6e6288747ccc31d3",
+      "title": "Partner Talk - ENTRUST Solutions Group - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-11T11:38:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFhsc0s3TFhDSUVfU0Z6SHUtdEhQTWtQQ21CVXpjMXY2ZGxpZTRkUkVKZmtlWEVaaVhZRm1MYlk0UTRUdmhRcjZjNUFVSDgtYXdpRFVOUUdRQlhRZ3ZBS21WeXQ0VHJ3ZGR0V19LLVZvS2NlcHYwNU5TQ2hIY1pJRGJKQjBaOGhBS1ByYVBYcW5PdGMzb2xwS2xn?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-11T22:47:22.414Z"
+    },
+    {
+      "id": "6d5b4f49edf6feff",
+      "title": "When every shopper has an advocate: The overlooked opportunity in agentic commerce",
+      "source": "Capgemini",
+      "date": "2026-12-11T09:49:13.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOem5zZ25CcG90OVdHUFBaaUtkRlVWX0xXZk9fRzRCUnFzVHN2MHZ2UTUzbkZmWXV1cmV5M1VNSHg0U0tXcFNTRjlMYXV1dDJoR1dpR09rbGpXTTN3Ym8xa2RPamlHQ3B6b1VlM2NlTmhZYWlYUkdPN2MteFF6RHBWUDdVZ1pZSHZpVWR0MGlVdnV4ZjNUTmZtZXRXaHh6aXZHeEpvRA?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-11T22:47:44.881Z"
+    },
+    {
+      "id": "35f0864bfede7eb8",
+      "title": "Japan's Rapidus Launches AI Digital Twin Platform \"DREAM,\" Accelerating Design Support to Pull Forward Mass Production",
+      "source": "BigGo Finance",
+      "date": "2026-12-11T06:26:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVms4VERwLS1mVkpjb1Z6RHpZX1BIY3JMTDI1LXZNOTJ0SnRPOFBWOGZsV2d6bU5UX3RQaEJBbVBfRHJ6UE5adktUbHdOOUNPUTNTUUZUbFVsMUktaEJ6MFlnc0VMNFlicWdOSFE3dmgzLV9yc1E?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-11T22:47:50.707Z"
+    },
+    {
       "id": "4cc2e6d290d68e79",
       "title": "Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing",
       "source": "Forbes",
@@ -476,6 +566,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-10T21:54:45.632Z"
+    },
+    {
+      "id": "522fdc8b5426f3da",
+      "title": "Meet the Hackathon Winner: Taking AI Agents Beyond the Cloud With Visual MCP Gateway",
+      "source": "HackerNoon",
+      "date": "2026-12-10T17:06:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM29qUWxTX25rQ1drWUtEajhDNWx1YmhkRkdqRWxFYmh1MjRfVTFhSVlXbkd5ZmdqV2g2SDN4c2YwUXVlREh2eHJoWmRGRS16aF9icUgtdmkzc2xvazFLd0tPMjJoVTN0WEFXV0NfZ3FYRkFnWVFYTUpDZndnV1pXUXd0ZXFGWnVubExZT1Z4ZGZCOGJTRXlVaF9BVUJTU2E2T0RvcTdfZkxKdw?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-11T22:47:39.553Z"
     },
     {
       "id": "095fddb4363fa3ec",
@@ -628,6 +728,16 @@
       "firstSeen": "2026-12-09T19:53:52.054Z"
     },
     {
+      "id": "f7e5d68bc824b119",
+      "title": "Using Automation to Enhance Pharmaceutical Manufacturing",
+      "source": "PharmTech.com",
+      "date": "2026-12-09T13:10:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1hkUHVQcVQ2SEhScTNzRTlnVUFmdHVfV1hkdnRMSXhjVkREenhldmxEODBZbDdEaUNzVG5NX20zeTE1R3YzOG9DTjB3bmZTV2Znd0JxMlZyNllCQlFIQjBVOEZwS0Jvai1ONXV0SXYzLXBIblNOLTBvY2hpQ2NXeDNwdENQQ3BQUTRfVVRJNGk?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-11T22:47:50.707Z"
+    },
+    {
       "id": "5b38ee06f2abd2f6",
       "title": "Tech Mahindra signs deal with HPE to deploy agentic AI in manufacturing and telecom",
       "source": "scanx.trade",
@@ -698,6 +808,16 @@
       "firstSeen": "2026-12-09T19:53:52.054Z"
     },
     {
+      "id": "4d301c9b9332b594",
+      "title": "Amadeus and APEX Ventures team up on deep tech fund",
+      "source": "PEI Private Equity",
+      "date": "2026-12-09T10:01:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3AyazRDVGhoelkxbzdEWVNScFA5dkpjc1hCVHR6aGF1OTZadWliZzNpVk5wZE8tR1VmMEFNV1JtOUp1UXB4Y09OWldmODRscmJ2WTJDdzB1Mm1fNk1FVDFTR0U1RnBPVDNqX3VwdmlmY0oxdmhwUGI4QWhYRm5NaDdBaExtSnRCSWJIX3RKQTF6SjV6YUNUMHdUVQ?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus IT Group partnership",
+      "firstSeen": "2026-12-11T22:47:35.051Z"
+    },
+    {
       "id": "dd13903a88de4bda",
       "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
       "source": "PYMNTS.com",
@@ -736,6 +856,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-09T19:53:57.926Z"
+    },
+    {
+      "id": "d26af7b208e50af8",
+      "title": "New Rapidus DREAM platform will integrate simulation, digital twins and AI to drive autonomous operation of advanced semiconductor manufacturing",
+      "source": "Rapidus株式会社",
+      "date": "2026-12-09T05:28:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTm9wbjk5azQwR0xzWl9ER1JveUFRakJnbnNsRnl3U0h1d2hjLWRUVWs2N3NEVzBaM3dzUC1meGhpTWFES1NSazctWUZ2cVRFTnFIazVGOGFLRlc4cHd1dkRxdncyRjRBOW1vR1A0QQ?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-11T22:47:50.707Z"
     },
     {
       "id": "48527d3e06e30be2",
