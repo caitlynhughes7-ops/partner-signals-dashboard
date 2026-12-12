@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:47:50.710Z",
+  "lastUpdated": "2026-12-12T21:29:31.442Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2222,
+  "totalEntries": 2230,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -428,6 +428,16 @@
   ],
   "entries": [
     {
+      "id": "d6220e14694472bb",
+      "title": "AVEVA secures biggest global mining software deployment at South32’s Hermosa",
+      "source": "Business News Nigeria",
+      "date": "2026-12-12T08:11:03.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY3hXd3h1ZTFJQTJ2Yl9QN183QVBLRnF1cVBtai1nSHdOMDAxc2N4N1o4ODdSNURrOUktM0cyczZ5ckZQaGxsaHhwaDhWUVNBb3NyZ3BySnJVbWJHcXBYMk5wdXlKN1JXUi1RNU1NZ2hDMWZJMmxMVDBqcmZacEFiaDhtZmR6WmtBSGtyTWZoVmoxVUNaUGJTbTdoUHBaamwzbEJCa1JsT1hJTUNSZDVHdFdvc2g3YzlIcWl6by1vVQ?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA industrial software",
+      "firstSeen": "2026-12-12T21:29:04.451Z"
+    },
+    {
       "id": "94ce8321f7b981a5",
       "title": "Siemens and Inception42 partner on agentic AI",
       "source": "Siemens Newsroom",
@@ -438,6 +448,16 @@
       "firstSeen": "2026-12-11T22:47:43.727Z"
     },
     {
+      "id": "e13627dfe8c95f7f",
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-11T18:19:40.000Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZTjc3QVdhUklKQ1JLVTh3Y3lXbkVQT3dFNUEwdC1vMndoOVRfT0tWb1duNE4zbE4ydmcyUVNGSWNia2JkVzFHSHl1N0J3Q081UXJ4NWM5eldoSl95QTIzNm1icFdpQjRDWERBbXc0cnQwV0J1Z0J6MQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-12T21:29:24.414Z"
+    },
+    {
       "id": "5552e7b95169c663",
       "title": "What Does It Take to Scale AI in Travel?",
       "source": "Hotel News Resource",
@@ -446,6 +466,16 @@
       "category": "Amadeus",
       "query": "Amadeus travel technology AI",
       "firstSeen": "2026-12-11T22:47:36.233Z"
+    },
+    {
+      "id": "4759d96e059118ac",
+      "title": "Visionify Brings Agentic AI to the Manufacturing Floor With Computer Vision",
+      "source": "Palm Beach Daily News",
+      "date": "2026-12-11T14:37:57.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWpNa2ZmV0IyLWp5RW41SmsxLS1ERUd0ZW5KenFhUjVLQ0d4TDU5ekN4VUg3ZkRpeklwVEhRRmc4SGJOYnhXRU8zenJnQTR5SkptU2I3SklaQnNtNjBCNElEbTZfRjZVMDdTU0k5YmVKVkxhV0haVnlSdy0tbWJUTnpEb2psWGtad21NMk9rS2o3TkhOVGRkWV9YeTVGak9Mb3FNQ2xMVU1GbzBWaTFjeUhVRVd0ZnJkTEZ6cWQ0RXhwNnRnUEtndmJlaVFuTnVPWUZQdA?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-12T21:29:24.414Z"
     },
     {
       "id": "578487c978e85562",
@@ -598,6 +628,16 @@
       "firstSeen": "2026-12-10T21:54:40.735Z"
     },
     {
+      "id": "4e87373385c339f3",
+      "title": "Blue Yonder Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Distributed Order Management",
+      "source": "Yahoo Finance",
+      "date": "2026-12-10T13:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQejJDS05mYmRpcVJER0gyamlTdmNlaUd2SE16eHhnYVFVRGxXR24teURZN2xCcmRiMloyTUZudHVid3hKUHNGbjNkb18xeG1Na3RmbnFDTEdWWUpDNG9BWWYtNHpEcDFfUV9wMGY2RmtDNk9yZXdia0x0S2VHdkQtMzBkd0E3M2Z3N19Cenc3VWVQYlhDXzJUNVEwS3Z0V3c?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-12T21:29:13.853Z"
+    },
+    {
       "id": "15da6c6596cee7a1",
       "title": "Building trusted data for Industrial AI with AVEVA and Timeseer.ai | PartnerTalk - PartnerTalk",
       "source": "AVEVA",
@@ -656,6 +696,26 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-10T21:54:44.286Z"
+    },
+    {
+      "id": "f6461fcc2f911a28",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services",
+      "source": "Amazon Web Services (AWS)",
+      "date": "2026-12-09T17:59:36.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-12T21:29:25.622Z"
+    },
+    {
+      "id": "799409e4c8305887",
+      "title": "The Doors We Can Open Together: ELTRONIC on Partnership and the Power of Networking - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-09T17:07:10.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUxyMXRha2NHbFRvTkhKU1RGYWg5R1VNTTIxMnNGRXhiLWFwbnEwRW5uekUybS1MazhBdUhzdGJ6SXVIR3otRzdOZFM1T1RDTi1ic3ZQY1dDei1kbVhCZ1pZVmVXd24xNjZyTlBCQUpqeFdIVGRGMmwxUDNBUkNxcjE4dU5tVHpULS12NnZlcTcwM0w4d1pUa3Nn?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-12T21:29:03.311Z"
     },
     {
       "id": "ce1484c94e4b51d1",
@@ -886,6 +946,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "02bc751aeffa1a45",
+      "title": "ASE Implements SAS Viya to Build an Agentic AI Intelligent Operations Hub",
+      "source": "SAS: Data and AI Solutions",
+      "date": "2026-12-08T22:51:03.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ05CTWZ6dllMMms5T2hjbzdaQnhvUERNQVVHQ0EyODVFYllxWkdEU2hsaFdGdmVIT3JBRTdJRXREanpBUlJfcTV0ZjVoWWJwSEgyQlVvbHZlN3h2ajdLTmhfWlRPN3drRE5uUlRfbnhJNkV2al9fUjIxeHdDc0oxQ1JpNkZnUVVJSVNWSHl6RE1XTWtMTXNGdDQ1VmF1TWw5cTRTcFIzZzVFOER2dDlRRXpJSFAzRTg4WWpiTm4zZ21xdUtCNmM3Mg?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-12T21:29:24.414Z"
     },
     {
       "id": "fab220e5f766e58b",
@@ -1136,6 +1206,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-12-07T18:18:59.712Z"
+    },
+    {
+      "id": "21c446f547411d31",
+      "title": "Contentsquare for Figma: Design with Real CX Intelligence",
+      "source": "CMS Critic",
+      "date": "2026-12-07T04:33:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWDgweUFRTGVoSHRqb3NaRk5aWTNESUtHcUlLN3h0NHRxaHNRTUd4amYxQUVtVEdfaE1fa0NuWDdzQ2U0YUpkWlFJT1hHOTdTQWlUWmZBR2ZCS21PWl9KM2gwa3laREZWRVNCX3JoRXZyVW1tbjNnbVB6dVR4NURxYXQ3Z1lHVVU5Z3VnUXZRcFQzSGQ1TGFwaWo5OXFkdw?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-12T21:29:06.421Z"
     },
     {
       "id": "6c376414caeeea38",
