@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:29:31.442Z",
+  "lastUpdated": "2026-12-13T20:50:40.086Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2230,
+  "totalEntries": 2239,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -427,6 +427,56 @@
     "6ef61e1503cca586"
   ],
   "entries": [
+    {
+      "id": "f38c7cd4d5b19498",
+      "title": "AI Supply Chain Talent: Why Entry-Level Roles Matter",
+      "source": "Supply & Demand Chain Executive",
+      "date": "2026-12-13T17:55:41.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmREVVR4WGpyVVFQSWVLTS0ydDlmOEEwLXE4X2h4SzZFbjZWaEJfdFNnVUMxUXF2THJOT1NSbW1aSE5pOGRZcHJYWllrUHFNZ1Q5bkdjVVBoek9Ja3l5dkpQem1PUGZpQ3JHMndlbFczZ2xVRHdJWThTbnVERUxEMWk1ZjRXZWZmaHN4Q1dvVk9XYnYwX3lxekNqcWFtVzczcFo5M2ZLaUJtdTNacmVMNFJzZ2lNbzU5XzkxazIzck1IcEM3b2NrYQ?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-13T20:50:36.623Z"
+    },
+    {
+      "id": "1163067128547285",
+      "title": "Pringles factory upgrade by Siemens and Kellanova",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-13T16:03:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDJ0dlRtS3Z4YnVuamQwdUpvVGRJT2h5MzFmbzFHSEVpQUdiNGNnTlExd3ZiWHE5OVpVTU9PX01pMlVWWThMbkJTWnhiaF9FbUNhMzBaRTNYcDN3cTNqcXJoNE1jRXVDcjhtNDlKaUlPRzY0WDdZalF6Y2M2c0RXb3Rn?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-13T20:50:40.083Z"
+    },
+    {
+      "id": "8ec357841673fa46",
+      "title": "Wipro CISS Warriors Spotlight: AI Infusion, Cloud Infrastructure, and IT/OT Convergence Security + Video",
+      "source": "Howl.Link",
+      "date": "2026-12-13T10:42:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5laDlnRXhaN20zOHV3Z2JWSU5mVGZUTm9xS29ycWJwZ09xeTJUVlppZDJHa3NBTXBIelMw?oc=5",
+      "category": "AI trends",
+      "query": "industrial AI IT OT convergence",
+      "firstSeen": "2026-12-13T20:50:35.391Z"
+    },
+    {
+      "id": "619044d34189f234",
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-13T02:57:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rLTU5aEd4cTJaamFKZG5sVTBzaGtyZThzTmdQNl9iV0hJU2VKamVCLWlkdTZFc3QxZ21VNk9SeXZDVTNDVW9TTC03bGZBZ210dVVLc1NqMlNBYk03eTltTGowOVdxa0NKMXhFTktlaHZPVWhDRnMtVw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-13T20:50:33.086Z"
+    },
+    {
+      "id": "32b9da9016adf135",
+      "title": "Shoppers Trust AI To Research, Not To Buy: What It Means for Agentic Commerce",
+      "source": "Circana",
+      "date": "2026-12-12T15:11:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnVuLTJ4Ymp6N1dWcElMdVZKOFNPWTRIalROa0F5NUFYRTNFeW4zTXNFNXNvN3VDYlpsSGVnVDFEXzc4SHNjVm0tM2xUYlRGOFRObFlIMTItbDh4eWQ4SDFqOE5wVEg1a0R4SGtMNlJUeS10TW10SjJNLVUxNFBCLWM3Ujk3NkRBSEFKeTNJVm9PbmFRd2xEbHpraHFiN2pjWldkdkJiZw?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-13T20:50:34.312Z"
+    },
     {
       "id": "d6220e14694472bb",
       "title": "AVEVA secures biggest global mining software deployment at South32’s Hermosa",
@@ -1026,6 +1076,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-10T21:54:40.735Z"
+    },
+    {
+      "id": "4d45190ddddd6f28",
+      "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
+      "source": "Nasdaq",
+      "date": "2026-12-08T15:11:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejhUbEE2bi05YnNVNmVBQ0VwMG5mNTdFVGl3Z3FscGtKTXJaZEdOenY4emJJSU9UaThmbXdRVGhFTmJ4aWs0Q0hiNmhhbmZsUHFEN1BRQThScU81OUhISXM5QUNBM3E3TmlSMmZLWXctN1oySno1RExkUjdBVjVMSmFScWZmMlJTb3c?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-13T20:50:34.312Z"
     },
     {
       "id": "9ea766d7b224217e",
@@ -2058,6 +2118,16 @@
       "firstSeen": "2026-12-08T17:35:16.069Z"
     },
     {
+      "id": "41408274a4336baa",
+      "title": "What Is Bounce Rate? How To Reduce It (2026)",
+      "source": "Shopify",
+      "date": "2026-11-30T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DNXFSSW4tWVBBZkdqX1dFVnBhejR6TXpPSFBBaktnVXBtNkkyaGVmblJxaGhQS0d3X2Y0bnlyLVBQbE1lbHk1NTBnMmFUM2NvVjV6S2VR?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-13T20:50:15.335Z"
+    },
+    {
       "id": "ba1a9896791746ef",
       "title": "Blue Yonder Launches AI-Native Order Management to Help Retailers and Distributors Protect Sales and Lower Fulfillment Costs",
       "source": "iTWire",
@@ -2366,6 +2436,16 @@
       "category": "AVEVA",
       "query": "AVEVA partnership",
       "firstSeen": "2026-11-29T14:57:33.094Z"
+    },
+    {
+      "id": "8510afebee189413",
+      "title": "Headless, Open, and Secure: Meet The New Workday Data Cloud",
+      "source": "Workday Blog",
+      "date": "2026-11-25T00:17:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WQjF4OUh6Qkd0RE9wa3hsOGZVM2lLeUc1enNoUE80c1R3eTVoMy0wMDc1Z2NFeTBSbV9MQldsQmJaV2Nsa1QtQy1xbk14TFBrYWN2bzZiMktITTA3ODRwMEdCQ25STVBCUmc?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-13T20:50:38.928Z"
     },
     {
       "id": "cf4644fb38984b82",
@@ -18776,6 +18856,16 @@
       "category": "Bright Data",
       "query": "Bright Data partnership",
       "firstSeen": "2026-08-02T19:17:09.069Z"
+    },
+    {
+      "id": "59a21e4d22796b11",
+      "title": "Free Apps on Samsung and LG Smart TVs Secretly Turning Your Devices Into AI Proxies",
+      "source": "CyberSecurityNews",
+      "date": "2026-06-06T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yendlRW1fbjNBV0JPTmJfZGlGSWI5QmM3c1lfdWdNTy1obS1oSnhkV1dGMTllakdFeUgyYXRDcWkwMEt0WmhZbV85OWp5Wl94b0ktMURrcjJqYmpWZ3duczdkdVlpWnRhZE5zVW11c3lhQ1JOM0dzUFVHZ9IBgAFBVV95cUxNMzBTS2dPRmpDV3Z4eG5Qc193RU5XSWctczNObkpVdVZQNndCSDhaMjJveTEyN0U3em1ZNWNGa2RaRHBhZ3JSWWExN3ZURjcwVDdfdklEY0JjV2V2SU4tdUhQNXc2MGJYNmd5LTc4Smh5TFVvYXctMzBIbmpWVGIzag?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-13T20:50:27.659Z"
     },
     {
       "id": "eab9261b86766ca2",
