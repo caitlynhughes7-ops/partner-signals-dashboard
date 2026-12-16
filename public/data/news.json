@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:21:10.221Z",
+  "lastUpdated": "2026-12-16T01:51:40.815Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2253,
+  "totalEntries": 2270,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -426,9 +426,113 @@
     "6a723c614f987f7c",
     "6ef61e1503cca586",
     "0edcd3f15427e31d",
-    "87d70d7df2141aff"
+    "87d70d7df2141aff",
+    "2ac1f1bbc0edf350",
+    "c7c290b3128f9ac4",
+    "979a0818f66d01d5",
+    "927d463939665d0a"
   ],
   "entries": [
+    {
+      "id": "1cecba3dde6d6bce",
+      "title": "The biggest barrier to agentic commerce is your org chart",
+      "source": "Ad Age",
+      "date": "2026-12-15T19:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3NkbGpWaktnckdoYzBvSlhPRG1fLUkzZ3FzWlJyeWttTTZXempfSC1tR2FGWDVIRFdUVzBfQU9Ic1A2U3ZJeDN3ZXVxSmpnOWltN1pDWWcyeEgweXpSUVp2NFRYd0M4Vk1uNEVGbHFWX3ZfRmtaWk5rZWFBcTZTSXFRaGJMcGprOVVzYTA4SF80N3BQd1E?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T01:51:34.705Z"
+    },
+    {
+      "id": "3c08170291fd3047",
+      "title": "Geopolitical fragmentation and agentic AI top ASCM’s 2027 supply chain trends",
+      "source": "Modern Materials Handling",
+      "date": "2026-12-15T18:34:14.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3Y4RTdaS0dCZGkwX01LMURBNEI5OENmdGxPN2o1cXlwZlFfbndSemRVMnVzblIzeGx2NVIydDlWcWp5THhoemxleWpmSElUc2lBYlBvcm1NdDlkVVNPZHhNVmNvc0lwRlRrczh0SjFpaFY5ZkxCX0pWV19jd3JvQ203ejB4b1VhV1dTYlJiSHQzczJhemdnam84M1ZPaXdJS1owR0dQUQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-16T01:51:33.488Z"
+    },
+    {
+      "id": "b4eb143410bff7d0",
+      "title": "CSP Retail Media Network Forum broadens 2027 focus to unite the wider retail media ecosystem",
+      "source": "CSP Daily News",
+      "date": "2026-12-15T18:26:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGwzeTFuMkZ4eW5abDNaSXl5R1ZGVXp1WVJjN3FmTEVRQm5xelNyT1JpTnIta1BCbEp0Tjk0RHRONkgwSkVydjVVaDZvWFc2eEhuaWRjbDVGNTlUSG9fajV1UEhuellCUGp1clh2MmpIa1BXRG93eVc5NG5fYldkckdiSnlDdEtFNkxUaTBrYkZESmFpVUVPYWVIR2h4ajZ2SWlrNm1PRGdma0dnZlJvNFlhd0thV3dZ?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-16T01:51:38.269Z"
+    },
+    {
+      "id": "2f703b9297f56b82",
+      "title": "ACI Worldwide Unveils ACI Agentic Commerce to Help Merchants Win in AI Shopping -",
+      "source": "Enterprise Times",
+      "date": "2026-12-15T17:20:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3A0a1JZZUMyZW5LcTFtVWdndkgzcFM3ZW5Jdm5tbndhSjRwT0RoTjVPOHY1cDF1U3BPREtuVVNFa3ZKNlgweURsS0d6TUxmQ1RkdzNfTXBlMWRkakU4NUxnQnhETlZOT2pOMllHYXJtMC1hbWRMQUZzczRlRjJBTG5aNWpaRkVpTUZWR2hXTUU2NlNOUHRHbkFIbTcwdTU5YWMzZXJHSEktQzd3NEdrUjR6OTM0b2piNUE3UUJBaWJIRnc?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T01:51:34.705Z"
+    },
+    {
+      "id": "15489e92a01d5050",
+      "title": "Salesforce on How Shoppers, Brands Teamed Up for The First Agentic Holiday Season",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-15T15:53:22.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3NXa3paT2Q1Yzc2U1RudElwdFZzZDlhWF92LXRUZThrSy1qRTdNWUtCTEdDaGlObnQ1WUtMUWtyYXNVZkJZUDdIYURoWEQwV3E0ZE9LU2RSakJiLWpVNldSRjVBUG9TTW9faWVCUWdjcmJIdUJMTUx6NjNvU0Z0OTU2Vm9OWGtxdi1ZOTBIdHo1ZzBUcDVGaGtFYUlCMldCeGVxRjFfdU95LURlX01FZ0l4Sk9GajFDdkV1aFF5dXRLOXAtYlE?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T01:51:34.705Z"
+    },
+    {
+      "id": "bf28ffb17717f2bc",
+      "title": "Mplify Advances Agentic LSO with Contribution to AT&T’s OTel 2.5, Part of GSMA Open Telco AI",
+      "source": "GlobeNewswire",
+      "date": "2026-12-15T14:06:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc2I1ZFVFT212Q3hkRGEzM2Y4QU9GSjg0aTdlcjFBZ3dMdnVGeUVwOXFzaG1IbVhQOW5adktBM3dpRlhMYXFHaXA3TVI3SmFKN29CSFZGODRPTWNjd3lOSTQ2TVl6enRzV29UdEJkbERybFVMRXZWVnA0aU9GUUpMVHdycGRldFd6R2VCVWRRS2UwcmgwVEJaeTA4Y1FTeE9pdEduSktUVnRuWTZOU2V3M09QQzM4SFlLOUs5T3NSMENQNjlrM0pwSGROVWVjeUZ6SVRIMW5NbzRNN0hKUkM3NndpalBGUXRhWms2a1dMcFFwODdUbXc?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-16T01:51:37.022Z"
+    },
+    {
+      "id": "0ed99be38c935d51",
+      "title": "AWS Rewires Enterprise Data and Security for Autonomous AI Agents: DuckDB Athena, Aurora Branching, Context Graphs, and Continuum Hardening + Video",
+      "source": "Howl.Link",
+      "date": "2026-12-15T04:07:52.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5LYURRc0pDcmpCMlRJVjQwZTZ5YW5BU2ltSmYydFlfeXVSN0hVbkNiVkZrOFFuQlZoeWZR?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-16T01:51:39.544Z"
+    },
+    {
+      "id": "286901aae1358a53",
+      "title": "ASUS to showcase agentic AI ecosystem at CES 2027",
+      "source": "Industry Update",
+      "date": "2026-12-15T03:47:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUZxZERNWHdfbWstSldGOHN1bjlTT1lZODFNcVpSa0tlNTA3UUY5RXNBdmhyaFdmR084YWZTOWpxb2ZXbFBxbWhfS0JkQV9QRHVHNl8zdGU1bFdZOVZlSHJ3ZDhhQkhxczVzNUw5LVVaSVdOLWxwTXJLVE9pNGJvOGFGN1pFR0RGSlRydXZB?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-16T01:51:33.488Z"
+    },
+    {
+      "id": "9aab99531187b130",
+      "title": "Panasonic abandons Blue Yonder IPO to prioritize AI integration, profitability",
+      "source": "digitimes",
+      "date": "2026-12-15T02:22:21.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEVDdGU3akFKN0dtVUZ3ZFNuSWt2dnEydFMyd3U1WGo3bEc4aTVfT01zQmUzc0NibXZmbHB5VkN2NlZMd0tJTnJPcGFYd1JVX052NlBwdXVlbUdhdjhYMUtscnBmdXlTLXdNbVEwWDJubU1TUGhfMU54aUFsaGhiTE9jMXc4TkxFcjdDV213LTVlMDgtcVRRREFqcjZRQmZMZmJF?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-16T01:51:22.269Z"
+    },
+    {
+      "id": "5eb009b57906d7b9",
+      "title": "QAD Redzone expands ChampionAI for manufacturing roles",
+      "source": "Portal ERP",
+      "date": "2026-12-15T00:46:34.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVUZpN08xZldxV3E1Y3BXbGRoVHNQSWNEMEdRcTlsQUc5R1B6Y2ZNT3VpTk50Q0xzYkJMd0NUdkVka19kSjlQZEJRaHFHbElxbC1vNnRjc1IwMlY3VXFyMVd4S1lPNmdnODBFVFdwY2VnMThNQUZneFQzcjRHQ0lUbEZCa1FmRmY1?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-16T01:51:33.488Z"
+    },
     {
       "id": "c91d5d14dff3345a",
       "title": "SMG: AI platforms to influence retail media ad budgets in 2027",
@@ -478,6 +582,16 @@
       "category": "Blue Yonder",
       "query": "Blue Yonder supply chain AI",
       "firstSeen": "2026-12-15T00:20:51.634Z"
+    },
+    {
+      "id": "4c961ed6d1b550fc",
+      "title": "Panasonic scraps planned listing by US supply chain unit Blue Yonder",
+      "source": "Nikkei Asia",
+      "date": "2026-12-14T15:16:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTB1d09ZZm50YU1rTWdHM3F1Z0pWeTdEVU9CMG44RUpMWEJXOVlnZ3ZUQ0s4V2d5bXpjZTRMbmx6RXlrelRMUUxtTHM5d0l3Z2hvUGxkY016YUxBa0xxNVl2ZWs2d3BkVWpWUUdJY3pRbWkyUHE4Ti1abm5IQ3pBX0NhSVBFZ0xXYWJ6UXB0OTh4QW1NLWhXUkFfYmZwUHF0Z296TnE1eXhoN1hMU1FZYzlZVQ?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-16T01:51:22.269Z"
     },
     {
       "id": "902c6b9e8abeba76",
@@ -718,6 +832,16 @@
       "category": "Bright Data",
       "query": "Bright Data web data AI",
       "firstSeen": "2026-12-15T00:20:58.594Z"
+    },
+    {
+      "id": "561dc7f30ae9db0e",
+      "title": "eBay Scraping: Top 8 Providers Compared",
+      "source": "AIMultiple",
+      "date": "2026-12-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xSlNVdDVETjlkeXZNeE9aMWZRN2lDR3JGeGU2cGMySE5qcGhRWEtQbXVMQlRoOE45eTdVQVp2eUVwUWdLdVpoejRxbFY?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-16T01:51:29.004Z"
     },
     {
       "id": "35f0864bfede7eb8",
@@ -1600,6 +1724,16 @@
       "firstSeen": "2026-12-06T15:08:28.497Z"
     },
     {
+      "id": "cac3144d9418a951",
+      "title": "20 Top Travel Companies to Know",
+      "source": "Built In",
+      "date": "2026-12-03T23:05:18.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZR0VQMUNRQ0pFWXFxUFl6UGNjdkREdDMwbVJRRUNReGVicENIbXFnWk5PNWFLckZZQ1p5SG5yUjZQd3RWQ3dhVmpuN3FmWE1oQnZfYUVWbHI?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus travel technology AI",
+      "firstSeen": "2026-12-16T01:51:25.481Z"
+    },
+    {
       "id": "86ecd5e7dfb44ed3",
       "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
       "source": "PR Newswire",
@@ -2318,6 +2452,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-11-30T18:13:33.190Z"
+    },
+    {
+      "id": "6f537089b6a48786",
+      "title": "Bright Data Review: A Massive Proxy Network Meets Aggressive Data Practices - Review 2026",
+      "source": "PCMag UK",
+      "date": "2026-11-28T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uUkdLMmthUDdRQ2FNQ0FTbGhYS0tqMjhOUEs5cDFmekFzcExCUDBqdUdzZi1nOEFPTkxJUWQydTVGZEd1ak9vOHpRbE5UTG1aY1V5OEg1OHk?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-16T01:51:27.828Z"
     },
     {
       "id": "e19562a34e1b1bb7",
@@ -3550,6 +3694,16 @@
       "firstSeen": "2026-12-05T15:07:48.664Z"
     },
     {
+      "id": "6995c8efa27f021d",
+      "title": "AI agents could take over travel bookings and payments by 2032, finds study",
+      "source": "Fast Company Middle East",
+      "date": "2026-11-18T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzhWczVtT2wzZmJvVWNmdDZ5NS1pSmJycDFYQTl0LXZuUFlyelVBMDZ4WE90eFZDZnVmY2Y1aktMd1Q5X25LeDdrLTE2Y3RtTFBOd25NbG5MZ2llYkFlNEt4cGJKUGszeGtZVVlLdDRNYllkdTZ4dXF5LUhpZnFwb2tObmtRSUFucndJSFhCc21OckRrTW5SVER0akNjLWFrekF2SVBmb2lpUQ?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus travel technology AI",
+      "firstSeen": "2026-12-16T01:51:25.481Z"
+    },
+    {
       "id": "7e1f56b53796176c",
       "title": "Workday Announces Intent to Acquire Honeydew, a Semantic Layer for AI and Business Intelligence",
       "source": "TradingView",
@@ -4548,6 +4702,16 @@
       "category": "Blue Yonder",
       "query": "Blue Yonder supply chain AI",
       "firstSeen": "2026-11-26T16:17:31.569Z"
+    },
+    {
+      "id": "5cd7a5580f65ddee",
+      "title": "Introducing the Workday Data Cloud integration with AWS | Amazon Web Services",
+      "source": "Amazon Web Services (AWS)",
+      "date": "2026-11-09T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NIQWhpT1NhTU84bklrZXVVVllEdm1tbm16alg4dVBhMW4wX1JGM2pRdzJMVFltTWtrVk5VX1dFcVFqcWFKRHBZY3dubFc2LUtXNFpaaEhDVFdGS3Z0M2JJamRZdzV0WkpDQlpaSFl2bkVzYnFxdFI1dmRpaWNoWnZqOEkzd2w0dGw4MkxjamNnOTFhMmJTZ0V3?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-16T01:51:39.544Z"
     },
     {
       "id": "8191a02a606abc18",
@@ -5968,6 +6132,16 @@
       "category": "Amadeus",
       "query": "Amadeus Snowflake",
       "firstSeen": "2026-11-16T14:37:09.637Z"
+    },
+    {
+      "id": "182648f4ca203876",
+      "title": "US Retail Media Ad Spending Forecast H2 2026",
+      "source": "eMarketer",
+      "date": "2026-10-28T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcG9nZXB5bm85b0laQ2dzN3hsQkRtNnlLQlN5ZVdSOEVDNGFHbS1id2o2c3hvV2lmbzc3TlM5SDZEYzM3Wlg5cmw1QUJYLTgzUmkycFBjdTlETTVJNHc0bC1XS2gwSTJ5ZTZSU0psamZROG9wNVRJX1JXNm1mRGZySUwxa04?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-16T01:51:38.269Z"
     },
     {
       "id": "e057a1639b272949",
@@ -17330,6 +17504,16 @@
       "firstSeen": "2026-08-24T08:26:33.611Z"
     },
     {
+      "id": "9cd70e815e04cfa8",
+      "title": "Selling to the autonomous shopper",
+      "source": "Deloitte",
+      "date": "2026-07-22T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVRqY2dJbV9vUXd2OFZNWWVqWU4yX1diSDNRekhXNWdXUU52ZTBpWFFkdG16MEZuUGJCZnV5M3hZWVRXUVRkLWlzVkxScjBUOFBYRnhqQ1k5ckNsbFF5R2F3TTZoTDVxZWtMQ0Q5WkU4RC1nRFVOMXJHcmRrMVZjVHVOaVNQLU1OcHV3MFFUOU1UWnM?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T01:51:34.705Z"
+    },
+    {
       "id": "70995e8010058b0d",
       "title": "Beyond Keywords: How Agentic Commerce Search Understands True Shopper Intent",
       "source": "Salesforce",
@@ -19658,6 +19842,16 @@
       "category": "Amadeus",
       "query": "Amadeus travel technology AI",
       "firstSeen": "2026-09-03T10:35:57.649Z"
+    },
+    {
+      "id": "847a5935f4841c91",
+      "title": "Tesco’s Dunnhumby names new chief executive",
+      "source": "Retail Week",
+      "date": "2026-05-22T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRURUWk55UkpmakIyRndnVkJIRzVhS2dzOVphYzFJWklfLTJnajJkaHJXOXJfci1Fb2xzMlloOE95LVVPbnhqSE1ManNjNW9pXzBXNjE4YnlrdXRVaDJ0RHQxXy15MzRnV0pfanBKcnhtVlBYZWxNbUVXN29FSFFVOXRRVmpPMmlFSllJMGttRmxKVnhHa3NEdA?oc=5",
+      "category": "dunnhumby",
+      "query": "dunnhumby partnership",
+      "firstSeen": "2026-12-16T01:51:17.714Z"
     },
     {
       "id": "c812121b57b43c74",
@@ -22938,26 +23132,6 @@
       "category": "AI trends",
       "query": "industrial AI IT OT convergence",
       "firstSeen": "2026-09-27T11:17:49.777Z"
-    },
-    {
-      "id": "2ac1f1bbc0edf350",
-      "title": "How AI Is Rewriting Supply Chains: Inside Blue Yonder’s Transformation Strategy",
-      "source": "Panasonic Newsroom Global",
-      "date": "2025-12-15T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tbmtqNXFQdVNHajM0dUJMTzdybnhEUHZUQmhLY1BkTkhiaHd2Smd0b3pIU294VkpXY1Uybm40V2dVRzZsck9pQ255Z3NMLXliNWd1NjRMYUd2U28?oc=5",
-      "category": "Blue Yonder",
-      "query": "Blue Yonder supply chain AI",
-      "firstSeen": "2026-08-02T19:17:03.878Z"
-    },
-    {
-      "id": "c7c290b3128f9ac4",
-      "title": "UNFI pivots deeper into ecommerce and AI",
-      "source": "Digital Commerce 360",
-      "date": "2025-12-15T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnROWURYOUcxeWZHOTR1ZzRaalRzcDk3djlTSTBWNVV0X3VzMk1ueDVqZk96QkI3aDhyQmt4bzJqQjRkZjFSaGtsMFBqZmF6YVdpUEF2SFNwWFluZUtCaThZclVFanU3MDY2M3A3ekhiakNITlNQVk96UThoNWdQaE5ieW1iS0pCTkJZZXZuYzdfanBhTVcw0gGcAUFVX3lxTE45YlM5azAyTmp3eWozMlBLLVFUano4NWcxNUwtcmdpOENnejBxZFhzamhTS2dfRGhBS1lVS1NUb1NLb25uYmk0MUxPR2Rjbl9DQUpfNld4TXBmVUFxNHk0RDhjbGwtVTNSTmM1cW9XcGtzaW53am9iazZRUnBBb0ZBc3BfLUppVWtKUURYTUE1cFdIMXlsZzZtSFBqVw?oc=5",
-      "category": "AI trends",
-      "query": "retail media networks AI",
-      "firstSeen": "2026-10-31T11:37:48.179Z"
     }
   ]
 }
