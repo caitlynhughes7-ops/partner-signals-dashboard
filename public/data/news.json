@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T01:51:40.815Z",
+  "lastUpdated": "2026-12-16T16:39:06.647Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2270,
+  "totalEntries": 2279,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -430,9 +430,60 @@
     "2ac1f1bbc0edf350",
     "c7c290b3128f9ac4",
     "979a0818f66d01d5",
-    "927d463939665d0a"
+    "927d463939665d0a",
+    "36cd52159378d928"
   ],
   "entries": [
+    {
+      "id": "02bfe91f8c7d43d4",
+      "title": "U.S. Enterprises Scale Google Cloud AI Across Workflows",
+      "source": "Business Wire",
+      "date": "2026-12-16T15:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkNnS0t6RUo4T3hCbGZlZ3FXQmdZR1B2aVgtcXhTNkR4M2IyV2tnRmxGclFPcmRBeXNUTHpJeVdSX0ZRZmduWlV0TEE0WngxX19WZ3o5aUhwSkhXQ0tkc1lJU2FaaVBuWFJXeGxSTi02N1dpYmtpUXUzYW5yOUhERlhBbjRGbkVESlVmX3ptZGRJUUpvYWhmX295U002VEstMFVqOVprek1VQlRqOE5sUVBR?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-16T16:39:05.419Z"
+    },
+    {
+      "id": "b11a7ce6d4dc9e1b",
+      "title": "Roundup: How data platforms adapted for AI agents in 2026",
+      "source": "TechTarget",
+      "date": "2026-12-16T14:24:19.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXpSWDBpVFhnWDFzc3FtZlpBZjRhNmU0Y01obzNmay1fTG1Sd0hVdGVpR2xWZVBFWXdDUkxienhpbGs1TFlhYndIUElleHhITkh0U3VIbjFNaUpRSXJfbzJUX2pIMDlBVTMxaHJpd0ZGZmtENW1TUGpsTlVCWU16a0JjRmJleHFpeE5nd19MUzZLSjBDdDRVcFBLX04?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-16T16:39:05.419Z"
+    },
+    {
+      "id": "f1c72b4a5e543164",
+      "title": "Partnering for Speed, Scale, and Insight – Pimsoft’s journey as a Managed Solution Provider - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-16T13:15:28.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekE4ZFduTnJiWmxtSko5ZmdRbVhOdUx6NVNpMHBrQnFpdmlDMmQ3RU5NRU5pWDVtcG9NcFRNN3Qxczc5Ylg2R3F1NkFuMDRfTFVoaVJPLWFpdzZXZEZRU0pmbnh0U29Qb0hTdW44d3dOMDQzTndqQ1YwUDR3UzBYM1h6RHdqM3BBdUlCX1lWZFRsQUdtX19ETEFB?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-16T16:38:36.390Z"
+    },
+    {
+      "id": "76b2cd5e6e640e54",
+      "title": "How retailers can prepare now for an agentic future",
+      "source": "EY",
+      "date": "2026-12-16T10:06:53.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFphVjJJQWllVGszVmFwOXRHMnFLT3dCSXlKZHFuSk1mSzJwNDJnOGQtcExPNjRtdVdWSVBreVk4OV9BYlhTWnItRWNsTG9Nb3loYnVLMW1FTXNHcEw2ZG04RDlnVW5OOFRtRkhDVXNNbjhSa2ZsY3FSWTd5UHpSR1V1c2w4alJGS1RzbGM5MFlDNUdqZHpRY0VUZHh6VkRzcEFkazZBbHM?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T16:39:00.442Z"
+    },
+    {
+      "id": "39d7c0c3c754278e",
+      "title": "AI shopping agents raise questions over future retail media revenues",
+      "source": "InternetRetailing",
+      "date": "2026-12-16T09:42:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU09JOG9aSnR5dE16OGp0OXdFaldwNUVBOENVTUtTR3RoS1BJZzYtT196YTlSbUlSaFZxNFJ3eG56X3MwZlNTZGl5TFE1UF8tVktKdmtaN3pUY2VDYjhRVGhWdWdNU3EtaUpqTktpTW16NzUwTkVGcDNuU3d3d0ZvdHpScDlnczRsbjBmSjhQQ3dLMkp1LWQ4VWhDRWhyYTBT?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-16T16:39:04.204Z"
+    },
     {
       "id": "1cecba3dde6d6bce",
       "title": "The biggest barrier to agentic commerce is your org chart",
@@ -482,6 +533,26 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-16T01:51:34.705Z"
+    },
+    {
+      "id": "f7b6cfed9cfaf87a",
+      "title": "75% of Marketers Say AI Agents Will Reshape Shopping by 2028. Only 4% Have Built for It.",
+      "source": "ADWEEK",
+      "date": "2026-12-15T15:39:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2NXVU1PTUpMTHdVbG1UZUtmWm5FUFNjalI0VHF1bEpXRzdBZG9LXzc4Sl80a3BORVBNdXN2M2liaURObjNHT3huNDFCMmdFSlNxd3ZRSWNENzlZcU84b1dldXNObHRUV3JUNGU4cEJtUWhRNW52c21LMlFiZ1NKdTRsWFpUSXUxLXM5TzFnaWdRWjJKZWhjU1N1cmYxRWtINk5KUXl1aGNiWDNYRHRiaW5FWVB1c2ln?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-16T16:39:00.442Z"
+    },
+    {
+      "id": "4491a979abc22fd4",
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-15T15:31:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tUzRPVmhodDduTU5TbnFja0pTd0ZsRS1sdlVWaFh4eHAxblJ5Ulk5V0JoLVdCNFZGTmxheHlnakhyRVFlSW41WmlLalItREVSbHkzeW9EV09mcWFmU3ZkaGEtMWlTNW1DNGh6R3FrN0lkdmk3LUxRNw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-16T16:38:59.216Z"
     },
     {
       "id": "bf28ffb17717f2bc",
@@ -612,6 +683,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-15T00:21:02.985Z"
+    },
+    {
+      "id": "4273eedd393742d6",
+      "title": "Indonesia Retail Media Ad Spending Grows 17.8 Percent",
+      "source": "Retail News Asia",
+      "date": "2026-12-14T06:41:06.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2x0b2NaNmlTQWQ5TjY2cTVPY3YwUDdaQ1NUZ1ZXZnBuZ2hLV2RDR3poN3h4QWludHNMZGxYbGU4cXZFc2JobHNLQUpMbjNXRVNsbWJoZURQeDh3ZWxXZFZVRURqY21aWGtOalluN0Yzd3BnRmNENHdxRndZZXkyeGJsbw?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-16T16:39:04.204Z"
     },
     {
       "id": "f03c7bd0e49f06c3",
@@ -9372,6 +9453,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-11-01T12:35:35.246Z"
+    },
+    {
+      "id": "541aece9c9b412c6",
+      "title": "Asos investigating suspected hack that saw shoppers sent threatening phone alert | ITV News",
+      "source": "ITVX",
+      "date": "2026-10-06T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3BFbF9sdm5kWWpfeUpYSWRiUm9odzVUQmdsT0Z0dG10SDdjTWpRSk9QX2N2d0RJQzFuaVVITEh4Qy0xRk9rWkFBQUF6WEFqa2JtM25fNnV3MlRxblFaS3g1TkZXZjdLblBYcjhtSWUtLVhqUFdibXFTanRtVzhSeEg0clJPcUluNWF1RW82SWVtdVlvbEFWdjRFcEZzb04zdHpHNjFYX296eFlWMGQzZEIxejBMT0E?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA Snowflake",
+      "firstSeen": "2026-12-16T16:38:35.296Z"
     },
     {
       "id": "0e0d6c7b5897176c",
@@ -21834,6 +21925,16 @@
       "firstSeen": "2026-10-27T11:31:19.917Z"
     },
     {
+      "id": "93f9694ef079b52e",
+      "title": "AVEVA Develops Lifecycle Digital Twin Architecture for Gigawatt-Scale AI Factories: Collaboration with NVIDIA",
+      "source": "ARC Advisory",
+      "date": "2026-03-17T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2lEV3hCWEVXcGkxUWlDWmIwd1d2UUVkbUlyRTBKRVBZYmRBaWVlRXBIQ3hWRWlRblA5Vzl5QmpCV0x4dFpCS1FyOWVuX2hrUU5McHZTU2oxb2w1ZmhiWER4UlFPOGh4czB2cmZuZHpLM3pLbE9ONmR1b09GT0NoVVpYdlVkUUFYNTFrc3hFOS1sckNBZzBMcW5EeUw0V0lUZ0RpWGlLR01IWV9iWXF2dTBDRGxBWXBkQ1FONA?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-16T16:38:36.390Z"
+    },
+    {
       "id": "6b2fda77aadfbf20",
       "title": "Blue Yonder Expands Agentic AI and Mobile Experiences for Industry-Specific Supply Chain Execution",
       "source": "Logistics Viewpoints",
@@ -23122,16 +23223,6 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-08-24T08:26:42.652Z"
-    },
-    {
-      "id": "36cd52159378d928",
-      "title": "Siemens and Snowflake Enable IT/OT Convergence Across Cloud for Industrial Customers",
-      "source": "HPCwire",
-      "date": "2025-12-16T07:39:41.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkZVeTluZTJHN2xBLUR2Tkl3Z2FycGhwVE5WRkZBbTFXOVlGeF9DVzJjaDJHeFNoVGJzRVJGeVB2WTlBRHAxVDNKRnZwTzVvOTJCalN3Nk0zeXlKWUkyNUh0Vy1VSGNMNlNncmpoLUk0SUltZGk5X3c2X0JrdU5mSEg4YTltX3hyM0hMWG5HQmZldVVLZUFfMGMza0NnRlJDaXB0OFFxSV9aRVgtQThKRUFWUFVRRW9TbXBXbXdpc0E5RmxpTFEydE5B?oc=5",
-      "category": "AI trends",
-      "query": "industrial AI IT OT convergence",
-      "firstSeen": "2026-09-27T11:17:49.777Z"
     }
   ]
 }
