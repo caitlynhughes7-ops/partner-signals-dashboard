@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:39:06.647Z",
+  "lastUpdated": "2026-12-17T12:17:07.653Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2279,
+  "totalEntries": 2288,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -431,9 +431,40 @@
     "c7c290b3128f9ac4",
     "979a0818f66d01d5",
     "927d463939665d0a",
-    "36cd52159378d928"
+    "36cd52159378d928",
+    "d381fbbb1f46bc5e"
   ],
   "entries": [
+    {
+      "id": "d913cfea76298e05",
+      "title": "Google’s 2026 Ad Push Brings Retail Media and AI Into One Buy",
+      "source": "WeRSM",
+      "date": "2026-12-17T01:57:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53ZHM5OVBxNnlEUXA2NU5vVFFvSzRzYkNkX0FBQlgtN18tWGNaeU9felJVa3RWdDBxaVh0dGsxSG42ODlEeHJtUGhVd29ycmF2d0dQakR1QXVZVEdSNmdvRUNpb3U2ZGNfVjRjaU01Vi1aeHoy?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-17T12:17:05.246Z"
+    },
+    {
+      "id": "907b999ed9a9caec",
+      "title": "Driving Industrial Innovation: AVEVA & AWS on Cloud, AI, and Industry 4.0 - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-17T01:05:31.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmkxZmh4a3BKLTdTSHhtWVowdXJOTENQOGoxcGpYZVNQejAxVVJvd185YlRwdDUxN0ZUTDhObUlJTmpJUmQxN2ZlUEhNQ2k4WkpTRlB6VndZLTVZNE1YRXNTdkdxTU5aa0hPWmw1cFJEYzRLVGRPOGZlN0Q3QklUWlZ6djFSUFhYNHE4enpyUDI1ZFV4QUVleEx3?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-17T12:16:38.267Z"
+    },
+    {
+      "id": "538603e69303693f",
+      "title": "AVEVA to power South32’s next-generation digital mine in US",
+      "source": "The Sun Nigeria",
+      "date": "2026-12-16T23:56:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNDhZZTdxXzlhMFIwQkxjUXotQXl1M2xKbjJFNG1RYWxMRXhxSUF5SktWTHJaRVFrOGNYQWtyS29kU1I0WXZ4d3liUGlZRVJIRnQzTmVoQmd6SkFmSXBvU2lVVFBnVF9jS3c2UVJnMDJEVnF1X251QlcyRDZYZHJybXpLdw?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA industrial software",
+      "firstSeen": "2026-12-17T12:16:39.400Z"
+    },
     {
       "id": "02bfe91f8c7d43d4",
       "title": "U.S. Enterprises Scale Google Cloud AI Across Workflows",
@@ -483,6 +514,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-16T16:39:04.204Z"
+    },
+    {
+      "id": "144df88f7b992437",
+      "title": "South Korea's E8 Expands Push into Industrial Security Market with Ontology AI, Digital Twin",
+      "source": "BigGo Finance",
+      "date": "2026-12-16T02:35:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zNnFuZ19fUlAwTExZUDR0NUlwZUlMV1BMemZ4TlZjbWlaQnV0NVUxWkx5V3ZMVGNYMlJEdUtKdE5XNlFaZlhTYjIxSktndzI5VXptNk9LbTZxOHNDZjMtSnprdFlNVUVSUmdRc1VsNmprMlJncVE?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-17T12:17:07.649Z"
     },
     {
       "id": "1cecba3dde6d6bce",
@@ -823,6 +864,16 @@
       "category": "Amadeus",
       "query": "Amadeus travel technology AI",
       "firstSeen": "2026-12-11T22:47:36.233Z"
+    },
+    {
+      "id": "645fb3795d0f9fd7",
+      "title": "Visionify Brings Agentic AI to the Manufacturing Floor With Computer Vision",
+      "source": "GoUpstate",
+      "date": "2026-12-11T14:37:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzNWY2ZyWkszTE00MEZweHp4clBha3V5eFllMU5SZlRkbjZURG9tdmw4M3N6Ql9sblVzSm5zN01QVEpZUC1NMG5OZkhKZlJ0ZHBHNFJrSkszdEhJU1ZDUVdDOVlkeTIzMVdVRkg2MHd5QjNXb1dCX1lwTmdUbmdEUVROTnRpY3YzVTMyX01qSTFRTmZQNkthTjNqaWFBdWJ1WThuU2d6UkxZbnJ6Q0R4eWFYaDRWX0FrTllwRVRuaEozQlRyLThqNw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-17T12:17:00.855Z"
     },
     {
       "id": "4759d96e059118ac",
@@ -1273,6 +1324,26 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-09T19:53:52.054Z"
+    },
+    {
+      "id": "8211ad24d0008ccd",
+      "title": "Rapidus Unveils Digital Twin Integration PlatformNew Rapidus DREAM platform will integrate simulation, digital twins and AI to drive autonomous operation of advanced semiconductor manufacturing - Information",
+      "source": "Rapidus株式会社",
+      "date": "2026-12-09T08:59:35.000Z",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sNEdSYk9oVXZSbWlncGg2bFlNdmpRQzAwVnljLXF1SjlmMEc0YjJ4aERkNmFyckRRWnhCWlVORjN4anB3TmxQbWN2WndPWVEwcmh1dURXVzU5ekhJbDNCQ0hpUDkyaG9PSEduSg?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-17T12:17:07.649Z"
+    },
+    {
+      "id": "1f851b997bfad8f0",
+      "title": "7 Best Amazon Scrapers Ranked by Performance",
+      "source": "AIMultiple",
+      "date": "2026-12-09T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UXZPTVUwb3dzdDdLeFRqZHRWT0JhZ3JxWnB0LVpCX3FEbDBkckxCRWprR0pSNWFYY3dWemgtMzZfZUt1X0phSl9NV3Q4UQ?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-17T12:16:56.539Z"
     },
     {
       "id": "3a045eee45b53074",
@@ -2065,6 +2136,16 @@
       "firstSeen": "2026-12-05T15:07:59.617Z"
     },
     {
+      "id": "a31838857d38b87a",
+      "title": "Digital Twin Future: How Virtual Twins Will Power the Factory of 2030",
+      "source": "Dassault Systèmes",
+      "date": "2026-12-02T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlhhWk45N1R5bElyNzNWR1Ryc0NTR0xKNFNtQnpKYmNtbTNlVlFTX1FUR1JXSVlEMWlOWGJISTk1M2M5czMtQXpCTUZiYnlxSEl0Q1ROVzYta2JyT1VqNTZpdDlMWEVEWlBoR3FJYlZqY19pVFZOVGF5SktCTC1YQ0V5RGpid3YxSTgtcnh5ak1idzZNbkpDNE5ndUFDNFFsdzFXeTcwQQ?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-17T12:17:07.649Z"
+    },
+    {
       "id": "6b49b91914f4e117",
       "title": "Agentic commerce will expose weak product data faster than any customer",
       "source": "Retail Bulletin",
@@ -2473,6 +2554,16 @@
       "category": "Contentsquare",
       "query": "Contentsquare digital experience analytics",
       "firstSeen": "2026-12-13T20:50:15.335Z"
+    },
+    {
+      "id": "a35260224f5265a4",
+      "title": "What Is Bounce Rate? How To Reduce It (2026)",
+      "source": "Shopify",
+      "date": "2026-11-30T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJWjFjdTE2WW11akVISG1KUFpZU2M0LVNiMkJkLVp4VXlVUkM2M2JJZk40WlNDdC1jRVdyMmpUSHAxS3ctd1ZKb1VVdWI2Q2UzN0dWUUJFX1RfZw?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-17T12:16:43.412Z"
     },
     {
       "id": "ba1a9896791746ef",
@@ -8783,6 +8874,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-10-23T10:56:50.700Z"
+    },
+    {
+      "id": "b04fe1b7bb9c8470",
+      "title": "Cyber Leaders Exchange 2026: Federal, industry cyber experts on critical infrastructure face growing cyber risks as IT and OT converge",
+      "source": "Federal News Network",
+      "date": "2026-10-12T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWHZZTzQxaVJLejRKci0xd282cm9wSGJyaVRUZFlEbHl0c1FuUFVoNVdDcjhMTGFuWVlOaDlXZXhLT1d5M1pfNTR0b0g1TXhIbVltVTVUTVJGSG9RS2VGb1BuaEktbmR5TF9hcjN0VVZXeWlpQzFzZWR5cWsyc1lpY1NzNDI4V1NkbmhaNzBkQVZhTGpZWnRYT3dSMHR1dHdXWGpKcXFkYWRJMG1wRGNYVXFoajBscGMyem53VUkzdU9rT2xBalk1dXE4RnZON3p0V2ZfaGpyRW43eXdrcjJPOA?oc=5",
+      "category": "AI trends",
+      "query": "industrial AI IT OT convergence",
+      "firstSeen": "2026-12-17T12:17:02.989Z"
     },
     {
       "id": "b97dfea6f7c88747",
@@ -23213,16 +23314,6 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-10-27T11:31:35.089Z"
-    },
-    {
-      "id": "d381fbbb1f46bc5e",
-      "title": "Generative and Predictive AI for digital twin systems in manufacturing",
-      "source": "Frontiers",
-      "date": "2025-12-17T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZE9mM3lTX2hpUUdkdTQ4blJjZHM4ekZrV1RpbUlsZFpWMVQwME9RcHpQeWFjYk1GTUVYbFBRLXE2dmJOS25TaDM3bkJYMk04UlVfZjJJWkNCWUtBWlVGVktyUElfM3FEaFo5WDZBVFJRNVRwMG9iRXlib0NCTkhiRW9EeGUyMk8zSk1uZURxemcxbDltcnN2UTdET2pPRGQteWc?oc=5",
-      "category": "AI trends",
-      "query": "digital twin manufacturing AI",
-      "firstSeen": "2026-08-24T08:26:42.652Z"
     }
   ]
 }
