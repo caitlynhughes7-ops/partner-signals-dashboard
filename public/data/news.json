@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:17:07.653Z",
+  "lastUpdated": "2026-12-18T11:55:46.222Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2288,
+  "totalEntries": 2304,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -432,9 +432,113 @@
     "979a0818f66d01d5",
     "927d463939665d0a",
     "36cd52159378d928",
-    "d381fbbb1f46bc5e"
+    "d381fbbb1f46bc5e",
+    "1802ee2932319c52",
+    "cbf20104f30b7f37",
+    "8298cb2d097a738f",
+    "42cff077d6bbf2cc"
   ],
   "entries": [
+    {
+      "id": "bd4836c43db1c234",
+      "title": "Physical AI in retail supply chains: From the dashboard to the warehouse floor",
+      "source": "The Robot Report",
+      "date": "2026-12-18T08:56:37.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOC1qT2xNclR3MjgzbHJqQUxKNHltV2RFNGtRMG96NEZzeGZsd1l4eGRQU3JLZHdibHBTNlFTUWk2SWttakQtUjJ0MUJwQ3BGelJCTmZkODEtYXlPbWUwRC02WllEaEZ5U1k0WXFfdzVsOVR1N3dLVEdRUXdweG93VjVjNjVKZHRFeWVxbTRjbU9PaGNIaEM5N3FSQnQ?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-18T11:55:42.456Z"
+    },
+    {
+      "id": "b9d34d874fe81a21",
+      "title": "Agentic commerce meets made-to-order: how Printful lets sellers create products inside Shopify's AI assistant",
+      "source": "Retail Technology Innovation Hub",
+      "date": "2026-12-18T06:03:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVRmUTdhSDREaTdhSlBVNFowYjhmN3BpYXF3RndIekhNMFlhR0VBT2pMZmc3cmdBZlE0aEs1dExmVWJsYmU4N2JjcDRFdDVrbm9yN01BMEdsRW9BQ05hWTRtSEFYdnR4YUk0R1hzWDFhRFpQbHFpR3FpU2JWcE9ESnV5bVRvVXlmWjdzaVpBeFBzdzFydWstdzdoVzRkZUlZUTFTbDJaWnk0Q0VWVjdKQTYtV3Q4RGlUQWRlS1pYcmhfYWV0N2hNS1lzb2VuOXBOU1ZuVXh4TFpSY25sb3NxZlltbXFncUJuUGhGX3oxRlI?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
+    },
+    {
+      "id": "36b0dde975675f8a",
+      "title": "Agentic Product Development 101: Where Agents Help, Where They Run",
+      "source": "IndustryWeek",
+      "date": "2026-12-18T02:31:15.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTc1bi0zdENqMGdVRlB3WWtKTkpxQk9IeWRoMXVzRndXX3RYa21GemRuMy1Qa0MycXVWMmRWaV9GX0FscmNiRmpicmJVQmlBWFU4a2N2LVoyc0VNcWZwejNfTzQ5eVRORE9qMzBJVXRGaDJnOFlDdDBub3AyX1lOSnV1TnI4RFRld0s1MWE4cmg3emxQTHdqMEJ2alBCTmdTYnlBT045U3VxMl96OGhYV3Z6bFAyUkdyRzhB?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-18T11:55:38.927Z"
+    },
+    {
+      "id": "ba522b2e711068e6",
+      "title": "AVEVA and Saab to Create the Intelligent Shipyard of the Future",
+      "source": "The Maritime Executive",
+      "date": "2026-12-18T01:03:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY1o5cU9jVzJSYmZ2RHlCMGtvSjdZLTgzOWJhODUxenVhT2lhNE9KN3c3WVVmRTBsZkVjRFpUWHQwWW1pUFk1TmtqVVdpTnhaT2ZWcy1yYUNVTUhBSFlCWXQ5c3BGX1J5LWs0MXp4NFJST0ppYXRxaGNCbkNuUjB4aWV0ZUVPazBsNl9ZTGZDWi05Z0Niekp6elBPaWl4Tk82VkFxU2N6NA?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-18T11:55:17.115Z"
+    },
+    {
+      "id": "171eff7191a813f2",
+      "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+      "source": "Modern Retail",
+      "date": "2026-12-18T00:26:02.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDl4VkVzMk5rclM2OXVfMlFaUDFObFhVMGpKdm9lMkNGRzlpek5ONE9nUW42OElZUEVWTmh1Mm9SUzFRdk5GSU9yOGZBWWg0Vm5PT1puMFRRcUwySGpCUTBKRGFqUEF5OXBWT25IeEZGWEFINUJNdkV2WjdRTlp2S2x2MXlzdHRrYTJjSkljRHJ5T3U3azZpNm5Zb2lTamtoRm54UVF1Tm9EdEViLWk5N1VNaVBJQQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
+    },
+    {
+      "id": "a28d6a11e9636567",
+      "title": "Beyond the search bar: How retailers can prepare for the agentic commerce era",
+      "source": "Campaign Middle East",
+      "date": "2026-12-17T15:49:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTFR6Zk50bF9mRXJFYk5xOThlWHVTTjZhVUpFNnM0VHFNWi1uZG1yREdRclJyRk81bkNkQVRFaUhuWThuNEpCTEFsaktkbkR4d1dhM0tzdm9iQUNKcFVrX1MyTFI0UmRaN2Z3bWhyZGJ2X2J5SldjMEZWZE1LLUJBVjRKU2tMbWVHbWtMXzJzT3ZSNTlSTTQ0cFRoWm1EcW8xbVE?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
+    },
+    {
+      "id": "5ca591265000a859",
+      "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers",
+      "source": "Detroit Free Press",
+      "date": "2026-12-17T15:47:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYVBkQl9Xd0RFS2R4RjNHOXJqMmVZV21rWHBmaGY1c2lGbGdkSU81aDAteGlacXRZdEdVRmViMGJvT3VaR19pN1NXdjk1clF3VGVGUjh5M3hIWkd6WTNtQTZfQnFCSlNvTmM1Q1BmTnBhTmk3Zk9EeUQ3T3BFbHMzQ2VicjZmN2JOMFpTNkpFT1Jnd1lSRFZmWFh5elpUVWZqdVlueHE4dmxyRGx5SUZyVmdsSXRDVlhydDhuMUdTRDZZY0U3UHhidXZuZ2NwSjhFWXZ1aUItZUE?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-18T11:55:43.775Z"
+    },
+    {
+      "id": "d3cc27914726ffda",
+      "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers",
+      "source": "The Courier-Journal",
+      "date": "2026-12-17T15:40:45.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdzhTTWxYWHFzTXhYZFlGb0xJNURyRnk3QThDREo5TGFGM25NcnIxLUNURzhjZm9hR0lBSHA1RTYzOGJyREQwRW80MFFUcEtDQ01HMXRKRUhmcFpwY3EtRFBGNGJFdUhJd3hjTEtldHAtV3dzbDFWWnFiWENCWkdiNU8yTmpGUk5pdUxxZkFLdDl1ZFpUdkdiLXVrOUItdEJJTm5jaFVNTHV1MDVxUnNSYnZDdERqQ3dNX0dNUDNmTmVlb2tFNkM5MDQ3dmVzUjVjZjlLYmxtbVh6YWJ0NlhvUmc1T1JDUQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
+    },
+    {
+      "id": "e990ca0fa67cad1b",
+      "title": "Retail TouchPoints.com Predictions 2027: LiveRamp’s Laura Carrier",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-17T15:06:35.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3MxUXVJUF9YYV83MHJkcjA2dUx0dWFjMWd6UzI3NDVybE94bndvMmFBZmFJcEtJVEdsbWFLSDNBanRmdDVnZkVqZk5CZTh6QzF1SnZXTFJyLWd3eEt4cVQzYkZjYk5qcFc2TWVGVnRmTExhNUtFNmhldUZPb2tlQ0dUV2VJeFg1dzdROUZGMzNyT3RBRl9YbEV0dXg5ZmVBVDB5d3FvbXF3dUt3NDZEOTN2aU90RFdQeTl4aEY1THJ5VG8?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-18T11:55:43.775Z"
+    },
+    {
+      "id": "87cc9041217e04a3",
+      "title": "The Biggest Lessons from MES Implementations: How the AVEVA and LTM Partnership Delivers Measurable Outcomes at Scale - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-17T05:12:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnBIZmZWbU1yNFJLM1ZpZHc4YmluNlVyN0xrR0JJRzZ3TDlQNy04bEdnZ3NyWHFDMnU1VzZ2S1Q5cG1VQ1BKVTFzVTVkQW9fSjh3ZkVOMzZQcU9CckpSSjFnVXZaZXh0ZEUycG5SLWVLbzRtaE15WmpYNWp4Z0ZSR2JxT19YQ3VLbGdqLUFnbWxtWkplbUxjVk5n?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-18T11:55:17.115Z"
+    },
     {
       "id": "d913cfea76298e05",
       "title": "Google’s 2026 Ad Push Brings Retail Media and AI Into One Buy",
@@ -464,6 +568,16 @@
       "category": "AVEVA",
       "query": "AVEVA industrial software",
       "firstSeen": "2026-12-17T12:16:39.400Z"
+    },
+    {
+      "id": "f3c1608619589d70",
+      "title": "Retail TouchPoints.com Predictions 2027: Koah’s Nic Baird",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-16T18:34:31.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3FtajByVnBJM01EcFhGdzZHLUVKcktfaHlCOXNhZ2VzODdRS0hwZEZnTmRjb2FWR0N2dkhfMWFSbnhCbDUyM3I0RFhrcUJKcGhHUFNrNDA2TEVzcjI1STNOQzBSTFFFMVc2emV1eTZVM25ZdW9tWnh6LWJFWnhlNzg0cFhySzZVZzUyd181czdIcHFDa0NIc25tcmF3aVFreURmWGdPaDJZNjdZcnRBNVdZbHNZMG53?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
     },
     {
       "id": "02bfe91f8c7d43d4",
@@ -514,6 +628,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-16T16:39:04.204Z"
+    },
+    {
+      "id": "71d2403c0b122453",
+      "title": "Spotlight on agentic commerce: Selling in an agentic world",
+      "source": "Lexology",
+      "date": "2026-12-16T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMXR2ckxvVlZRdHNOQ1Z3ZFVGcm0tS2RIbVpDbjZybEV6bEpxOTlYdWFrQVQwYktoMGc0YnlrZVQ4ZWpjNU1URFR6SWFsQmpwUUZsVTNkQmZja3hyNkQ3OHZrSEVTQXgxV0pvdmdlNENmRjRJOWpqZW1rSGx3Z1R0RHd6ZkpqQ2p4U2FR?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
     },
     {
       "id": "144df88f7b992437",
@@ -594,6 +718,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-16T16:38:59.216Z"
+    },
+    {
+      "id": "7d29c28beed8cb9c",
+      "title": "Agentic shopping gets another early victory at Costco",
+      "source": "Yahoo Finance",
+      "date": "2026-12-15T14:06:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRUhXTnROY243ajdVM0NUVDItdk5zdGZWNFQxZU8zblI5aWVuV3UtWVJib1hzeGM4QTl3ZUczV2J5d1pCbkRoN2ZZVFVtZUUzZmFZblhKbXllTXg3T1BaaXpiYV9CQ0hWNUk5alR2VTdtbG93ZF9PMVNtdEpOTzdOc095SWhHVk5sdmgybWU0U0ZTeV90Y0c3emV3VncwMU11anFIUXk5REVBUzFoNDBGS1ZTcw?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-18T11:55:40.167Z"
     },
     {
       "id": "bf28ffb17717f2bc",
@@ -974,6 +1108,16 @@
       "category": "Bright Data",
       "query": "Bright Data web data AI",
       "firstSeen": "2026-12-16T01:51:29.004Z"
+    },
+    {
+      "id": "0c33f7fce7657d71",
+      "title": "Review Scraping Benchmark: Bright Data, Oxylabs & Decodo",
+      "source": "AIMultiple",
+      "date": "2026-12-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yRE1xM0F5ckQzSzVtMV8yVHg5Q3JhaWxRb0lxLTRkcGJ3eHZWdzJOdDBNbXhETG1mbFRyNk85WGNTZ2FQa2Njal9kYVhrWHM?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-18T11:55:34.663Z"
     },
     {
       "id": "35f0864bfede7eb8",
@@ -1444,6 +1588,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-08T17:35:40.316Z"
+    },
+    {
+      "id": "49ae90ae02c257b3",
+      "title": "The 10 Hottest Big Data Tools Of 2026",
+      "source": "www.crn.com",
+      "date": "2026-12-08T16:43:12.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWstN2ZrZlFId2dFLWJpN19FNXJMVFdBajJJcGtmM191ZmdiZWY4YVhtbWJ1QjV2cjZLa2p4WGU1UmtlZGlVNlB6VXZ3OWNsY0pJb3B0QmNNcE8xcnBES3I5ZEs1WUhJSldtdkMzN3h6NzkwQ2lUM2xlZW5nM1ZYbjB0WWI?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-18T11:55:44.965Z"
     },
     {
       "id": "85e75356bbf0a9dd",
@@ -3544,6 +3698,26 @@
       "category": "Blue Yonder",
       "query": "Blue Yonder partnership",
       "firstSeen": "2026-12-09T19:53:38.922Z"
+    },
+    {
+      "id": "313df2a989e94587",
+      "title": "Exclusive | Blue Yonder Targets $1 Billion Industrial Portfolio With GCM Grosvenor Backing",
+      "source": "WSJ",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEdGcUIyRWtnTG9nTmx2QnlTTkdEYlJMallBbkVlX2xVRVdSVXlrOHdpTzBxME45SXpmNmJHN0hBNlV0ekR4a3JOU1Y4OVpNX0IxLXJQQ2txd1dhUFYwc05PcmZlWG9HUlJvWlVTN1ROckFvdGtQNXl2cDRlNFVncmVWdGNqWDducml4NTU2U0hsQ0xIbnBZbWZ5QV9CM2x4TWdWcHF3Qzl2bXpSVFcwRWZrMk9JakhfS2YxUG1oMTFvaDA?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-18T11:55:26.767Z"
+    },
+    {
+      "id": "a873c794c97ff8e7",
+      "title": "Lean Solutions Group Named to Forbes’ 2027 America’s Best-in-State Companies List",
+      "source": "The Stockton Record",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZko1dXA1alJSemNsVktlcVA2c214VFJHUzU1cmdUTXh1OTNGNjdWS0I4VHFpWXFYOGNCdHdOTzJjSk9JTEVTV3FLa0N5RFBCZ01PWm5iLWlJMmJTQVliZUJNQzNOOHNfbUVaeUZPaGR3dmFFTnY4eEpPNzFzTTdncHRIWDVMX1hMT1YzMHRUQWZFNkJXMXhUNmNnUk8ycnd0dlpjeDgxUkstVVlOWjN5d0o1a1BoUnVXZzJ3c29VTUhxZDAxbHYySm1RYjJEdw?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-18T11:55:33.509Z"
     },
     {
       "id": "d76bf89e2120e8bd",
@@ -16186,6 +16360,16 @@
       "firstSeen": "2026-12-10T21:54:43.016Z"
     },
     {
+      "id": "a636d100c31a4986",
+      "title": "Contentsquare: The Company That Quantifies Website Frustration",
+      "source": "yespress.io",
+      "date": "2026-08-05T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1TDZnbDlFOXpWaFdya05lWFNkbzhPQU1mamE0MWlmSWxHQk4zNlZJSnJnemF2QmVROTRDWWpnMkVSa3FnTHNPYQ?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare digital experience analytics",
+      "firstSeen": "2026-12-18T11:55:21.394Z"
+    },
+    {
       "id": "e8a35eaf7db76278",
       "title": "Why enterprise AI needs better decisions, not just more automation",
       "source": "Tech Wire Asia",
@@ -20666,6 +20850,16 @@
       "firstSeen": "2026-10-26T12:10:02.808Z"
     },
     {
+      "id": "f39f0274b31c1534",
+      "title": "BrightMLS Becomes Latest To Partner With Compass, Expand Nationwide",
+      "source": "Inman Real Estate News",
+      "date": "2026-05-13T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGFkdjhHT09rT0xBMUJYYVZQTXhOM0Rxb21Xd3gySTdLSS1iRWNfNzRFOUhPcVdtZEdrYzF6ak9WT3lHcWlJd19RNXhBamFoWHhvZ3k1cnR0QW9WVTZFR1VBZFVHS0drZGpna1Qza19nZUFjNzFEMzE2UnduVUZUVDA3SnNoQW01RE9IWA?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-18T11:55:33.509Z"
+    },
+    {
       "id": "3b8154b4953245cf",
       "title": "PwC’s 2026 Digital Trends in Operations: How AI Reinvents Enterprise Performance",
       "source": "PwC",
@@ -23284,36 +23478,6 @@
       "category": "Bright Data",
       "query": "Bright Data Snowflake",
       "firstSeen": "2026-10-14T11:04:48.674Z"
-    },
-    {
-      "id": "1802ee2932319c52",
-      "title": "New Shopify-Contentsquare Deal Targets Major Conversion Leaks",
-      "source": "CX Today",
-      "date": "2025-12-18T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDhSRnJhMHh1UzB3R1VXTG9aX0laX0dOX0VDYndTMFFUcjAtQUw4OUZibG1LV2ZaWWRVc2t0NGstYWNSNjFPMkJKa2Q4SFNDU2J3Sk1BRFU0V0t5LUZmRkVNSWoybG53N2Q4dkstY09qcDU5NTl6VUlMWmJVd211aEhSS1JPWWRJM2RORDNHb3l2bG1BeHlKUGxGOVBTSE5RLUZiVFVUSVp3eExVSU1v?oc=5",
-      "category": "Contentsquare",
-      "query": "Contentsquare partnership",
-      "firstSeen": "2026-08-10T10:40:29.796Z"
-    },
-    {
-      "id": "cbf20104f30b7f37",
-      "title": "New Shopify-Contentsquare Deal Targets Major Conversion Leaks",
-      "source": "CX Today",
-      "date": "2025-12-18T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UQ1F3SnpBY2JVNzZBX2dibEhDWEM3eXBEZDVqMWQ3XzVOUmNMR0lYYUNXTFhpaS1tbVFrOTduLWVOOVR1a0NJSWdnYzcwUDVsR0p4ZFBFa3BTekw2bWpDNE4tSWVkRlU2WU44cmw0NDJNX3lDUW03eGtnQWE1QQ?oc=5",
-      "category": "Contentsquare",
-      "query": "Contentsquare partnership",
-      "firstSeen": "2026-09-30T11:50:21.286Z"
-    },
-    {
-      "id": "8298cb2d097a738f",
-      "title": "Inside Walmart Connect as retail media, CTV convergence accelerates",
-      "source": "Marketing Dive",
-      "date": "2025-12-18T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUNMZ0RMWHQxWkFFY3BtbVpWc3g4UzM0V3A4ZTZyank2a1dLTFAzN3RoX2pRa2dqS3drYnRocGVZSVBmUnpQc0w3Vm1DNExoSllkU2tFZWdTdFd0YWJhWGNnMGtLZzlucUsyTzI0QjRaZzlVaHI0eTRiaWY3SUdBQ0FBZkZvMGZYYnlqV2ppUklQMmlPMUlCQzFmdFhJU0JjM25TMHlTMnJwajB3NVE?oc=5",
-      "category": "AI trends",
-      "query": "retail media networks AI",
-      "firstSeen": "2026-10-27T11:31:35.089Z"
     }
   ]
 }
