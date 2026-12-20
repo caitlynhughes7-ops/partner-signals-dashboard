@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:25:59.150Z",
+  "lastUpdated": "2026-12-20T11:33:29.528Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2323,
+  "totalEntries": 2329,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -438,9 +438,21 @@
     "8298cb2d097a738f",
     "42cff077d6bbf2cc",
     "6b60ffdcf91c06ea",
-    "b1d725d119cbfdf0"
+    "b1d725d119cbfdf0",
+    "0abb15a998194735",
+    "d3edf1f5fa3b9fdd"
   ],
   "entries": [
+    {
+      "id": "244f7a946c309dcf",
+      "title": "ZainTECH and Gulf Craft deploy first agentic AI to price semi-bespoke yachts",
+      "source": "Biz Today",
+      "date": "2026-12-19T17:39:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWhJSjlESUtoSEVDSThSaWR1RFhhSUNONFZyeXhJaHBiYU9BQTBza1hMRDVDOTQtbE9CSFVMaTFKWkJ2Znh5cm9iWF9YcWZHaThfX0tuSGdlX2RJcURUMVJBcGRQMDdFQzZPWDFqZGpKX0lLQTU1ZjVvX2h0dHFIQWRWVXgtQjFxeWZTZDRfYmR4eUFxV0tXREVVV3F0cGRvX0syMkliRWJRRGFpempVeGM2WEE?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-20T11:33:22.776Z"
+    },
     {
       "id": "8b97b0ebd86ea4ee",
       "title": "‘AI does not replace engineering judgement; it elevates it’: Chethan Seegehalli, Siemens Technology",
@@ -460,6 +472,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-19T11:25:53.432Z"
+    },
+    {
+      "id": "641c45b861150dd1",
+      "title": "AVEVA and Saab to Create Futuristic Intelligent Shipyard",
+      "source": "Sea News",
+      "date": "2026-12-18T23:44:23.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnZEMmdRazh3NEE3a3lMSjlJeF9ZcXlveldnalJZZDRKWmRjYTN1RHhmSzFwbHpVV2VrSFNpNUJaN3NkMDl4amcwODNPaDVrVE1jT3dZMkdPLU81Y3prQjkwV21nbDJGdEc4Vm05OXFoVlFySW5JRy1WTUNmWC1WbXFWQWVSMlJpZEsxczJDektBZEk?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-20T11:33:01.809Z"
     },
     {
       "id": "6aa11f6741c601fe",
@@ -562,6 +584,16 @@
       "firstSeen": "2026-12-18T11:55:42.456Z"
     },
     {
+      "id": "3a895b5286b92870",
+      "title": "Tech Mahindra & HPE team up on agentic AI for industry",
+      "source": "IT Brief UK",
+      "date": "2026-12-18T08:06:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTJpa3IxVVpCZWh0VWRpOTMzT0tZS2FvbXotS3pGY1NfOXRiQlh2T0cyajM2Q3gwLXh6QjFVZ1FGaUhoaGhpSENKT1RPN0J6OHB0WmhCM0RLQmkyQzI0WnN4WU9EUTEyYUpEWFNQQ2NqTnYzTzhVUWNPdy1mRU93X2xNR3dHTUE?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-20T11:33:22.776Z"
+    },
+    {
       "id": "b9d34d874fe81a21",
       "title": "Agentic commerce meets made-to-order: how Printful lets sellers create products inside Shopify's AI assistant",
       "source": "Retail Technology Innovation Hub",
@@ -650,6 +682,26 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-18T11:55:43.775Z"
+    },
+    {
+      "id": "dda1e923b34e6271",
+      "title": "We Benchmarked the Best Web Scraping APIs",
+      "source": "AIMultiple",
+      "date": "2026-12-17T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93OTBpQzdKX1N2Z25ZT3ZMa3Z2STFoOGNrZXcxUkhsbXFTeVMyVTdiRGRfZmJzcEFIeHRZeHFQUlhpZEZBNHNaWXprYTVHaGFIM1E?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-20T11:33:18.686Z"
+    },
+    {
+      "id": "b2a4c5577d011dd2",
+      "title": "Video Scrapers: 6 Providers Compared on 6,000 Requests",
+      "source": "AIMultiple",
+      "date": "2026-12-17T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LUzNVemEtNXQ1bjh4UEl1NHJPdDk3emFwR2kyT3lfN0MzWmhVeHdvUXZxZWI2VDR4Vjd4YW41TEgxejBnWE1pN3NXWGk?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-20T11:33:18.686Z"
     },
     {
       "id": "87cc9041217e04a3",
@@ -2730,6 +2782,16 @@
       "category": "Blue Yonder",
       "query": "Blue Yonder partnership",
       "firstSeen": "2026-12-19T11:25:40.348Z"
+    },
+    {
+      "id": "996dbb95df93f6f2",
+      "title": "Annex Consulting Announces New Go-to-Market Initiatives, Global Client Successes, and Continued Blue Yonder Investment",
+      "source": "Savannah Morning News",
+      "date": "2026-12-01T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcUNjSkduZEJMYTBZeF9oNW83NVpDQnplSm5ZdVUwS0tuMmRpcGMyNnZCaVlSYWVCUU9oMUJ6azFDakY0Vncwd2ZHMmtkWEJRd3c1LTI3QjlWS0l2cTNRR0dOeVoxZ0tjMXpPVEV3bFh6ay03UW1VOTlmcWFPZkFxQ0huQzRYaU15NkRWa3RmSU91QThCd3BaYkpUcmlEcERGZXVoX05oS21SS0c3WExEVkFsUkUxaWgzT0IwcHI1bFJZVmpqX3BGSGgzTE0zYW02R2d1dXlPNG1WWjYzWURBclc2ZG4yRE5CcjR4YllNdm1tOHhBNUtrZHhiM05HTUt0MEE?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-20T11:33:11.003Z"
     },
     {
       "id": "cf4d2d1b8845b6f6",
@@ -21762,6 +21824,16 @@
       "firstSeen": "2026-08-02T19:17:17.660Z"
     },
     {
+      "id": "6012e920beb45e2d",
+      "title": "Kennedys supports launch of Vital Earth accelerator with Bright Tide",
+      "source": "Kennedys Law LLP",
+      "date": "2026-04-16T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWdSSDl0WFNXandlNm1OZTVtQmd2X0xFWGMzb0dvaTh6ampTRHlacEZsX1pBYlpWLVdpM05uLVdzZ044WVV5OUFQTmpNaXdPZ0dEODRtUmlHRmlmZUFkb1FVRHFSa3hLN1dDU2xJM2V3emczTVVscEw3ODkxX1FPOEFZa0JWNjBBRTJrN2NBemZiNmdhMEJfXzAzZFB3SF9zWThYcFM5ZFBYeEFyLTIw?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-20T11:33:17.546Z"
+    },
+    {
       "id": "09a5ff57b8a95a78",
       "title": "Sarla Technologies Joins the AVEVA Partner Ecosystem as a System Integrator with Focus on AVEVA PI System",
       "source": "EIN Presswire",
@@ -23660,16 +23732,6 @@
       "category": "AI trends",
       "query": "industrial AI IT OT convergence",
       "firstSeen": "2026-09-03T10:36:07.352Z"
-    },
-    {
-      "id": "0abb15a998194735",
-      "title": "AI-Driven Retail Media Networks",
-      "source": "BDO USA",
-      "date": "2025-12-20T03:09:35.000Z",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcllhdzVyaWlRNl9hbWh5X24zaGNjM0JWdjZQa2pkNl9UdjNoM1lYZ1g4Slhvcnl3a2l0c3hEeEt4cWJhUjdCUHRHcldkRWxzeTdLNE55amNBbndkelRFQkhXWlVLLXlya2FDZ1NacHNucTgwSUtLMkNWdDlnUGhmZ3c5Y3YxZVl2S3ZGa2dNSzNZc055ZVVhR053YjkxLU5zUngwZThWS0RESzJvcmVxRWQ1eGNkMHZHSEFVOUFpWnlNNFB5ZmhVQWlDRDBqdw?oc=5",
-      "category": "AI trends",
-      "query": "retail media networks AI",
-      "firstSeen": "2026-08-02T19:17:18.851Z"
     }
   ]
 }
