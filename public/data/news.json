@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:33:29.528Z",
+  "lastUpdated": "2026-12-21T14:05:59.477Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2329,
+  "totalEntries": 2341,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -440,9 +440,40 @@
     "6b60ffdcf91c06ea",
     "b1d725d119cbfdf0",
     "0abb15a998194735",
-    "d3edf1f5fa3b9fdd"
+    "d3edf1f5fa3b9fdd",
+    "ed53c9575c4da94a"
   ],
   "entries": [
+    {
+      "id": "59febdc3f941371f",
+      "title": "AhaPay’s Harold Chen on the trust gap in Malaysia’s agentic commerce [Q&A]",
+      "source": "TNGlobal",
+      "date": "2026-12-21T12:44:24.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlJyRlpVVkNXTmFfV3EyQ3JVOGNHOFE4MmFwbmtLamtKY0pDZ2ttLTN4ZlNiMlZzNFlIRmxHWjQ0LUZNakl3SV8zNlg4TUVvNHlhSXNNT2w5SUJqaUtMWjlmOGJDeF9jbHEtWGZESjNZV205cl95eXlhOFd4SklEOG5RSXJDLWs?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-21T14:05:53.539Z"
+    },
+    {
+      "id": "1f95ce2c19639098",
+      "title": "NOL8 Ltd (ASX:NL8) Signs First End-User Pilot Agreement with Bright Data for Agentic AI Data Controls",
+      "source": "Kalkine",
+      "date": "2026-12-21T07:07:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUdjUFQtTDg4QTJOWTl5UlRpdC1oUEZtZG11MWxUOWNuY3F2UFUwTkc0elpHNjJDWlh0UmlrcE1KSVRENDdLUzlUeFdVcE02T1l1QmgySmtUSlc1SEdXVkdYXzNoNTA1czRLTVRlRGUyQ09MZllPRDNoX0x1M0hWa0RaUGswWmJFVXEzS2dZdDhQNEdtc0wtYlVBVFZPSDBmazFjdWItS2Q5d2JmWlY1enpDNURpa1VMOHJiMTBGalFWVkg0NG9SWmNNdlRMdDJBQVdxWmpqTy02VDljTHhsdl9CeWc?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-21T14:05:47.935Z"
+    },
+    {
+      "id": "0a05a97f0cbd2da9",
+      "title": "ASX 200's NOL8 (ASX:NL8) Lines Up an AI Agent Pilot With Bright Data",
+      "source": "Kalkine Media",
+      "date": "2026-12-21T05:48:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHRqbXN6Z3pZaHdnQVRnaVpZZE1Cb3ZhLUNYODJrUV9QTXlvdGt3WDYyejZjVmNPakk0dmNsMnFuSTFpMEhiY05WU3dWaFptRk41b1pOLWt6R0t3c0ZtaVB6dGJPMU00TzJpeVY1M2NIZlNvREtYS2VpQTFSYVdudXdsQmM4OHpQcW1jYlJxZWVQbk5WU0JVOTRyYlo4QUlrUnRJQ1Zyd0Z6RWdCT1A5QUZpWQ?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-21T14:05:46.738Z"
+    },
     {
       "id": "244f7a946c309dcf",
       "title": "ZainTECH and Gulf Craft deploy first agentic AI to price semi-bespoke yachts",
@@ -704,6 +735,16 @@
       "firstSeen": "2026-12-20T11:33:18.686Z"
     },
     {
+      "id": "15f738a67a61a5d2",
+      "title": "Top 6 Job Posting Scraper APIs Compared",
+      "source": "AIMultiple",
+      "date": "2026-12-17T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CeTROS3YyZEVET0FrWFV4b3ZmMDFKM0ExSGx5OFVZeGI1YTV4bnh5WXFqZVJ4S0NnNklhajFHb2hCRmU3azZzdnln?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-21T14:05:47.935Z"
+    },
+    {
       "id": "87cc9041217e04a3",
       "title": "The Biggest Lessons from MES Implementations: How the AVEVA and LTM Partnership Delivers Measurable Outcomes at Scale - PartnerTalk",
       "source": "AVEVA",
@@ -822,6 +863,16 @@
       "category": "AI trends",
       "query": "digital twin manufacturing AI",
       "firstSeen": "2026-12-17T12:17:07.649Z"
+    },
+    {
+      "id": "205a2403033d0cfe",
+      "title": "Microsoft Ignite 2026: Manufacturing AI Results, Digital Twins and Human Oversight",
+      "source": "Windows Forum",
+      "date": "2026-12-15T20:32:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3FMY2puczZDUEUwMk82UmtBTkQ5S3pUOFQxVHc5WUdqQnM0RHY0OHhLa3JUUVRfYWpTb2pzaEFTVjRvaER6YVZ5aGRpbldZTTFhODNvLUgyY1pSa3BCelE3UDgxU2pmRU9SX1ZvZkZleXozc0d1TWQ1Z0JEYXVFbHFPVlExZGpkaVJjVUZkenl0QjNKZnhGdm45ekxKSXBpRXRWY1FJenJ4RTRWYXU2bHlGeHctTlpoYVE?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-21T14:05:59.473Z"
     },
     {
       "id": "1cecba3dde6d6bce",
@@ -1462,6 +1513,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-10T21:54:40.735Z"
+    },
+    {
+      "id": "3a4f5f6829b90846",
+      "title": "Education - Renewed Partnership Between CSQ and APEQ-QPAT",
+      "source": "Yahoo Finance",
+      "date": "2026-12-10T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1ItbmVVVUVpblRLYWY2dXFZMklSNl9YLWJhU0I0eUZiN3ZJdEw5YXVhWnNVV2doaFo2Um42dTZvVVAtdThHdzE1NFJaWUdGSVM3TS1TZnBYekU0cmhnQzdka3k3R2tVb0JHTElxVy1aVmxVZEt5a1M5SUM0UkVoZlFLRE8tVmlGejlJU0U5WXhoUjFVREt0VzJnYW9qdDdpcUtqd0F0YWdkUQ?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-21T14:05:33.405Z"
     },
     {
       "id": "bbc56264b0223387",
@@ -3952,6 +4013,16 @@
       "category": "Bright Data",
       "query": "Bright Data partnership",
       "firstSeen": "2026-12-18T11:55:33.509Z"
+    },
+    {
+      "id": "cfdd446fde40fd21",
+      "title": "Lean Solutions Group Named to Forbes’ 2027 America’s Best-in-State Companies List",
+      "source": "Argus Leader",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNanQxR2NUSTNVbjg1Z2MwSHh1cnVxaFItM0kxUHFla29vZG9kWjh2MHBlN1hRc19PSDVpd25FdXpSSmVMV05rdHdabjN2TzVveGJCSEFlLXQyUVdDWjBYNDVtLWtfU05YVHJyTlk5eDdRVURWdGF4NUhyQ0ZvZGRhbXRIMkZTenlDTHRiNm5LTkQyamdQLUozMVpNX1IyTkZoTFZKeU4wQWZ1NG1VeHc0anNhV1hVeEZSQ2VJeW54Y3NoY1I3LTdxc1oyaDc4UXNM?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-21T14:05:46.738Z"
     },
     {
       "id": "d76bf89e2120e8bd",
@@ -7484,6 +7555,16 @@
       "firstSeen": "2026-10-22T11:03:59.745Z"
     },
     {
+      "id": "c099fe44bfe5ffc7",
+      "title": "Schneider Electric",
+      "source": "AVEVA",
+      "date": "2026-10-21T21:02:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTEoyZW1sck9rTGFURDVJT2R3N2FXOHpWMThJNFVCTGFyNnhFSHlMUzBlck1ocWJBeUpIWmlrelJPSE4yZHZ4RmU4R3A2Y1FLaFdyZHlqd2pLbldEcDNRSFZLSEgxaE1JX3F3aUlUbTA0WmxtVFdvdlA2bFdhdnlVT1JDTlJwb3JtNEZmb0s2bl9RTklPZ3E4b1Y4TnJ3bm9EOUFlbnl5aEl3UHZNTWhPdnF3bjl2VHpaLVVWb0RHVmNFRWViUWNGdVZsdWFPbW5WeDFtVnF1Z19KdXk5eTVkMmxyVnNEcGtvZVo2eFV0ZUhMMmNEdXBoZUFremdncktRRmFicVZ5VmtBdTVP?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-21T14:05:30.003Z"
+    },
+    {
       "id": "ce75f83c43706fb4",
       "title": "Siemens and NVIDIA combine Digital Twin technology and AI to prepare circuit board inspections before production",
       "source": "Defence Industry Europe",
@@ -7802,6 +7883,16 @@
       "category": "Amadeus",
       "query": "Amadeus IT Group partnership",
       "firstSeen": "2026-12-02T01:03:02.630Z"
+    },
+    {
+      "id": "b3cabef149b709b9",
+      "title": "Kevel Secures $52 Million to Scale AI-Driven Infrastructure for the Future of Commerce Media",
+      "source": "AI Magazine",
+      "date": "2026-10-21T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fb2JqTzNFeXNDamxHZzZzQy1lbUNnd0dXZDh3VG9UalFQTGY4TEhPRXdnend2b1dyN0ZuUmgxeC02R19GYXFVcnRMUk1hMjI4WVBJOXRKaw?oc=5",
+      "category": "dunnhumby",
+      "query": "dunnhumby partnership",
+      "firstSeen": "2026-12-21T14:05:36.605Z"
     },
     {
       "id": "5e276087e05e27cc",
@@ -14354,6 +14445,16 @@
       "firstSeen": "2026-09-04T10:28:50.068Z"
     },
     {
+      "id": "c4dece73300f71af",
+      "title": "Osama Al-Hussain on CSQ’s expanding presence in Saudi Arabia’s construction market",
+      "source": "Consultancy-me.com",
+      "date": "2026-08-27T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWHZYNGkwMURZMEdmUHVfbGNNQkRCVlY1dWx1OFBIcmF1YnFDQ05Od0tJR1l0OXpRRHVaam84RmdWZDBpLXY0cno4Y1dKQWVVTE5WSUZhRWktUTlXT0dua1U3VDJOX2lqZ2U0NjR1ZVluTkE0aUlhWFp0cnRSY3NlRm9XSzl6WWFtd3QwbE5Ia0tMN21aWVJNQTA2eGRuZUZfUHZrN3BzWlN0RF9MT3I4bmd6UlpaQWhBa05Yb2Rsa9IBxAFBVV95cUxOQ1hIVEg1LV9yWGpOWm9DVFdjX2kzOUx1SUxWTmZFei1BQnFheDNGYXc3MlhpQXFYNGdNQ1Z3Vnl2bHNKUURCa0xic24zQ1FxdVNSdWpfT2F5SzRpWnRkWWxGWlI3elY3Q3ItSl93OXhFcFI3RVVIUmFtVkhmWm40VzVmS2p2LTBUREdjQTJrajZPMlFxb1htdEhUb0l1Wjd6RldsUUlPdVZnWEUxUWFQU3d3VzEwWFQ4ZERnOFpjLTZ1VGp5?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-21T14:05:33.406Z"
+    },
+    {
       "id": "bf391cabafb4ed43",
       "title": "Hyundai Mobis Unveils 40-Plus AI and Robotics Manufacturing Technologies, Expanding Ecosystem with Partners",
       "source": "finance.biggo.com",
@@ -18744,6 +18845,16 @@
       "firstSeen": "2026-09-03T10:36:03.982Z"
     },
     {
+      "id": "275e06772d2021a1",
+      "title": "EU sets CSQ allocations under post-safeguard regime",
+      "source": "EUROMETAL",
+      "date": "2026-07-01T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wVTFLT3JOeWpENnQ2d3BuWURjWjJUcEFJNVk3eEZkLWNJdmlCOW51d2I2ZFg1cmlBZW9FMmdjbDl1b3JoVmM3eXhWekdmU3BlWkRSVk1qb1VXZ1R4VzRMUmx1ejA1SUFocGMybU9sOGdJbFB5MUxrN0lYOF93U2M?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-21T14:05:33.406Z"
+    },
+    {
       "id": "f01d409b87ee8afe",
       "title": "AVEVA partners with NavVis and Assai for enhanced digital twin creation",
       "source": "Geo Week News",
@@ -20722,6 +20833,16 @@
       "category": "AVEVA",
       "query": "AVEVA Snowflake",
       "firstSeen": "2026-11-22T13:57:38.352Z"
+    },
+    {
+      "id": "872a69b354eadd37",
+      "title": "Joshua Terry reflects on his partner milestone at CSQ and career journey",
+      "source": "Consultancy-me.com",
+      "date": "2026-05-20T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazQ5YXdYX2YxOEkwQ0xCTFI2WFkxYWxpaHVCVmNQMVhOQUl2WmlTTExUNkZCNnlNSUJKS2Noa2thZDhIMjNmX1U0bFYzR2UtbE9STVJSWi1xUTJHbllfZ21nR0h4RFVXNzRibFhveVh3eTZ2TXF4d0tNdGVpSjhqeDRMa3BVMFRqa0NyZFM1QUFGUjJySDhsb3p5RG5WWmtaOEkycmphLXpnUE5LOVRoc1dhb0HSAboBQVVfeXFMTmxjR2E0Y3lNVElpTlZFMndWTUVzeU8zaG0tUWxFcUNjbXRoZHE2SVhIaURjNGxqWGJyRU1kUC1Yckp6VllmaHNHdGRla2htTUpOZGstM3dtZTluX0Q4MWk3TnI5RmRLYzBDSzJ3dDR0UFBwYWhvNDFwbGUwNUllUVhSdVFCRjdGd1BtWXJxNWdYZ1c5S2JXRW1BOTRjdk1pd0dlRGZiMU1FVkZDal9rN3dtdFRtQlNqNnF3?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-21T14:05:33.406Z"
     },
     {
       "id": "4736160dba32c2df",
