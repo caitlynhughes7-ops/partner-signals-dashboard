@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T13:01:31.440Z",
+  "lastUpdated": "2026-12-24T13:09:52.145Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2380,
+  "totalEntries": 2396,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -443,9 +443,70 @@
     "d3edf1f5fa3b9fdd",
     "ed53c9575c4da94a",
     "155cf633b9cd02e3",
-    "20ba2187e9e84be3"
+    "20ba2187e9e84be3",
+    "057143a8e0650a9a"
   ],
   "entries": [
+    {
+      "id": "83eb9cb8769339d8",
+      "title": "This Year in Commerce Media: Six shifts that defined 2026",
+      "source": "The Drum",
+      "date": "2026-12-24T12:55:53.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXNXS1NXQVJidjB6WDJmcjY4amRFNlJyeUpjTDRKVnMxal9ldzdIa1JSS01mSDdXZlJneDJqSG5tVjUtd2ZvQ2dPNTVvaTJoM01ET0pJTzJnY0NLcUF5MmJISTNZUjdmSGlJOS1lQ2dNdkNiYzZmY0dSUlpOVHdDX0lYQ3JnanZiT0t1TXYzSS0xQQ?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-24T13:09:49.853Z"
+    },
+    {
+      "id": "5d75e4ebecf873c2",
+      "title": "AVEVA, Saab partner to develop AI-powered intelligent shipyards",
+      "source": "Capital FM Africa",
+      "date": "2026-12-24T02:30:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYnhSMThGcUcwZjRGWHFtOFpqTUhOTktrWVUyRVhULWxwenI5T29TVDZ1MXRDbDBIcnk3dHJGVlh1WG1nSUFtRnNkajZQbEVzSUY0MUF3ajR5TjJBck8wWW9yQlE4Uk9qMXE1TWZMTC1sSFphZ1Nrdm5hN0RQM3pWNjhMZzN5WWs0Q3Z0bUhFTVhoUQ?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-24T13:09:24.284Z"
+    },
+    {
+      "id": "dc82635c1cd79d95",
+      "title": "PGi Partners with Denodo and Tableau to Tackle AI Agent Adoption and Data Governance Challenges in Manufacturing",
+      "source": "Yahoo Finance Singapore",
+      "date": "2026-12-24T01:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlB6eVJPZFpqVDU0T0R4M1czc3NRV2Q4ZXNuSkxJR19Bb3pveUFDTG9hd0VVZjBtZ3FmbmtOMkNNT2tQNEN1UWg2MXFWRDNMbGh6QUxuazRTRURpQUp0UDVZWE9fYkxtb0dKeDFmSFBwejNFU0lWa3JQbjJPcHpTMXJoUnJEX3RXVmgw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-24T13:09:45.455Z"
+    },
+    {
+      "id": "b576a9466fb679ec",
+      "title": "DeepLumen Demonstrates Secured Agentic Commerce in Hong Kong Retail Enabled by Visa Intelligent Commerce: The B2A Economy in Action",
+      "source": "PR Newswire",
+      "date": "2026-12-23T16:05:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUnEzTlNrTTVoVlltVFdhYXpyNGs5SVZEQko1WEU0UjFvMlZ6Y3lVTHo5TV9fdVdQVGlBNmFsZ0FFaWkxaHNxa3BYazFSRFZpVm9JNXdic2xPekFVN3dSeElTZkhYMkFmYVMzQ0lVb3U2YTU1V0xVWTUyMVd6YTZuZFZMd2lzaGVLYjg4NGdzVlgtNU96bzFKRUR1dURFTm1PSHZndU9XaUdTTXhfQjZaRXoyQkFuV0c3alY1RWtFckxnOGxfMlpacGJvbHl5M3Y3QXNpUnlPQi1LaFBqYlNyNzJTdVpVMzNmeWNpaGZpazY1SExTODRvSDBTUGdGVGlNSlZGeWtOMkJlOWdMVENUYnJ3RVM?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-24T13:09:46.570Z"
+    },
+    {
+      "id": "fc348eb855b11231",
+      "title": "Retail TouchPoints Predictions 2027: QSIC’s Steve Triplett",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-23T15:00:45.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGZ4SlhtbldWeWh0bzFKV0QzR0pXUTBpN1VXNkFtZmh0enl1bUx1ZFlLdTFTRzFPalR3SzRkcDJXU0RtZldxTEFZNGt4YnB5YUdjXzJqMk5BTGlsYlQ4Wm9DekNwQnotQXQyR0JGTDlOdS1ha0J5TkdELXdkYzVzSktyMDRPNk1qS2QxQkZMTHpxN3h4aHF5cHRVRGNjQTAtQ1VTQmU4SldfeGhKbnJySEdKcEZBQW10THc?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-24T13:09:49.853Z"
+    },
+    {
+      "id": "e415867d4362cb1e",
+      "title": "AVEVA And Saab Partner On AI-Powered Naval Shipyards",
+      "source": "CIO Africa",
+      "date": "2026-12-23T13:13:02.000Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTYXRzSU5RRW83SDFCMUo5ZUNHV3RhNFBTa080Y2JqSHV2RmNqQmxCM2sweGV3b2tMU0ptTFdGaU1xY255ZEVqNGpSUmxQZnVObHhTS3poNm1PdE1ZdmNNQjF5QXgyMTRTdHB4Mnp4NG1FOF9mcTlYZEhvWUtBTm8?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-24T13:09:24.284Z"
+    },
     {
       "id": "1fde68877f092415",
       "title": "7 Moves That Shaped Agentic Shopping in 2026",
@@ -577,6 +638,16 @@
       "firstSeen": "2026-12-23T13:01:27.825Z"
     },
     {
+      "id": "e8de311b64a4bd07",
+      "title": "Could Trusted Enterprise Data Give Microsoft an Edge in the AI Agent Race?",
+      "source": "Cloud Wars",
+      "date": "2026-12-22T16:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb05Ob1dZZnpSc3FqSTMxc2RCTElBTzRMeE0xMGtrdlFOVFVIVm95RDQ4X2FDTTZ1d1Z1NmFhWVVxemZEQk9vR0tYQTQxTU5mcW5BRG9qRzRETzRDalNuTW9KUzBtWXNCVFAtNURoQmJuME51TTNZSzNlUEZrZG5LTy0zemhOSkcwY3c2bmp4b3prOFhOVFNPcGdrYmJHZVdz?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-24T13:09:50.977Z"
+    },
+    {
       "id": "bd7e51c70d62fe54",
       "title": "Retail TouchPoints Predictions 2027: Digital Envoy’s Jackie Wadhwa",
       "source": "Retail TouchPoints",
@@ -645,6 +716,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-22T13:24:39.274Z"
+    },
+    {
+      "id": "a52807a46b545f0f",
+      "title": "Anthropic strengthens Claude safeguards amid growing AI agent risks",
+      "source": "ET CIO SEA",
+      "date": "2026-12-22T05:26:30.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUnFUMDlqd19vejlKNm4ySzk3UWlwVk1nYjE2UjlBakkyQjZ1TjBzOFJGdkNhV21pTko0V1c2RldfRjgxaFNUck92TTBYRW9CbmVOV2RZOHVOVGhaRzZXejJUbW81ZUItWEdjRmFUeFg2Yk1OZWxjTFhQdWQ0SG1oMTZ5TlVFVlZmQi01djdramgtQkVTQl8zOWl1eGNpTE1TbEMwSFNkaXlydFI2WlBTRFVNTWRrYlltZW8xeEVUUnNwNGdwa1RocXZkUWVjemlpQl9QQmpmVHhuTnViczJPdzJn?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-24T13:09:50.977Z"
     },
     {
       "id": "163822715f03199e",
@@ -817,6 +898,16 @@
       "firstSeen": "2026-12-20T11:33:01.809Z"
     },
     {
+      "id": "6fb7d09cabfeaab9",
+      "title": "What Black Friday revealed about the new agentic era of commerce",
+      "source": "Quad/Graphics",
+      "date": "2026-12-18T23:00:11.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPazRycDFuazVVcHA3UXRzRFZhSWV6MGNNQTJDR1VmbHYwaXdmNmVBTEE5djFtZDRmOFdpS292U3NESTNSdklha29ZVnAycEZ4d1F6TFUzSm5TVExzMnYtMUlYbEk5bzVsZV9KSEkwZzdwVVpNRm5lUjRHY0U2NmUyUlJwMmNKT2tNdHFPTTZ4SkllbTRhSDg4N2wwVnhDRXVPbkVMejU0dXVBWTQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-24T13:09:46.570Z"
+    },
+    {
       "id": "6aa11f6741c601fe",
       "title": "Why retail media wasn’t in focus in 2026 and what to expect in 2027",
       "source": "Retail Brew",
@@ -987,6 +1078,16 @@
       "firstSeen": "2026-12-23T13:01:29.011Z"
     },
     {
+      "id": "98ebcad5a9e7cfc5",
+      "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers",
+      "source": "Florida Today",
+      "date": "2026-12-17T16:10:56.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU2FYSFVxRHJBT1k5NjNtOEN0VUtiNE9xN0trcjZ2dzdEWjdDR0ppVEVmNlVKa1U5WE0zUDNQdFp2MG9fUUJKMzBfeE1rR21Lb2poanBQSEwxUE9xZ3M0WXhyTUxndDlhV1J5TS1DMXVyWTR1elc2cURRLXFIenhsYzQyVTNiSjh4R2NBaGJtdVM1cGV0ZFVYOGlUQVFvZkpvRXRidU5lVm1rdVFNQVNkdDd2cXNORHB2LTJjeTdJSHEzX3ctOTdIam9fdC1zX2dyODRlck9jMG1IQVhMaS12c3lB?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-24T13:09:49.853Z"
+    },
+    {
       "id": "dacc68c80b2ff106",
       "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers",
       "source": "Wisconsin Farmer",
@@ -1035,6 +1136,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-18T11:55:43.775Z"
+    },
+    {
+      "id": "c566cc51f3f98483",
+      "title": "Empowering Industrial Innovation: ATISoft and AVEVA’s Journey to Digital Transformation - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-17T13:44:47.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0tMalBRZ3BpZE85YXM4QzE2UVJlanNGaGhiS2hiT3Q0ZlJNR3RwVnRaSnViUENyazUtbU1PMEpCdEl5RDY2UC16MXBNYkhXY0RRcEY0UVF0b3E0XzlhcDg0QloxYW9weUpTLU1HdUtpaWxfamJaMHFEQ2pYUkFMWGRuY1owTnd2cUdtcE5FaTJodWxsR3dMVzVn?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-24T13:09:24.284Z"
     },
     {
       "id": "dda1e923b34e6271",
@@ -1725,6 +1836,16 @@
       "category": "Bright Data",
       "query": "Bright Data web data AI",
       "firstSeen": "2026-12-18T11:55:34.663Z"
+    },
+    {
+      "id": "9dcba6c5dc11f737",
+      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+      "source": "Google Cloud",
+      "date": "2026-12-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWQ5bmo0b3o5dUN5QTRpc0U1YkctNVBKU1JrZnZkSUJaQTk3SVc2M3ZNbWpiT29CcjhlQ1Q4SEV2M0pkMkZLWXhDcmhYS3RCUXZOclpDUjVGT2tNbHlfUHc2R0N0NDJtbmhjbjlKTUE1M1dEZ1JUMWd3blROUW9hZV9BTEVSWFJROHp4WHlsNTdFSnM4WUhsSWZ6ZnJuNjFFZVloMzdNNndIV1dGWEtZejJESQ?oc=5",
+      "category": "AI trends",
+      "query": "enterprise data cloud AI agents",
+      "firstSeen": "2026-12-24T13:09:50.977Z"
     },
     {
       "id": "35f0864bfede7eb8",
@@ -3247,6 +3368,16 @@
       "firstSeen": "2026-12-20T11:33:11.003Z"
     },
     {
+      "id": "d099c5afb99c4bba",
+      "title": "Annex Consulting Announces New Go-to-Market Initiatives, Global Client Successes, and Continued Blue Yonder Investment",
+      "source": "The Tennessean",
+      "date": "2026-12-01T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTG44UGZhNmFLR1FscVZxeUhKc2NDUHAxUWV6cFhpZXZDaDFER0M2TkJwNjZtRFpWOWVQY3NLaFlNNFR1NUZtbFdZT1BuVE9Cd2pxU29tQVFWUk93V0Uwa1ZqRUtYdDBhY0Y2RkhJUWF3Z2NrZEE3OVVKVlJYNm1rVGNSZUtvaS1JYWJ6VW81anlZVkpwLVE3NVU4X01JTnNsZmtNOXhLR2t5NVl3SkVOSGplaC1Zb3c4cUQ0NlQ0STB6bDVoLUc0dnJBbDhNaVIzNGJaalFOQ1M3SXg4b1VGR2FsUkNSeWNRQnNPdjlXUE81T0ZrMmlmNHlpbmJyMGFI?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-24T13:09:33.571Z"
+    },
+    {
       "id": "cf4d2d1b8845b6f6",
       "title": "FinancialContent - Visium, Bootstrapped for Eight Years, Now at a $20 Million Run Rate, Raises $9 Million to Scale Agentic AI Across Life Sciences and Specialty Chemicals",
       "source": "FinancialContent",
@@ -4415,6 +4546,36 @@
       "category": "Bright Data",
       "query": "Bright Data partnership",
       "firstSeen": "2026-12-21T14:05:46.738Z"
+    },
+    {
+      "id": "7071e4ed3a7515ff",
+      "title": "GCM Grosvenor, BYPG target $480m power-ready manufacturing portfolio",
+      "source": "Alternatives Watch",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEJiaV9vMFgzUGRwNThrRHNCX1VnbTdab1BBcGN2Q3NUUXZzQ1Vsb3BoXzVQVTI4Z0x5UlN3a2NuMEtoMWNPc0NiR0R0R1FGMjYtYldZbVl3TWhoMzZqM3RPTWdOSF9ERDd3RTdLRTFoM2c3REFrYjlfcUZxNHI0YVZVTVduaUZ0eDFFNDA1bVE2MDdCM05SRXZheEJVUQ?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-24T13:09:33.571Z"
+    },
+    {
+      "id": "f268f02391a43088",
+      "title": "BYPG Forms Strategic Partnership with GCM Grosvenor to Scale High-Power Manufacturing Real Estate Strategy",
+      "source": "PR Newswire",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPXzlsaEU5RHAydWdLUy1SbFZWdDUyU1Q4WW1Tb2dORUY5cmhYaDRwdE13aUw2bE9adTNubHBRTzc2dDB1eUdfbi1pZWU4aTVvbXRKMWhBZXVQTWRjYTRaZnRrTTZGS2Z2Z2hIaTkxMTJiTjVKMmJfaWlWTDhmWDA2REVCbGNmT252YnBTSlJnWU4xQ2xEVVlCUkUya256cDFINXdDazJuTDRjbGU3VC1TczdMMXo5T3dLZWlzVF9qSWFIX2U5dnVraWxvTGpLMUYzSkZDd19SekpPWk0zNW4yaTZjTjZSd2Z3N0dZS0dpaW9JRW9a?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder partnership",
+      "firstSeen": "2026-12-24T13:09:33.571Z"
+    },
+    {
+      "id": "5744f3b6c155f51c",
+      "title": "Lean Solutions Group Named to Forbes’ 2027 America’s Best-in-State Companies List",
+      "source": "Akron Beacon Journal",
+      "date": "2026-11-19T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZkdjYkJ4YmZZNnM3SExod0phelhBRXUtdHdSdkJ4X1NjcjlyNGRaRHVGcVFrMDRwcWN0aVFLM2hFYzBBa2JGQTZadVFKai1MN1kxMVFuakdDS0EzUlBEU1V0SWFwOF9MT2dkel9IaFlheW83MmhqOVRDQU5aUS1ZbjRlR0x2X2Y2cXNCSDVZV2E1d1g5bEEyZnJoZ2JhejFINllHemRWcm5FUDRhQXJLU29DcDlFZ1c2N01KbExrOUMxaGtqZ0dxZGhJV0k1WGF6SDhJ?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-24T13:09:40.161Z"
     },
     {
       "id": "d76bf89e2120e8bd",
@@ -24237,14 +24398,14 @@
       "firstSeen": "2026-11-07T12:21:39.443Z"
     },
     {
-      "id": "057143a8e0650a9a",
-      "title": "How does NTT DATA's Edge AI platform revolutionize Industry",
-      "source": "analyticsindiamag.com",
-      "date": "2025-12-24T08:00:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlVScGdHdXRrVzlYSkxESFBCa2tIUUZGMWVjTXRuZXB5akJJcWhoMHFNR25Dbm8zUm5qOHBkLXo3cG9ndVl2V055QW5HZlBmU3NRRC1lVWRtR0hScWFQZXVuS1ZfWVBpbVlVMUJYZ0QwQ1M2Z2h2cC1sT3V0cnZUUEtZbkhVbGJiLVhjdlF5TnlwQmUyQXc?oc=5",
-      "category": "AI trends",
-      "query": "industrial AI IT OT convergence",
-      "firstSeen": "2026-09-01T11:00:27.079Z"
+      "id": "8df797d8602ce741",
+      "title": "Lufthansa Group installs Amadeus as technology partner for retail and delivery transformation",
+      "source": "Aviation Business News",
+      "date": "2026-01-07T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMzd3eS1PSWkwVlliTkFNS0VlM2RjTjdTQ1JzaGZMaGFGMXlGc2lKN0JhUTBsTWFBT2VFN0lqek9fTXRYYW9yTUJ4OHpjRzFITjhaQmVHaTNycnVUejN5U0lNb0x5cGY5OVM1cTJkQndnaVVxdC1CckRSdHdoR2RKLWU3aDh5LXBRRXNsVVdlWjE4VjJqQXRmVXpvcmdwVnN4TGkyUWVFSUpDMXJRTVlJOXUwNGxCd1pxZkM1NG05Q1l0Ml83VVQ4ZTdEa2FIaWdoelE5ZDlpYXZYT1hL?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus IT Group partnership",
+      "firstSeen": "2026-12-24T13:09:36.835Z"
     }
   ]
 }
