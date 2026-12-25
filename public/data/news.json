@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T13:09:52.145Z",
+  "lastUpdated": "2026-12-25T12:59:24.944Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2396,
+  "totalEntries": 2403,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -448,6 +448,26 @@
   ],
   "entries": [
     {
+      "id": "4f2d3617a7ca0976",
+      "title": "Business-to-Agent Commerce gets a Real-World Test in Hong Kong Retail",
+      "source": "FinanceX Magazine",
+      "date": "2026-12-25T02:12:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGxkQkxNdk84XzdsTnd1Y3VqV0hGQlZ5cWkzTDRwQWRHLUZ3SkloWFdNRFlHX2tXclRmYzQ4RkozbWMtOXBBZzBaUjIxa1FQeUh1YjRWNk5BNUdDSVg3YVBnVGR0MkhnT2F3QU1NNGVobHZNWnA4SGN0eTE1VTBTMFZINXBrc0s2UDRYR2pKdHp3RlpvZlRKbHI2V2RpXy1LZUZDTm84R2JHY2c?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-25T12:59:19.450Z"
+    },
+    {
+      "id": "0a9c478104f3aaa8",
+      "title": "Human-aware automation: The future of vehicle intelligence depends on…",
+      "source": "Supply Chain Management Review",
+      "date": "2026-12-24T13:25:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzZhSW5RNkJnN3NqN3dNTEJkYzV6RENpaktDcERJTnVVZ1daSU5Ua21sNnJ6VU5QUldyVy1UWEV6cWE2RnRmSnpWdms2U3F0TWR3MXNOaVdEQTRKOF9DTFNDbW8wVHlyeGM5NzNRLXBpTlJNRTN2OWZ2NlQxUlVnc01rcjJwNmVjRkE4WHpIY3Bna0FkSkJLdTF0VXdta05jUjRYTUZBSUl3aHFpckJvWko5aXk3dHY2N01KREZZdlY?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-25T12:59:21.584Z"
+    },
+    {
       "id": "83eb9cb8769339d8",
       "title": "This Year in Commerce Media: Six shifts that defined 2026",
       "source": "The Drum",
@@ -456,6 +476,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-24T13:09:49.853Z"
+    },
+    {
+      "id": "3ea505ecf69f53b7",
+      "title": "Siemens and Inception42 partner on agentic AI",
+      "source": "Siemens Newsroom",
+      "date": "2026-12-24T12:41:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRVVjanVnV21ud0VfUWhnU1lkUk5iM3NFMlJOUUFORFFRU1o3Y00xSW5VUlphbFlOSG5fVDZQSy1wcGdDSXFEY3czd2dRTm1VOU0ydWdNcjc3bG5YeTRpYlk1TjlGcXlBVElQVFA1ZE9hdGZBV1RTcQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-25T12:59:18.289Z"
     },
     {
       "id": "5d75e4ebecf873c2",
@@ -476,6 +506,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-24T13:09:45.455Z"
+    },
+    {
+      "id": "6b530ab72582d586",
+      "title": "9 agentic commerce pioneers solving retail's AI agent challenges | CX Network",
+      "source": "CX Network",
+      "date": "2026-12-24T00:32:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTJOWU9VbldYLW45bXJYSEMwcE9PejgwOXpIWXpnSkNvZjdVVVNUUmFnRjJIbXpacjRpZDNzSkthSVRmVmRiWHNyaFJ3T0diMHp3a0NLNE92ckxPdmlHYVZsWURuU0ljTFRtMlc2UF9aNXhuQmFISFJUNWlOMW42bEdWMk5aRVJvREHSAY8BQVVfeXFMTVVucGduLU5BRnJwdG5ZZ1A5ejN2TWtZV0c3RXF2akxKaWdQMXNqdlNkd0ZrS0xmckVack5URFZlQ1hRTGFkZUpNMUN0My1DRHpMRk1ORGpRN3F4WTJSOVNpc2tsaTMtZzVWU0UxNktaeGo4cmYxdmpkTXJvT3RUbkNwZE1Ib2ZuamJmVGRCYkk?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-25T12:59:19.450Z"
     },
     {
       "id": "b576a9466fb679ec",
@@ -508,6 +548,16 @@
       "firstSeen": "2026-12-24T13:09:24.284Z"
     },
     {
+      "id": "1ba0c19c4c4891f0",
+      "title": "Digital twins in robotics: 5 things to know",
+      "source": "Electronics360",
+      "date": "2026-12-23T12:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kQldDRDlUQklFbTBudjVfTFZpM291b2VJMnMyWE9jMjh4Rm04STF3ZWNYaVE1aTBBZ0g1SG9MM2JrVGoxZ1ZQeVRQLW91MF9GaFVnbnpTVnBGQ3NuRjk0TFlPUHBiVFJaLVVqWDRpbTBvRlRmbzZJSGlYVQ?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-25T12:59:24.941Z"
+    },
+    {
       "id": "1fde68877f092415",
       "title": "7 Moves That Shaped Agentic Shopping in 2026",
       "source": "ADWEEK",
@@ -516,6 +566,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-23T13:01:25.542Z"
+    },
+    {
+      "id": "4ffeb2e4a75cfa8a",
+      "title": "SerpApi vs. DataForSEO vs. Oxylabs vs. Bright Data | HackerNoon",
+      "source": "Howl.link",
+      "date": "2026-12-23T08:29:25.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45QU13OHprWngtMnhpYmZxTlBFVjJidTliLVk4dHZVMjlxdzAweDJHNnA4a2hjZWx5eHRr?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-25T12:59:14.243Z"
     },
     {
       "id": "1e409705726c0315",
@@ -5686,6 +5746,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-11-11T13:28:27.171Z"
+    },
+    {
+      "id": "22143eaafbf03416",
+      "title": "Serdis adds Baltic Amadeus as banking migration partner",
+      "source": "The Paypers",
+      "date": "2026-11-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVFkNHZkTWtzZnBReUtUQTlUVm5SSHdISHNQaDBaTHVPekZJOVNBNlBrNm1XTGJxN2tmazJXNU5FRmtBemtFbXE0THh1QXVvZmhWQjFMYk1IUFJLYS1BM2Z1SmdrVEJjOW9TckZQSzdvb0FWQmtvSFpudWU2LXpzcEZmOHR0OC0tREp1c0w0WTM0amlyZnV2YUxKSDFwZkE?oc=5",
+      "category": "Amadeus",
+      "query": "Amadeus IT Group partnership",
+      "firstSeen": "2026-12-25T12:59:09.897Z"
     },
     {
       "id": "61bf864cf72300b1",
