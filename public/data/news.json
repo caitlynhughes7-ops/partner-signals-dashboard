@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T12:59:24.944Z",
+  "lastUpdated": "2026-12-27T12:35:36.883Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2403,
+  "totalEntries": 2405,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -444,7 +444,8 @@
     "ed53c9575c4da94a",
     "155cf633b9cd02e3",
     "20ba2187e9e84be3",
-    "057143a8e0650a9a"
+    "057143a8e0650a9a",
+    "244c5004f1580ab0"
   ],
   "entries": [
     {
@@ -1906,6 +1907,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-24T13:09:50.977Z"
+    },
+    {
+      "id": "2c1431de6a486257",
+      "title": "Visionify Brings Agentic AI to the Manufacturing Floor With Computer Vision",
+      "source": "St. Cloud Times",
+      "date": "2026-12-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzFGS2RHdTMzQ2I4UzE5M3JyQzdPYzMxakNZalduZnAtLTFwN0FkVHpSTG9yVUE0NmhtZ1pzclEyLXNvS21IdGhHT1lLczVOYlVYcGxRVC1WMjFGR0NDY0lINnh4OWxvNmxxMHRsMlUtenZJZ3duRFRZUlJwZmYyUlRpaVBXUUJYVkExelh2TUhCMlZwbTdwaThBX2x3cXdrNFRLb2hPNGFhUks4aDdpQUZmYkdmNVRkWnNRREFwZHRaZTNLZGc?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-27T12:35:29.764Z"
     },
     {
       "id": "35f0864bfede7eb8",
@@ -4346,6 +4357,16 @@
       "category": "AI trends",
       "query": "AI supply chain automation",
       "firstSeen": "2026-11-21T14:06:14.173Z"
+    },
+    {
+      "id": "76852f56c5315e2b",
+      "title": "AVEVA, PETROJET Sign MoU to Advance Digital Transformation in EPC Projects",
+      "source": "Daily News Egypt",
+      "date": "2026-11-20T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQW9mZUhvd3N3bEVmb1BwTG9hMFA4MGVIenM2YWszQXJkUWN4YUw1OHR6SWpXcVg4RlZVUmVxUGs3Ukt0ZGs0R25qc1ExeFdpbWoxRy1NVHM4cUg4Tl9xdDZpV1pUdkExUHF0bTdzUlpObEN5RXI3X0xGU2ZHd0o0ZktESjItQjRTcmNWdVFLMEdZSXBy?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-27T12:35:08.516Z"
     },
     {
       "id": "abf81e88b686d90a",
