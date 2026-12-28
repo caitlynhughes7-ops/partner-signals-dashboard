@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:35:36.883Z",
+  "lastUpdated": "2026-12-28T15:28:30.129Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2405,
+  "totalEntries": 2409,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -449,6 +449,26 @@
   ],
   "entries": [
     {
+      "id": "9f1fad0c1e74e028",
+      "title": "What’s Next in Retail Tech for 2027: Architecting the 'Invisible AI' and Agentic Commerce Core Across APAC",
+      "source": "EIN News",
+      "date": "2026-12-28T00:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQzMza0lBd1djN3JpbERNQ25naV9FRFlnU3VKRndrRXdaU19EdUxUeFFnOS1EcEh4MWtqMkpuTVRjNl9scjRwRmxHNEIxMmVadlFZWmtSM04ydUxmb1dxcGtjUFJTQzNvcVc2N0tXQVI0LUFVcF96WEUydXc0NVlKQUE1REpoc0dxWFZSXzZGS2ZnN1ZJRF9JdkhtQkIwLU9OQWVzekVzTzRRRzh4cjRMQWM5UjNZWmdVUVVhR1BPNmhVNHozT2U3bDNvMXNfaVlJdUVUb0NqWkdBLUFXdXc?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-28T15:28:24.378Z"
+    },
+    {
+      "id": "365cc20518cb1f44",
+      "title": "AVEVA and Saab partner on AI, robotics and cloud for ‘intelligent shipyard’",
+      "source": "TechTrendsKE",
+      "date": "2026-12-27T15:30:54.000Z",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWVJcEZOeHhDTW9Qa29LYzZfdEdYZk1TQjgtYXEwQjI2cjhHVlZlVHRIdUFBNjRwSkt0UG5DSDR5eER6UEIweWhaMVIxa3A4aHJrUWl6b2I3cnFLWk1PMTFRQnN1V28wVHJsQXl1RGxFQ1RvQnRmN3hkTXpKaXU1WXNrR3d5RldlMkZLUHl5NkFSeFRuR0h0UG55azhVQ2lSYy1XYjhRZWxScVJBaHREOQ?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-28T15:28:01.392Z"
+    },
+    {
       "id": "4f2d3617a7ca0976",
       "title": "Business-to-Agent Commerce gets a Real-World Test in Hong Kong Retail",
       "source": "FinanceX Magazine",
@@ -527,6 +547,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-24T13:09:46.570Z"
+    },
+    {
+      "id": "977ea8e00c1c0b0f",
+      "title": "Google Agentic Updates Mean Shorter Commerce Timelines 09/17/2026",
+      "source": "MediaPost",
+      "date": "2026-12-23T15:31:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3l0TDE2MkozZWJNeE1MUzNubTVoVFh5TzFJU1ZqckQ3WDlFWXRwUFFMcDVrSmhLM281bkVBYXlMR2FyX2JGTDJWLVFoV1l1QXYxQVZkZ0trZGRValdKWnctWEh6YmYwRlY2b1h5S0UzU280TmtENUxxNEF4UzBFallEc214RVRienJlSzh5c18xUWhzRFJuOFM4WWVOSVpNVmVQYkpSYm10T0xVd0RkUkFWaVVOUjItZzk0YWl2eGRtUQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-28T15:28:24.378Z"
     },
     {
       "id": "fc348eb855b11231",
@@ -23207,6 +23237,16 @@
       "category": "AVEVA",
       "query": "AVEVA partnership",
       "firstSeen": "2026-09-03T10:35:44.170Z"
+    },
+    {
+      "id": "1eece66b242611f2",
+      "title": "Asset Partners Private Wealth Joins Gallagher | AJG Australia",
+      "source": "Gallagher",
+      "date": "2026-03-18T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWZGQzRNNURMZFRRbHVWOW50WWljM0hVWlIwMHdhWnRVRUVZWHE1ejRTRVFYdDNUTC1udldmSUhDVlVtblpUdElLcldRbVNMWmNHYTlpdFNKWElBNUlkOWFkRk9WWWxyM0FXNVV4dVJpLXdCRXhybl9kUFZqeU1JTmNPVktTc1dneThrSTFzYWs?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2026-12-28T15:28:04.598Z"
     },
     {
       "id": "f8806d46933e4851",
