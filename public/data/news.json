@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T15:28:30.129Z",
+  "lastUpdated": "2026-12-29T14:28:37.523Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2409,
+  "totalEntries": 2419,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -445,9 +445,70 @@
     "155cf633b9cd02e3",
     "20ba2187e9e84be3",
     "057143a8e0650a9a",
-    "244c5004f1580ab0"
+    "244c5004f1580ab0",
+    "cc9df261b23d893a"
   ],
   "entries": [
+    {
+      "id": "4777967735be55cf",
+      "title": "How retailers can prepare now for an agentic future",
+      "source": "EY",
+      "date": "2026-12-29T03:49:18.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmt0SDktby0xeVc3aVNlVWQwNmhOUzBIX0w0OUV4NjdXd0tXTWVLNFE5LUtuRmMtMU03cEhMQmxGNUZXVTBvMVFVWUVvNWoxN1VPWDY1b1dfODNPcmh0MkFHYUNBTEZvMHBheHhBWWJzQllmSTZxd3JjRlVQUmRSdXBZa2w4eS1wbzM1UzNpYk94cGY2QjZtNjA2Q0RuOTZEa3RSWjRhUE0?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-29T14:28:31.506Z"
+    },
+    {
+      "id": "5ed3503e232e5a65",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "source": "Semiconductor Engineering",
+      "date": "2026-12-29T00:11:55.000Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV0ZiQ1NEVEZRZno1MkdJQVZac0J6Vm9YbzR3WE1vR2hPZFdPVERaOXJvb1FjTm5Sdlo0ZVB0aHdiT3dIMWtRdUtUVTl6c1hyTFlsdklmcE9ubExWcFpWNXFYWF9KVDFhZUZRT0l5T2gzVW16bXBPSUhNTUlFR3JhQ0hRRTNFdXBoRXlqS1JkaS1fcEoydURIc01UaXl2ZXgtREM1Z0ZXQl9hajc4M1hENlVR?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-29T14:28:37.519Z"
+    },
+    {
+      "id": "8863695a82b76939",
+      "title": "Retail TouchPoints Predictions 2027: Zoomd’s Omri Argaman",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-28T23:04:06.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVc3dGw4M3VFUG5zem4zVnAtVUsteThReDZxWFlsNGpDQUZaYm1ibjdUZFJiUjBRcWxjNzlkdUNCZEMtQjJFUGtiSTZGT0EzR2tjWjRlbm1WemdmU2VrakdPamxUdEozZ0d2emFRUmJmUW9sQ1BOOWlVTEVuWGtVWENyek02SGEtZVJuRFBWNFpMQmI2a0ROMjc4RmdjcXJ1eWhHVk83NG5PUE45VGxXMVdsRDR3c2hw?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-29T14:28:31.506Z"
+    },
+    {
+      "id": "f7eacdc010b26205",
+      "title": "Retail TouchPoints Predictions 2027: QualityAI’s Garry Heon",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-28T18:35:50.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3ZJa0VQZ0pEU0ROSFBTUWwzaDd5WURCY1BmTWNGZ0daQ2NtWlJOeWhYVnNTT0JFbG9vVndnR1dFLVJQbkVhRHZIUXBBVTBOaVFZZk8wOW1PTjFtR1p1S2FyODdwa1Ixd0pOb1E4T0M2c0RIdTBMb244cmRtcVNRcmlETlpoejJmdzJFM212SEx4ZEN0dk9GdksyLU9tQnFsYTJN?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-29T14:28:35.098Z"
+    },
+    {
+      "id": "9905ff8d1c2154ae",
+      "title": "Run Finance CEO: agents are ‘only as good as the data underneath them’",
+      "source": "The Next Web",
+      "date": "2026-12-28T16:03:40.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbml4RUJRMERZUl9RYnJDVjlSQl92cjVwai1iUFZLRFFjWV9FTGpRcnFBYXNNRUVpai1pbUZNdUpQOFZJem9fYXk5Rldia0lfNzZHUkRTTFBsMlg4ZU1zSDVRSEYzb0txV3hJVlFLN28wOGtmOGpocWFQV0FQSE1FUGpDb0NJazA?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-29T14:28:31.506Z"
+    },
+    {
+      "id": "b1da7161e8375ff6",
+      "title": "The agentic AI boom will force a supply chain value reckoning in 2027",
+      "source": "Supply Chain Management Review",
+      "date": "2026-12-28T13:19:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mYlhzYWZLN1lNVUtuSVlHSkRZdlFPaWNuS25WYVFIcEtNVk1CeDJGM3puQzBsTk02V3hHMHY4STNObDRjRlVxYXgtVEZFY0JRMHJfd2lrR1NyclJmOVZRV2QyaHUtUHpCZnppQkZ3?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-29T14:28:30.238Z"
+    },
     {
       "id": "9f1fad0c1e74e028",
       "title": "What’s Next in Retail Tech for 2027: Architecting the 'Invisible AI' and Agentic Commerce Core Across APAC",
@@ -1107,6 +1168,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-20T11:33:22.776Z"
+    },
+    {
+      "id": "85d9f875ca31327a",
+      "title": "We Tested the Best SERP Scraper APIs in 2027",
+      "source": "AIMultiple",
+      "date": "2026-12-18T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QZHVJZ0x4QzFkRHFzTDlzWWRJZGxKUGRTcEJjakJQNDNCeVRTcktyZExKWlUtWS1ldWZOSktHTXVqVmoyNHJpa3RjOVBGUEZl?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2026-12-29T14:28:25.878Z"
     },
     {
       "id": "b9d34d874fe81a21",
@@ -1947,6 +2018,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-27T12:35:29.764Z"
+    },
+    {
+      "id": "869b09029c00cbb5",
+      "title": "Visionify Brings Agentic AI to the Manufacturing Floor With Computer Vision",
+      "source": "Southwest Times Record",
+      "date": "2026-12-11T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbS0xUDgxQ0xhVEs0ejFjQW5GSGFGVzcwclAyUVUySEVCaW1FeXhtZDBFN0JGU01jMjdlUzZTaDZRWFM3Rm1CY09wX3VCTnA1YThEVlZObWFXOXp3dUItaV8tNERENHF3T19XU00taVJtTVlqaUNCV21lUWRUMkZzX2F2R0k5UkVITTQ3MlhxN2ZHMnJpNHh5eG5ycFZXekY3S1JIR0cyTnFQbUwxWl8xNGhiMlBtQlZjbjFsT3NLUGg0XzgxLUE?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-29T14:28:30.238Z"
     },
     {
       "id": "35f0864bfede7eb8",
@@ -5467,6 +5548,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-11-15T13:22:35.725Z"
+    },
+    {
+      "id": "39aa460d00b4bef4",
+      "title": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
+      "source": "CNBC",
+      "date": "2026-11-15T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOFFaaTFOMmRsSmNwRlBQZTNqWUJhZXlDbzRYQk5TRWpoLVQ5R0trbFZySzNhQU9pa1JZRXE5Q2VhVTNBUVhxOFB2b0JiUVNLZHpWQkxsYW5EeHY5YW9jU09hNzFhbnMxMnctaVFaUTdyYnhGS1g2Z2pNU0pWdmlYUUtuR0pWR2ZnMVhMWHhjd3VweXMyd0h2X2ZRc9IBoAFBVV95cUxObFlSaHJnalF6bnZ6eDUwbTlYZGlPNjlFN2xxZ3Q1blZNREx3YTlQaWx4NEtXeHlEbmZqc0doTExsM1RXSXMzM05TaVEzTjIxd1N6OGVWYkFhZUZLaXZKZWkyLW5EaW85eHQtMk5FMUcxMmVkNmJwSHZOWWZpVUZVd1FROVJKYjBlWUxERUpxZTNYdUZ0aldWX3RIa0ZrUXR3?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data partnership",
+      "firstSeen": "2026-12-29T14:28:24.735Z"
     },
     {
       "id": "340114952e7d8764",
@@ -11427,6 +11518,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-10-13T13:26:56.241Z"
+    },
+    {
+      "id": "ed121bcdf1268e45",
+      "title": "Consumer Outlook: Guide to 2027",
+      "source": "NIQ",
+      "date": "2026-09-30T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1M2VVJ6R2hqVl9rMWlZR3Q3MVkta3g3Y1h2OHBlWFlTYWk1QzRPd2NaQXkxVmxhTk9xSEl2a3Nha193dEVJMlBGcXJUbDIwamNqelBNcExBbkZrRlZQRVhZem9FckpfRm96VmxnSlR6TjFDT1BDZDBFdjBTc0VNb3M5RUhzUzFtS2RTMw?oc=5",
+      "category": "NielsenIQ",
+      "query": "NielsenIQ consumer intelligence AI",
+      "firstSeen": "2026-12-29T14:28:29.049Z"
     },
     {
       "id": "1ae35c8a1b299938",
