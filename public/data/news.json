@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T14:28:37.523Z",
+  "lastUpdated": "2026-12-30T13:36:26.887Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2419,
+  "totalEntries": 2428,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -449,6 +449,76 @@
     "cc9df261b23d893a"
   ],
   "entries": [
+    {
+      "id": "bc020413339eab03",
+      "title": "Why Chemical Manufacturing Needs AI Digital Twins Before Supply Chains Can Scale",
+      "source": "TechBullion",
+      "date": "2026-12-30T10:23:10.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaDloeUQwRTRSS045UXMyQ1M3MUdxQXlJM0VqcHliMHd2VUJsWXRHMTUwNThyNldBMWw1b0VkVm1RZ1dZU2didkxfOTZuMDZZdWtyLWlBSlFUSjRKRExONHZ1WE94ckdDR2s3ZVNTczhZSXlyMndrSm9IMHJ4Q2cyZEFtYWV0UUhjSlJoM01IOTBMRlFXY05idmZVQ2dtM3o1MDE3aF9GcGo?oc=5",
+      "category": "AI trends",
+      "query": "digital twin manufacturing AI",
+      "firstSeen": "2026-12-30T13:36:26.883Z"
+    },
+    {
+      "id": "d5d954e082c9f6a2",
+      "title": "How retailers can prepare now for an agentic future",
+      "source": "EY",
+      "date": "2026-12-30T06:33:12.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXhxWk9ZN2h3c3pBTUdSUTdYSlVRcjlodVdrREdoRUNlcWRqS3VBUUtfcTVBOXhBTFYwRWwxUXFiaW5SbktNOG5PZlp1WEU3ZGVQZ055bnJYVVk4aTE2YzJBcUI4clg3bWJjNndNTy0tRGdsU0s4bE52VE8zQ2tDbWpVeEVPSlY4UGRVU3h6b1dRaEMyWXJtNjNUdHV4Si1iQS1kR0lKR04?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-30T13:36:20.844Z"
+    },
+    {
+      "id": "5022cdd2d877c7fc",
+      "title": "Retail TouchPoints Predictions 2027: Big Happy’s Alison Mayes",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-30T05:00:40.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON194a0ZEX3RQNTdnbjhpNzAxQVpCTl9uNXp0bGM5WUtnLTk1SXFTQW5MSm1ORW9zVU5qdWl1Q3lrM1otLXdKMTlyN1lJRkMzRE1zM3o3UlViSUl5cEJwczF4LU9LUUxCSXZwVXNHeXg2bHl4OS13R0M5aGRlTWM4ZEFZZ0VxVmRnM1JGREo4NDJFUFllMENXVmFGNlJEWjE3LW5PZG5adllVYlotUWtoNk13enF3TFJaaWZUSWdaRQ?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-30T13:36:24.576Z"
+    },
+    {
+      "id": "eeea167a726af83a",
+      "title": "Evaluate Risk and Adoption: Process Manufacturing Agentic AI Governance",
+      "source": "Automation.com",
+      "date": "2026-12-29T22:02:45.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjBwOGwyQmpVeXhpeE84ejVKQktHMXV4ZXdoSVRVR1J6aHY3eTNETVpGUGV0VHEyT1M3TTdTSmxXUmtaejE0QXlYRmYzZ292UVdWUU1WY1pidnJMeWNndTlHcDBpaDg1X2FIbXlxUWptOHdfMi15eVY1bzFVQmdidWpXakpkc2dwSm5IN2NKejMwRWVQZ3hmODQyQ0Z5cjloUmZJb0ZDamJjc3c?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-30T13:36:19.706Z"
+    },
+    {
+      "id": "b3cdb2814d215da0",
+      "title": "How AI Is Transforming Supply Chain Management: Smart Tools For Modern Businesses",
+      "source": "TechRound",
+      "date": "2026-12-29T18:30:39.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnR5SEY4d2lRRGNHTTU0aExROTlhSTBEbC1tX1FSbkdjTnppU0czcVBPYmNaQlhqTjBUY0ZkZEZMSFN0UUFlTjFIQVFlZ3JmeDZVYXAtS1hpbEhURmdaN1RYbkZQRk8zaklyNzhEcDVTU3VKMHJkVHJsMHF2bUV0Y0RaVkVDVWU5dzRGX1ZDTUNRRm9NUWtUTGxfZ0w0Q2d1TXNJUGZn?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-30T13:36:08.972Z"
+    },
+    {
+      "id": "d06bd68ab22a6f5f",
+      "title": "Answer Engines Repeat Your Product Facts. Give Them a Source Worth Repeating",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-29T17:02:10.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmdBNmkxb2dFSUpnaXpMb2ZXck85SWtWUDRGQXJCRE9GaGUzYW9iUTBaY1dpMkRrRUFZTFRGMHl3ZGxKNWdTR29DTGhPZWx2V1FDeTJpSUF2amxCN0stMmVxV0o4YkhNdWU0MWtScDJMMHB3WTJCWWgwRVN5dlhWUGVEaWJWeW9hbzdrWnJ6WmRKYUJ1WWlJOEhsQkJvRk55WDI4MHpDSkVGRjMxTWtRMUc3U3I1WHZsRjRZMVhqbjRydTlOS3FnandQOTltZzJxeFNsXw?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2026-12-30T13:36:24.576Z"
+    },
+    {
+      "id": "1d2e7fbdf376f04a",
+      "title": "Retail TouchPoints Predictions 2027: BigCommerce’s Travis Hess",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-29T15:02:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTl1QVhNQnhjeWVSTkQ1VjZFMS1fRTB5RmJKX2tjeUdmeE1qVUZYSHFhV0xfQ3Q2WnU0dVJTLWtUTHRqd0xIZ0N0bEh2MG81d2FjZ19DZ0ZUWjRXQUR2aU1uVGQtQ0pWUzljNEw4Mk5IQjRabGNTYU02Z2xtRGxoLTJlaGNlck4xcnhoRlI5dDYyU3BnNVRxc2toenpzQzA3THJvOUVuUkhjNnVjWVpFX2pZLXY5MzcyWjQ4?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-30T13:36:20.844Z"
+    },
     {
       "id": "4777967735be55cf",
       "title": "How retailers can prepare now for an agentic future",
@@ -930,6 +1000,16 @@
       "firstSeen": "2026-12-22T13:24:39.274Z"
     },
     {
+      "id": "190418bdd8bcf880",
+      "title": "AVEVA and Saab Sign Deal to Bring AI and Robotics to Future Shipyards",
+      "source": "Techeconomy",
+      "date": "2026-12-21T17:38:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQ3lWR1BwZEVPZmhHd2ZXaTl4SVhaWkx6Y3RjVlV1V1owN1ZXdkFMV2dPdzFkM1FsOG5SbFlMRDRhbGRfRFdncUFJY0twalBIYUc0WDV5SkhuZmM?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-30T13:35:58.243Z"
+    },
+    {
       "id": "4715db5fffd39b9d",
       "title": "The Hidden Economics of Agentic Commerce |",
       "source": "Opus Research |",
@@ -1218,6 +1298,16 @@
       "category": "AI trends",
       "query": "agentic commerce retail",
       "firstSeen": "2026-12-18T11:55:40.167Z"
+    },
+    {
+      "id": "8baa4d3dddd8ff0c",
+      "title": "15 Top Software Companies in Paris, France",
+      "source": "Built In",
+      "date": "2026-12-17T21:28:12.000Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYazdTNm8zU09qMkJZWWhrb1lwal9aRENHUWxKZUV0bjVXc3VGYXJ6dFZrdlVvSEd1b2xsU0cwMUh0RVJ2ZG14bEpXU2hZanRCLWhvOHA1aExNbUdyazVkeWY3bHFpSnZRaGFyeUNqcGVwZw?oc=5",
+      "category": "Blue Yonder",
+      "query": "Blue Yonder supply chain AI",
+      "firstSeen": "2026-12-30T13:36:08.972Z"
     },
     {
       "id": "a4d557028a784973",
