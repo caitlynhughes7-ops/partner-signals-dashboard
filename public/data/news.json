@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:36:26.887Z",
+  "lastUpdated": "2026-12-31T13:50:31.705Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2428,
+  "totalEntries": 2435,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -446,9 +446,60 @@
     "20ba2187e9e84be3",
     "057143a8e0650a9a",
     "244c5004f1580ab0",
-    "cc9df261b23d893a"
+    "cc9df261b23d893a",
+    "54963d8048fd4944"
   ],
   "entries": [
+    {
+      "id": "9f7a0e42ce99f263",
+      "title": "The Year in Review - the year in Retail & Commerce",
+      "source": "Diginomica",
+      "date": "2026-12-31T11:50:01.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GQy00a3Bzbk93QUtLNzFma0JtMnEzQ0U0bnJ1NG01Y0NzSEllWWxkNW9FeXRraTltVkVicEkwWUJQbmZyY2RrTzB2WXFqNlZmMTVsOUdDalRIcXYyZVgtRmNIczBqQQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-31T13:50:25.675Z"
+    },
+    {
+      "id": "6be652a440f5a310",
+      "title": "Top 7 Agentic Manufacturing Platforms",
+      "source": "AIMultiple",
+      "date": "2026-12-31T11:04:13.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zc1BiZ3Z1TkpEVVBmdXA3YTRwQVlXRDVNSjU4dlYxQ0JwaHRDYThTUGthY3dMTWU3M1hCT2xOZy1OS0VKTWhDcDhTWTFUdXNRdzNiaVFrbw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-31T13:50:24.500Z"
+    },
+    {
+      "id": "c554584bf725b0a1",
+      "title": "How agentic commerce could shake out in 2027",
+      "source": "Modern Retail",
+      "date": "2026-12-31T08:10:24.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ094U29lX21WcnZBLVAyM2NfWUMtd25QSHhRTktsUjJCdURqeF9ZaXBtU19FOEM1ZFNQSEhMcnJ0My1TUldaQWp3TmdzYlZDQXYzSmdJYjFQRHhmdllVVWhfUGZfR2g1a3dna0hxODRXa010M1ZDam45OHhMRGxXUVo1SGE5cEM3Uk5Veg?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2026-12-31T13:50:25.675Z"
+    },
+    {
+      "id": "4b7162fa4e9ec20e",
+      "title": "As agentic AI takes over workplace tasks, will human creativity and decision-making survive the shift?",
+      "source": "SME Futures",
+      "date": "2026-12-31T05:53:20.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSU95eTJQNmpiYV8yRndKYjVPTGlNQ0xyTGJKUENOcjI4aEpuT21lSlFrTGJHbFVmMmpwVTFHcnNHeVI3dzU2bG5Wemx5Z1FPSFg1NkdCU0Y4WFRuUVJMRThhdkprVjZSbzF1RGVVMGJST2dBMjY0and2cEFYM3Rad3hVMlBVRTdIWDRnQUo0SjJnb1phM0RnS1gxMjdCWV9DOEVwOVJnZE1WRV9kNXI2V3A2U2M4eG1TWVFWaHNsRlhodw?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2026-12-31T13:50:24.501Z"
+    },
+    {
+      "id": "362afa63a6ef8b7d",
+      "title": "AI and Automation to Play Key Role in Strengthening Supply Chain Risk Management in 2027: Smitha Shetty",
+      "source": "India Shipping News",
+      "date": "2026-12-31T03:01:32.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1FUQTZ1QWdSc2ZEV0VuUG1fUXhONmlYWXQzMDRVOE44SUtmR2dyWDVPSkE5RFNhQmpGOVIxWmROZ1lXUkRhbW5tQW51TkRnbllfR2RuamdCWGR4VUkxeEtlb3dRUFNiTks1dGtrY3B2YU4zdnRGSVVVWkRhZ1RsRG5URjVCUFNFOGl1eVVyYnFFZEQySE95U2dpME1aM2VaT1lONTUyR3FIMGc5emp2Y3VkMWNPcGI4Qjg0OG96dExuZVN2OGVrY1dlYjYwY0wyVVIzX3JpQzQ?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2026-12-31T13:50:28.041Z"
+    },
     {
       "id": "bc020413339eab03",
       "title": "Why Chemical Manufacturing Needs AI Digital Twins Before Supply Chains Can Scale",
@@ -638,6 +689,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-25T12:59:18.289Z"
+    },
+    {
+      "id": "70a6f920998b407e",
+      "title": "AVEVA, Saab Collaborate on New Engineering Standards to Transform Naval Shipbuilding",
+      "source": "Soko Directory",
+      "date": "2026-12-24T12:07:27.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjdjakkzcEpYWThQQTRMa0pEYzNiODRZcF9ESlhjS1hSNXFUUXBPdnNDTy1mYzZPbHJ6VUU3UTVPTEhUc19rYW8zbkNFbm1fZjhfdDBNdmoyckFrUUV5d29zQnR2ZDlOVGRzOU5MYkpiY3pXOFJPbGhvaWVJeXVNQm9SNjNRWGdSOExxR29RaE9KYzZHMVUyNXBDLVhmV2kySTczRmptS0trN2JUVmFUOXBfeXBqWFpDaGfSAb8BQVVfeXFMTzVWQ1JSQ19VeXduTzA2TjBzUmpvTHZXMW04OXdTMUxoajlUamp6UFhxY1ZPVG9hb1M3WnA4cUZhR1ktMU9rOW1XNHloZXpweDZUWlpidU45YUJxWXh0OThEeTRORUlhSjNKVjBMXy1NckVMY2YxeWtsMGhEQlhMOHZGaTJaUmlEVG0wRHY4cEh1dTVveDVnOE5STElpOW5WYnpVZXZwNzZ4TFpYVlhNRFdxWHVQLTJxM2RBV1hJYlk?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2026-12-31T13:50:02.677Z"
     },
     {
       "id": "5d75e4ebecf873c2",
@@ -3018,6 +3079,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-12-07T18:19:27.125Z"
+    },
+    {
+      "id": "8eb765166842f781",
+      "title": "Edwina Dunn - Co-founder and Former CEO, dunnhumby",
+      "source": "yespress.io",
+      "date": "2026-12-04T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HT3dqZ0t3d2NISDFRQ28yNWQ5VkVPNHY3dXVTQlN6Y3E2Wm5oMWhHOU5rODBkazIySElFLWV6NV9ySk9LSUE?oc=5",
+      "category": "dunnhumby",
+      "query": "dunnhumby retail media",
+      "firstSeen": "2026-12-31T13:50:10.280Z"
     },
     {
       "id": "c8036479da8ee484",
