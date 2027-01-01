@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T13:50:31.705Z",
+  "lastUpdated": "2027-01-01T14:26:48.918Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2435,
+  "totalEntries": 2444,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -447,9 +447,31 @@
     "057143a8e0650a9a",
     "244c5004f1580ab0",
     "cc9df261b23d893a",
-    "54963d8048fd4944"
+    "54963d8048fd4944",
+    "a6e8aef2e5552fee",
+    "b70bb010095f9aff"
   ],
   "entries": [
+    {
+      "id": "f725b53cb4109510",
+      "title": "Retail TouchPoints Predictions 2027: DataArt’s Aidan McGaughey",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-31T18:35:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHdyMGRqdUpHTU10eXQydWo1TmF1ZDJGU1ZZZS1xQ0xJa1pkZElHdi16bFlEM1NHdTRjRHNzOTRRcnU3SnNJZjM5OUtIeGd1cjdJSklXNm5NR0xXZlhrSW1fZUJPUndiS1NXLVA4by12RGVsa0ZpMmJLb2JfNzJJWG1uYXdOYnl4RnB1OHdwSkRlc2hiMFVFdVF3RWFza0Vld1BybzJXVQ?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2027-01-01T14:26:43.048Z"
+    },
+    {
+      "id": "ae89ddae6d3b9b5a",
+      "title": "Retail TouchPoints Predictions 2027: AdFury’s Brandon Viveiros",
+      "source": "Retail TouchPoints",
+      "date": "2026-12-31T15:43:41.000Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2JDaE5OWXRtTWNlMDhDRkhUbWY5OHJVUlRkMTd2OFhLYmJOMHZpanQ0UkthUlNUak9HYlJVZlB1TVY0SFRNdXhZdGh3UkhNRXBEMEY3c3ZqdXNsWWlkcnNpRXNLNVZORVhNZ2pSckRVVHI3a2tuQ3ZPYVpOUkF3SFFDZFNoS3p2T2w0LTNOaktoRjlnZ1VqbE92TUxPcjVDcFZWdXdBZ1Aydm94LVVpc0RHYzVCaFFPYjV1clhuNA?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2027-01-01T14:26:46.533Z"
+    },
     {
       "id": "9f7a0e42ce99f263",
       "title": "The Year in Review - the year in Retail & Commerce",
@@ -481,6 +503,16 @@
       "firstSeen": "2026-12-31T13:50:25.675Z"
     },
     {
+      "id": "8ab787ac9c82768f",
+      "title": "RTIH adds Carrefour to Retailers of the Year series for QR codes, ESLs and agentic commerce initiatives",
+      "source": "Retail Technology Innovation Hub",
+      "date": "2026-12-31T06:44:42.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVl9RX0hYR0w1cHRHb2kwVEdEMFlEcG5nTW5WbUpoMGVzRlEteUpZQmdIWnJjSHBKcF9HQWF2V3AxUEdoYm85SGVUcWNNZ3RVTVhXekIwNVF3VVZuRnRrbGllRndIdkVEQmZ6U21MZXdIZFVzZnd1MUxOQURvSUI4b0txZHlyeFdOcXYxc25BOUZBUVNJSmhjeEZ4SGVqQ3BpaEk0SDV1c081ZkxLZzM3SnktODRMbDVWbzRZX0lyb0xLbUtIQVpsZ3IyS0lNdmpSQWZnV1Jmdzh3QTVoRUcxWGxBR2l0M3FMWFE?oc=5",
+      "category": "AI trends",
+      "query": "agentic commerce retail",
+      "firstSeen": "2027-01-01T14:26:43.048Z"
+    },
+    {
       "id": "4b7162fa4e9ec20e",
       "title": "As agentic AI takes over workplace tasks, will human creativity and decision-making survive the shift?",
       "source": "SME Futures",
@@ -489,6 +521,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-31T13:50:24.501Z"
+    },
+    {
+      "id": "c111a237135f2550",
+      "title": "State of Agentic AI in the Enterprise: Manufacturing Edition",
+      "source": "Salesforce",
+      "date": "2026-12-31T03:03:28.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSjVJenpma09ka2VvQzJXSGRNSEpuZFNRLXE1Y2tvMVNPNnNMUlprbEY2M2NMZDY3eFlWNGlvYTdTekhTc281NmFNX0d6QkVtU2pxcUc0ZDVhQzhVS01HRmx5U0ltbUd0aGZPNmJrd2RUWEp4bzJSdDJERzZUTzBnNnpPa3dmNE9pb3VCUHJWZlh0aEFYWVhWTE5lc3pIcjZBaUFvUUdUMFdBeElFckZsNFd0SzhJWkJSN0dZ?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2027-01-01T14:26:41.811Z"
     },
     {
       "id": "362afa63a6ef8b7d",
@@ -1491,6 +1533,16 @@
       "firstSeen": "2026-12-21T14:05:47.935Z"
     },
     {
+      "id": "2545eddcc1ba6ddb",
+      "title": "CogitX Brings On Brian Monahan as Strategic Advisor to Scale Agentic Commerce for Retailers",
+      "source": "The Detroit News",
+      "date": "2026-12-17T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnh4V1otcmh0U0JZY0JaSjlOc1IwVi1HUVlFQ2o2WUFWdENUYkpmU3BHZ0d3bzFZbGNndk54MTA5ZzFDT2ZyU0FoeTc2a2xnaHZTNDQtNnliWGstRlNLQkRyUV9LbWI2b2xtcV94UjVGVzBNWHNzX3YxVjdwOVZtemJhbWNvVjZDbDdKb2pPeGhiU3N6OV8ycnl6VHNQelNFNk1MeFRqS0J1LWt5VmxnamkwdG5TcU9CM2xLM3ExVllmd1ViNm5VcHZTU1p5aFF5THBsSHlQZW14SEQ1bzZENg?oc=5",
+      "category": "AI trends",
+      "query": "retail media networks AI",
+      "firstSeen": "2027-01-01T14:26:46.533Z"
+    },
+    {
       "id": "87cc9041217e04a3",
       "title": "The Biggest Lessons from MES Implementations: How the AVEVA and LTM Partnership Delivers Measurable Outcomes at Scale - PartnerTalk",
       "source": "AVEVA",
@@ -1599,6 +1651,16 @@
       "category": "AI trends",
       "query": "retail media networks AI",
       "firstSeen": "2026-12-16T16:39:04.204Z"
+    },
+    {
+      "id": "844009b3d56b6158",
+      "title": "Rethinking Audit Trails for Life Sciences and Regulated Industries: The AVEVA–Cognizant Approach to Simplifying Compliance - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-16T08:18:37.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3FzMmRFZ1ZHclFkWWpQNEdZOWVXbGpZMHBqUnNsTWpENHJiNFQydkQ3dFdza2J6UjFpcURZYWxWT0pOdEpRVmFvV0dUVFdVZTkyT0E0WWxEQTJHa2VnMHBVUm15ektOQi1aaFRpREJqVTFxZGxhSXJsdy1oMmlEa01EeEpPRnVFdFA5d3NnQWxhc1pjdzVwNWdn?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2027-01-01T14:26:19.733Z"
     },
     {
       "id": "71d2403c0b122453",
@@ -5269,6 +5331,16 @@
       "category": "Contentsquare",
       "query": "Contentsquare partnership",
       "firstSeen": "2026-12-19T11:25:34.133Z"
+    },
+    {
+      "id": "324bc7df338df159",
+      "title": "The AI paradox in supply chain management: New technology, old problems",
+      "source": "Supply Chain Management Review",
+      "date": "2026-11-18T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpQzBqRmZXODBZbGdiTnhGampjUEhFM1ZTRS1UazZEX2ZFV2FJR2lPejV1UFFpdTVRbjc3dXdjbjhHNXptUjNBQjVyTG5kdTJmMnhVQ2w0QXRGa0pnN3pzclR6eHRyanQ4RDk2SXlRcGJCYjYx?oc=5",
+      "category": "AI trends",
+      "query": "AI supply chain automation",
+      "firstSeen": "2027-01-01T14:26:45.337Z"
     },
     {
       "id": "7e1f56b53796176c",
@@ -22301,6 +22373,16 @@
       "firstSeen": "2026-09-05T09:53:54.541Z"
     },
     {
+      "id": "63d7fca4fd3744ed",
+      "title": "Weathering the Storm: Next Generation Analytics for European SCS",
+      "source": "Gallagher",
+      "date": "2026-05-11T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa05raFVFMFR0R29TMU91UzBBU0JYT0FkVGgwX3QxV0V3aFJQa29xbV83YzdHNnNMb29BZ3k1QjhRS1J3aXRnUDl0RE5VOWktX2FhcEtoa1A4X01fV0NiemxqbDVHZHl5ZFZxWndGczNWeER3N3ZScEFYRDljLVRDSFdEdGdXMEx2RF9ZbmgwNjF3aFA2dHFZZXBKdndubTVpeTBpSGljTy1nV1ZjeXpYZEVGNEk?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2027-01-01T14:26:22.965Z"
+    },
+    {
       "id": "91f79bd48aa86c4c",
       "title": "Amadeus Expands AI And Biometrics Platform As Investors Weigh Valuation",
       "source": "Yahoo Finance",
@@ -22799,6 +22881,16 @@
       "category": "AI trends",
       "query": "enterprise data cloud AI agents",
       "firstSeen": "2026-10-26T12:10:02.808Z"
+    },
+    {
+      "id": "a6579467f11d518e",
+      "title": "Insurers Look for Long-Term Partners as the ILS and Alternative Insurance Capital Market Booms",
+      "source": "Gallagher",
+      "date": "2026-04-22T07:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd3RjSkl5eUJPNkNzTVJicGQyOC10bWJLUFRsS2pqbVNJZDEtS2YtaGNubk10aUhtdmJWVnIxdGQ5cTN6bzI0NE5YMTR0aEw4bjhjV2V4ZFNRZGtvcUdMQW5PMkJ3bk5IZXZrWjBmSmdxLWo1cFo2RUYwR1htVW1hWGkwdDJDaGZfcFJlcUdUZ3RwNm96Vk42SzV1NXFtQjVUcDdPVGpKYU05Y2tNSFdLbHpBS0NvY21GM0JnajRIR0lnV3NUQ0MtYWo1X0NrWmpfZzcwR3R3SnY?oc=5",
+      "category": "Contentsquare",
+      "query": "Contentsquare partnership",
+      "firstSeen": "2027-01-01T14:26:22.965Z"
     },
     {
       "id": "ef248825a782e145",
