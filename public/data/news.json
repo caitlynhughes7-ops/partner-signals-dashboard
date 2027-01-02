@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:26:48.918Z",
+  "lastUpdated": "2027-01-02T12:57:22.754Z",
   "categories": [
     "AVEVA",
     "Contentsquare",
@@ -10,7 +10,7 @@
     "NielsenIQ",
     "AI trends"
   ],
-  "totalEntries": 2444,
+  "totalEntries": 2447,
   "seenIds": [
     "ceabc3033875aa91",
     "6d236715e969977e",
@@ -449,7 +449,8 @@
     "cc9df261b23d893a",
     "54963d8048fd4944",
     "a6e8aef2e5552fee",
-    "b70bb010095f9aff"
+    "b70bb010095f9aff",
+    "fe7f4959620cf100"
   ],
   "entries": [
     {
@@ -541,6 +542,16 @@
       "category": "AI trends",
       "query": "AI supply chain automation",
       "firstSeen": "2026-12-31T13:50:28.041Z"
+    },
+    {
+      "id": "b3d5d046586e8e52",
+      "title": "From Insight to Action: How Agentic AI Is Transforming the Factory Floor",
+      "source": "Food Industry Executive",
+      "date": "2026-12-30T17:08:08.000Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMWlnb3VTcEc1bi1sZnQ4X2xCNmN0c0FPV2FUQ1FUR2tscHowX2tKUzVyZE5ZWEUyZldLaWtIUFpJQXdGVVpOOUU0UXMyQ0p0ZDBGRHB6di01bnpteUFOOUNRcl9QbGVic0EtclpXNEM4am1ZUWlYeG45bWlaa1hDOFBudnIwbFh1bWJ3eUVScnVmbHpKQWRnUG1FS1dXcG5RTUo5bnhtTmZzeGlLZmROVzI3ZTdjQTFna2RBdE1hWExBUG9tLTVV?oc=5",
+      "category": "AI trends",
+      "query": "agentic AI manufacturing",
+      "firstSeen": "2027-01-02T12:57:16.046Z"
     },
     {
       "id": "bc020413339eab03",
@@ -671,6 +682,16 @@
       "category": "AI trends",
       "query": "agentic AI manufacturing",
       "firstSeen": "2026-12-29T14:28:30.238Z"
+    },
+    {
+      "id": "9b347a9682dc66a1",
+      "title": "Best Twitter (X) Scrapers in 2027: Benchmarked",
+      "source": "AIMultiple",
+      "date": "2026-12-28T08:00:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCbFFTSGdEbXB3VmcwdXh2Tmlxd0RTMWw0OVJ3NWFCaXNSWm1JcWIwaVFiMzg0akp3VGlEWnpRbEZyUWJldzlfVVNxZzNEU2c?oc=5",
+      "category": "Bright Data",
+      "query": "Bright Data web data AI",
+      "firstSeen": "2027-01-02T12:57:11.945Z"
     },
     {
       "id": "9f1fad0c1e74e028",
@@ -1781,6 +1802,16 @@
       "category": "AI trends",
       "query": "AI supply chain automation",
       "firstSeen": "2026-12-16T01:51:37.022Z"
+    },
+    {
+      "id": "ad9e3f3136e666a2",
+      "title": "Aveva Partner Talk Casne Engineering - PartnerTalk",
+      "source": "AVEVA",
+      "date": "2026-12-15T11:25:02.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXRBeVRKeTFwSy16N25DdVBrVHFVZDJoNmNRZmpMRkx4S19HUHo0ZjhPM3pLV0Uzb0J1cl91dHVybzFVeG41Y3pvLVpKaWF0cmFxVURfMjRHNldNRGRucE9pUWd5aUdJcHhTSmlKMGNPYmlpZmlmenNteVpQMC0zRktpOTVLZDI1RW5WOHJaOEpBWWh1N3R0bExR?oc=5",
+      "category": "AVEVA",
+      "query": "AVEVA partnership",
+      "firstSeen": "2027-01-02T12:56:55.285Z"
     },
     {
       "id": "1a8ba12d1006f1c4",
